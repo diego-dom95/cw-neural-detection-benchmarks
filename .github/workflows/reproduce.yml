@@ -1,0 +1,40 @@
+name: Saved-result reproduction
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-cpu-python311.txt
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1
+          python -m pip install -r requirements-cpu-python311.txt
+      - name: Integrity and unit tests
+        run: |
+          python reproduce.py verify
+          python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Reproduce saved results
+        run: python reproduce.py run all --output "$RUNNER_TEMP/cw-paper-results"
+      - name: Save reproduction receipts and plots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: saved-result-reproduction
+          path: ${{ runner.temp }}/cw-paper-results
+          if-no-files-found: ignore

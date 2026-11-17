@@ -1,0 +1,217 @@
+{
+  "seed": 885001,
+  "batch_size": 8,
+  "calibration_count": 8192,
+  "threshold": -5.580685615539551,
+  "target_false_alarm_probability": 0.01,
+  "noise": {
+    "count": 8192,
+    "exceedances": 96,
+    "fraction": 0.01171875,
+    "threshold": -5.580685615539551,
+    "comparison": "strictly greater than",
+    "wilson_95_conditional_on_threshold": [
+      0.009606525067974582,
+      0.014288697869741188
+    ]
+  },
+  "signals": {
+    "3.0": {
+      "count": 2048,
+      "exceedances": 2048,
+      "fraction": 1.0,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9981277993949387,
+        1.0
+      ]
+    },
+    "4.0": {
+      "count": 2048,
+      "exceedances": 2048,
+      "fraction": 1.0,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9981277993949387,
+        1.0
+      ]
+    },
+    "5.0": {
+      "count": 2048,
+      "exceedances": 2048,
+      "fraction": 1.0,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9981277993949387,
+        1.0
+      ]
+    },
+    "6.0": {
+      "count": 2048,
+      "exceedances": 2048,
+      "fraction": 1.0,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9981277993949387,
+        1.0
+      ]
+    },
+    "6.5": {
+      "count": 2048,
+      "exceedances": 2048,
+      "fraction": 1.0,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9981277993949387,
+        1.0
+      ]
+    },
+    "7.0": {
+      "count": 2048,
+      "exceedances": 2045,
+      "fraction": 0.99853515625,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9957018982022999,
+        0.9995016986553488
+      ]
+    },
+    "7.5": {
+      "count": 2048,
+      "exceedances": 2009,
+      "fraction": 0.98095703125,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9740745986288881,
+        0.9860385677812822
+      ]
+    },
+    "8.0": {
+      "count": 2048,
+      "exceedances": 1961,
+      "fraction": 0.95751953125,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.9478944331718492,
+        0.9654314926416835
+      ]
+    },
+    "9.0": {
+      "count": 2048,
+      "exceedances": 1771,
+      "fraction": 0.86474609375,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.8492497273624032,
+        0.8788767044227718
+      ]
+    },
+    "10.0": {
+      "count": 2048,
+      "exceedances": 1589,
+      "fraction": 0.77587890625,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.7573117743494112,
+        0.7934130368401789
+      ]
+    },
+    "11.0": {
+      "count": 2048,
+      "exceedances": 1416,
+      "fraction": 0.69140625,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.6710582026260048,
+        0.7110375955798702
+      ]
+    },
+    "13.0": {
+      "count": 2048,
+      "exceedances": 1127,
+      "fraction": 0.55029296875,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.5286738594625232,
+        0.5717237609844287
+      ]
+    },
+    "15.0": {
+      "count": 2048,
+      "exceedances": 911,
+      "fraction": 0.44482421875,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.4234249339957532,
+        0.46643010376632865
+      ]
+    },
+    "20.0": {
+      "count": 2048,
+      "exceedances": 396,
+      "fraction": 0.193359375,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.17683552724705165,
+        0.21103140828027112
+      ]
+    },
+    "30.0": {
+      "count": 2048,
+      "exceedances": 49,
+      "fraction": 0.02392578125,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.018145014462623878,
+        0.03148916091817187
+      ]
+    },
+    "40.0": {
+      "count": 2048,
+      "exceedances": 27,
+      "fraction": 0.01318359375,
+      "threshold": -5.580685615539551,
+      "comparison": "strictly greater than",
+      "wilson_95_conditional_on_threshold": [
+        0.009076285480360087,
+        0.019113737960310025
+      ]
+    }
+  },
+  "interval_scope": "95% Wilson binomial intervals conditional on the calibrated threshold",
+  "sampling": "separate calibration/noise/signal seeds; signals paired across depths at fixed batch size",
+  "label": "ResNeXt-50 / global mean [model 2]",
+  "checkpoint_step": 27750,
+  "checkpoint_examples_seen": 888000,
+  "parameter_count": 46484353,
+  "device": "cuda:1",
+  "calibration": {
+    "count": 8192,
+    "exceedances": 81,
+    "fraction": 0.0098876953125,
+    "threshold": -5.580685615539551,
+    "comparison": "strictly greater than"
+  },
+  "d90_sampled_brackets": [
+    [
+      8.0,
+      9.0
+    ]
+  ],
+  "d90_scope": "Sampled brackets only; no D90 estimate or extrapolation"
+}

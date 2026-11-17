@@ -1,0 +1,77 @@
+{
+  "status": "verified_saved_results",
+  "manifest_sha256": "1a301822eb6bdef58966bf53bab4a945ac7521c34c00ee054c6bf241f2084f38",
+  "checked_chunks": 10128,
+  "checked_geometries": 4,
+  "checked_summary_rows": 24,
+  "bootstrap_replays": 12,
+  "bootstrap_repetitions": 2000,
+  "diagnostics": [
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "live_slots": [
+        119,
+        119
+      ],
+      "maximum_outside_fraction": 0.001347361453769205,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 15127.033991340548
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "live_slots": [
+        119,
+        119
+      ],
+      "maximum_outside_fraction": 0.0013484689096535237,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 15147.726254453883
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "live_slots": [
+        172,
+        172
+      ],
+      "maximum_outside_fraction": 0.0018024661938535063,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 15456.975578092039
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "live_slots": [
+        172,
+        172
+      ],
+      "maximum_outside_fraction": 0.0018243362394665872,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 15197.903729727492
+    }
+  ],
+  "completions_sha256": {
+    "0": "bad2994bf28f5445f8de63695564a48b0ec275519ac4b6c91420c45fb0709445",
+    "1": "1b12bff60a5899273c53d4260fb13278bba673930c90f5e137369808fc791a04",
+    "2": "00d50157001aabc8069ed55ac0fd9715539f4c2ac5c513c8d42bfe82644e30f0",
+    "3": "10eef6341cda773c21988e9c7dec48c601d10020e4ecaa099d0bd3ff76dcfe20"
+  },
+  "analysis_sha256": {
+    "production/summary.json": "e105f35399639fb3a435af7af53f8d3dfbeb57cf79ca5eedf6df1ab9435ba45b",
+    "production/recovery.pdf": "07f329c0b07ec08461184fdd46dba2291460ed737916bda8ef0137df69903fe8",
+    "production/recovery.png": "abfbeb98205623095f3a23e432239e4dd5f88a2d86553af49eb4215567f40bfd",
+    "production/score_distributions.pdf": "5d1eef99a5c0b066d3f532af88c7d752c6deca4d23a2e989a4d5d4f48191db2b",
+    "production/geometry-0/paired-power.json": "fbcce608df4a1908776707e20c3d2da790d5f5db722c54f613715fc1a5334935",
+    "production/geometry-0/paired-resnet.json": "62c676b840858e948b0c996f86f9d9c055c96213133f4ed52b851696cd5b3310",
+    "production/geometry-0/paired-vit.json": "ef0a7bdbd6d4334c04f320f8293503a197970009833d20bc631405c6f3ce7d23",
+    "production/geometry-1/paired-power.json": "8f5dac9333ad8ddb2dac4436f10e86e6b7430158f49822cd9015d06e68cdd71e",
+    "production/geometry-1/paired-resnet.json": "9dd00ce5c08ac7f91ad0fd6350dc6f45e173e4fcdf004a8d9c759e391fcde5b1",
+    "production/geometry-1/paired-vit.json": "a78ed6a01469f3eb1b7a149a6589383593c4e8f038be92dd5652b333d47c13d7",
+    "production/geometry-2/paired-power.json": "60a98168f950e1493d8e4b0bbc1619ae960286d33f99e1d81808bb611044d2ec",
+    "production/geometry-2/paired-resnet.json": "5e8e193a1d9989db9e4b1151eb5ab507a9fd374f72cb502b676795f23ef078e7",
+    "production/geometry-2/paired-vit.json": "aec16ed72b89c08e5f385ae694f253602ce4888ec34e31c792a5f87b2146320f",
+    "production/geometry-3/paired-power.json": "81fa9359d1f8b37a9d35526a1fe489f7a27a2852c99fdd81157571f261910411",
+    "production/geometry-3/paired-resnet.json": "63be9b4b777b73f11f95ab0d2808660c53c9b04a78525f7afefd029a7a5645f8",
+    "production/geometry-3/paired-vit.json": "157f545a65cc1f6960da7097baceec105f0329cf99d31ed23b8123739cd4afd2"
+  },
+  "verification_script_sha256": "4555d43884264e726494c5453f671772ef483de0f786dff2bb12de5ef6fdde22",
+  "scope": "Frozen inputs/code/checkpoints at run load, saved chunk provenance, exact aggregate reconstruction, independent threshold/decision recomputation and deterministic statistical replay. No new waveform or GPU inference replay. Gaussian controls only."
+}

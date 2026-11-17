@@ -1,0 +1,192 @@
+{
+  "schema": "cw-extended-example-v1",
+  "study": "coherent_reference",
+  "review": "weave_integration_20261004",
+  "script": "export_comparison.py",
+  "figures": [
+    "blind_coherent_comparison"
+  ],
+  "labels": [
+    "fig:coherent_reference"
+  ],
+  "scope": "Recompute neural thresholds and recovery from saved scores; verify supplied-parameter recovery; replot archived WEAVE counts and intervals. Populations are independent. WEAVE has limited noise-tail calibration; this is not an equal-realized-false-alarm sensitivity ratio.",
+  "files": {
+    "reproduce.py": {
+      "sha256": "4e0b13cdaa619145bd16ecf5a91973a239ac5d125500705deadd1ff5c28f3812",
+      "bytes": 6344,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_extended.py"
+    },
+    "code/frozen/study/export.py": {
+      "sha256": "f4dfddec47cc1ab0597b59f227edacefae11111ab28edb23992bb9b94d7aa98a",
+      "bytes": 4501,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/weave_integration_20261004/export_comparison.py"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/analysis_completion.json": {
+      "sha256": "bd3d4453ffc3a4b9ea21eaf144badee598c4ebcefb20aa3a88b8157005ff192b",
+      "bytes": 636,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/analysis_completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/summary.json": {
+      "sha256": "54d2f5c1acf8853e2f3391cd8992abdad50554b33cedc2cb4d84a65d87bf2477",
+      "bytes": 2564,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/summary.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity.csv": {
+      "sha256": "7a0e50f623cc122a3da7935319660e6df0aa74209b46e79a6056f790a3b40b3e",
+      "bytes": 390,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/paired_analysis.npz": {
+      "sha256": "31dac474a94e7874f8636c5e7fedb576bda96d933025f2d627082224c4b31763",
+      "bytes": 87467,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/paired_analysis.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/noise_receipt_hashes.json": {
+      "sha256": "02f0f0f3f77a92e534bd9b52d18598a751382591c0a460de4fc069dd67d7353b",
+      "bytes": 94503,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/noise_receipt_hashes.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity_and_false_alarms.pdf": {
+      "sha256": "d703cd4a3eacf268777e7b956c8b1b0debf53e385e204a3b3c5954de0e8c1861",
+      "bytes": 33964,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity_and_false_alarms.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity_and_false_alarms.png": {
+      "sha256": "79d6b581aca2d8cd4c96861e00e486a16d2addef7b8a986c4cdb51835c226d80",
+      "bytes": 114308,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/sensitivity_and_false_alarms.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/config.json": {
+      "sha256": "ccc199c94d646d0da1bd50e5e1df4f73b930e0e621b96043cb22fb90676a2a48",
+      "bytes": 354258,
+      "source": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/config.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/completion.json": {
+      "sha256": "b57e1b44848e3136bc50d71a269e00be51d4b9ea1948c8969e8723619a4f2982",
+      "bytes": 1802,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_7.npz": {
+      "sha256": "0d1df0815feb2d920ea92e180ce705cc87a4bdfa69b6bfb5613d41e980bb98f8",
+      "bytes": 14028,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_7.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_10.npz": {
+      "sha256": "b7361093b3b232722e877fa3749c396002deab871f491e09c0866a2129700d44",
+      "bytes": 14931,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_10.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_3.npz": {
+      "sha256": "4c9e1b35e8d50e38caa3e2c89febd34ad0ed246acde46cf4e3d5648e90352cdc",
+      "bytes": 13891,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_3.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/physical.npz": {
+      "sha256": "4dd3fd5e6b8c177ae898fb1d4646af5339453bec0d5ebfb480cf37e1ab197a45",
+      "bytes": 1712160,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/physical.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/scores.npz": {
+      "sha256": "adfbacecef254406a0e24e534201072700720f8c1945b4935581dfb8f936bd42",
+      "bytes": 311298,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/scores.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_12.npz": {
+      "sha256": "af05ca24e86d193d5e31390dbfff83297c732e9ec4073ef10df33e991d3653a0",
+      "bytes": 15061,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_12.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_11.npz": {
+      "sha256": "1856c4a4aaf4b89b31ac4f40d89bc4d0fd6d2c6b7c8ae415b49bc8dc7eae0e2d",
+      "bytes": 15010,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_11.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_5.npz": {
+      "sha256": "04c5183da93d706e23f17c9502082392f685f9fc536a754c2f11677cff47fa2d",
+      "bytes": 13608,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_5.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/manifest.json": {
+      "sha256": "1345d030f01d49064869001b4cf4b41fc8aba3429d2d22fda4c4b7d177ccafc4",
+      "bytes": 15980,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/manifest.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_40.npz": {
+      "sha256": "4f684b9a3dd2ee2710f0d7019a00c4c1e8eee7d820e74ed735d4c3d63b527d13",
+      "bytes": 14350,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_40.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/calibration.npz": {
+      "sha256": "3d8703d076a8fae529fbe7c740e511c0e1827f1c5231c4840650c59e00dcb4f1",
+      "bytes": 68562,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/calibration.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/inputs.jsonl": {
+      "sha256": "eb7cf6f649a1fb627af7bbedb418ee69d08ce949e1d271bf601cfaed00862e30",
+      "bytes": 1997488,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/inputs.jsonl"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_30.npz": {
+      "sha256": "9b1a44b851927a2415dcf37a70435f08c754fc3fdd7b46d49d2ded1f40763e2c",
+      "bytes": 14410,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_30.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_8.npz": {
+      "sha256": "6f4c01b4929332f474ea3f80bab18195f7d5f92d951f6a3f83b898780a77e35a",
+      "bytes": 14424,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_8.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_9.npz": {
+      "sha256": "30e1b481a1b0a18b49ea54321834db56092151170292900c9b91c51e7e1924f2",
+      "bytes": 14745,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_9.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_20.npz": {
+      "sha256": "7ffa77dd4d94b25b9222bf16253c76d552c470bdbf45dbc310154a916ac9cfda",
+      "bytes": 14883,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_20.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/noise.npz": {
+      "sha256": "6a97c931bcfa088e15ea28867e53105fb325d00d410ec554aa18d59d99890c8b",
+      "bytes": 68571,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/noise.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_15.npz": {
+      "sha256": "f4505a80f00818140e15d63387fc75151d78bd7fb2c867bc2d86cea2891255a3",
+      "bytes": 15064,
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/depth_15.npz"
+    },
+    "inputs/DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/summary.json": {
+      "sha256": "49e429beb4e34561da497c01176c60a7f71e064e35452022a1c937c1b2dbd771",
+      "bytes": 5966,
+      "source": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/summary.json"
+    },
+    "inputs/DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/scores.npz": {
+      "sha256": "b26ae7fd1adfff1b346cb649dcaafec31fd8eddfb0d1c1b292ca2936da1d2844",
+      "bytes": 1754871,
+      "source": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/scores.npz"
+    },
+    "expected/provenance.json": {
+      "sha256": "6484d8bff147a66a5108416e5126a5311ed7ec2dac4dabd3cd44e8c1df2edf3d",
+      "bytes": 2256,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/weave_integration_20261004/provenance.json"
+    },
+    "expected/blind_coherent_comparison.png": {
+      "sha256": "0759d6106ebb2b5896a17edfc25f698c718b719d93fe1536c03d0f32c6ca8718",
+      "bytes": 79489,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/weave_integration_20261004/blind_coherent_comparison.png"
+    },
+    "expected/blind_coherent_comparison.pdf": {
+      "sha256": "d70873831efa83f5cbe5c277339f0f21c0d28639225e1d0773ddd7255db35ddb",
+      "bytes": 22798,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/blind_coherent_comparison.pdf"
+    }
+  },
+  "paths": {
+    "phase_spin": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production",
+    "weave": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004",
+    "neural": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation",
+    "known": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population",
+    "sky": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002"
+  }
+}

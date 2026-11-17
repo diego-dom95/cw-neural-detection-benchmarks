@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "hashes": {
+    "summary.json": "cc7094417f8a12f79663f581d94920723a88e36195589b8e504300a1461914b0",
+    "signal_phase_sensitivity.png": "2a8711ce92dc7be57363f6f603f6b71c42df2810fe3cf01007f415e2973aabb1",
+    "bootstrap.npz": "a82b3135141cefee51769059c947f2251e94652e109ff4a4b069319ce747ffea",
+    "signal_phase_sensitivity.pdf": "4bce0766b51a16e1b59d80f35c2db3b78dde0cc06b390a26f5f4e262737b1a19",
+    "d90.csv": "0cf349ffe1c5b21824a64014ada9c21186f3109dede94cf2dc943626dd8d5b1d",
+    "sensitivity.csv": "20d4ebbaaf5ee5c8dd14dc3aac8d4b43b887170aaa19f00a5a18f42d1faea4ed"
+  }
+}

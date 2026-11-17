@@ -1,0 +1,81 @@
+{
+  "schema": "cw-sensitivity-example-v1",
+  "files": {
+    "code/frozen/sensitivity/make_figures.py": {
+      "sha256": "ddf5ccd825f69e006dfff876734af3fa079765e45ef4cb594b991d8f2513821f",
+      "bytes": 9203,
+      "source": "papers/cw_detection_ResNet/revised/make_figures.py"
+    },
+    "code/compact_paper_figures.py": {
+      "sha256": "a78d1cc169ddd1b716469ecc7abc805a954620ec8cfea9486221b224aae3b42f",
+      "bytes": 10002,
+      "source": "papers/cw_detection_ResNet/revised/compact_paper_figures.py"
+    },
+    "reproduce.py": {
+      "sha256": "0e533c2229f046bb846c97d5ac929f7f3b340fdf378827188103f4a1cff02ac9",
+      "bytes": 5630,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_sensitivity.py"
+    },
+    "expected/primary_results_table.tex": {
+      "sha256": "f909c3765f7e2be4b6e9ee92f0cbab93d0e5af226dcf77522619acb625ec1be0",
+      "bytes": 230,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/tex/primary_results_table.tex"
+    },
+    "expected/sensitivity_primary_compact.png": {
+      "sha256": "77ddf38d63b8f8a3187f3e40e0339a32628ad3539ad8b4636bea9ed32dfebc3d",
+      "bytes": 162594,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/compact_figures/sensitivity_primary_compact.png"
+    },
+    "expected/manuscript_figure.pdf": {
+      "sha256": "3db920d6cd833c0790910dd87cab2065722e5c3907410c11479a5d862e3247f1",
+      "bytes": 25879,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/sensitivity_primary_compact.pdf"
+    },
+    "expected/compact_provenance.json": {
+      "sha256": "b7fbe93265f25103887b3c78324495cf73a538b18187b74243bed8c49bc216c6",
+      "bytes": 15617,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/compact_figures/figure_provenance.json"
+    },
+    "expected/original_provenance.json": {
+      "sha256": "8cf6580b646d207745467402f1e6fda66beb7a63d44628dfde73b514aacffaa4",
+      "bytes": 3914,
+      "source": "papers/cw_detection_ResNet/revised/figure_provenance.json"
+    },
+    "inputs/all_models_comparison/metrics.csv": {
+      "sha256": "32042a41b0359eabe9171571b250061250233674d382f558e0169089a13dbf72",
+      "bytes": 9046,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/all_models_comparison/metrics.csv"
+    },
+    "inputs/residual_comparison/model_1_resnet50.json": {
+      "sha256": "682368b8635c1fa3503004b39072ea7e64bbea80181b801229e1f8826bd9dc45",
+      "bytes": 5732,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_1_resnet50.json"
+    },
+    "inputs/comparison/model_2_resnet50.json": {
+      "sha256": "a4ebe3a9f97826e4b9d5d2b0ff9bc9f22ab9ae1401fcd6b2183c0d4d2c0f21c9",
+      "bytes": 5726,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_2_resnet50.json"
+    },
+    "inputs/residual_comparison/model_2_resnext50_32x4d.json": {
+      "sha256": "5a41d9efd35e79fe4ea285c1f49e9111d3f00cd9d3632df565d570ac04268bc5",
+      "bytes": 5708,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_2_resnext50_32x4d.json"
+    },
+    "inputs/convnext_comparison/model_1_convnext_tiny.json": {
+      "sha256": "49e9f11ba0d119fe78b7ead0caca4d223d34c9ee65d35d28c55aca51038d77f5",
+      "bytes": 5792,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/convnext_comparison/model_1_convnext_tiny.json"
+    },
+    "inputs/comparison/model_1_vit_base.json": {
+      "sha256": "5bc781087cdf7f1ed2b92e953480a32b0efe97887c472f39fd732791ed2ba447",
+      "bytes": 5734,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_1_vit_base.json"
+    },
+    "inputs/power/final.json": {
+      "sha256": "ff623b8ea3f6ff8e8b15a9c7f6d9b5572aa21a03a40246e011d087e19925dedc",
+      "bytes": 7401,
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/power/final.json"
+    }
+  },
+  "scope": "Local-only saved-summary reproduction of fig:sensitivity and tab:results. No checkpoint evaluation, threshold calibration, bootstrap or training. Historical receipts require public-metadata review."
+}

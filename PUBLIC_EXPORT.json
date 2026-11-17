@@ -1,0 +1,112 @@
+{
+  "schema": "cw-public-metadata-export-v1",
+  "changes": [
+    {
+      "path": "studies/coherent_reference/MANIFEST.json",
+      "original_sha256": "7b7c7963c6aa313498d1b3080e40a5cae1c86ae42363c28c653186f5559e46c3",
+      "export_sha256": "813498b61244f8a4eec3b6d922eb4b82171fd6e47b0fb35c43b6465abb6725ed"
+    },
+    {
+      "path": "studies/coherent_reference/expected/provenance.json",
+      "original_sha256": "d3c778eccd55a059f8ad2250aff38c0cca047b2589336aa0284f8aa212440f9b",
+      "export_sha256": "6484d8bff147a66a5108416e5126a5311ed7ec2dac4dabd3cd44e8c1df2edf3d"
+    },
+    {
+      "path": "studies/coherent_reference/inputs/DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/summary.json",
+      "original_sha256": "04d027c23c72a6d92c56793615c25faac41aa5b21b430f4d9853969b72fcb4ae",
+      "export_sha256": "49e429beb4e34561da497c01176c60a7f71e064e35452022a1c937c1b2dbd771"
+    },
+    {
+      "path": "studies/gap_encoding/MANIFEST.json",
+      "original_sha256": "7b95b13f66cdf5eca0932f921e2bf5e599955bdee9b773e306a663122de9cb1f",
+      "export_sha256": "56fe6ef35033cf0054e39f4169c100a53fb3a30a7a06def0efc37cd00fd415b3"
+    },
+    {
+      "path": "studies/gap_encoding/expected/provenance.json",
+      "original_sha256": "2a3848170e26519eaca42e2f3c568087b3fbe2d64a45dde6d249cb0b8013a8b5",
+      "export_sha256": "98fdbb9fd888aef173051757acd05633039199a07d32d025cb1f88f6284b9ca0"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/manifest.json",
+      "original_sha256": "28843a4acd23637b9d5c927001a37864d78c2e081288654ddbd07f75a4e684ca",
+      "export_sha256": "38f05e0e9c0d66511fb0162cc5cfc8410666bdd7826f8e42f2345641213f50e4"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/production/geometry-0/completion.json",
+      "original_sha256": "87e7c155a911ad8d112656c209da66fca7f46d3f89c0949551eee3091621541f",
+      "export_sha256": "bd36916c3ebfc750426cc6e1f1cc444dea5a41e2f91707bde5ae427a62907d36"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/production/geometry-1/completion.json",
+      "original_sha256": "0705638b56e6ea05ff9899323a4355dd25dbe29807ec3d2dee0b942ac82df5c2",
+      "export_sha256": "232ccc7aafe4f3d0e70edc4b8a8f0b58c47368d524bd327e5fe1804443fee13b"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/production/geometry-2/completion.json",
+      "original_sha256": "907926153b3d8107be196a5c70a561f2fea03905e18b321d06dfcec47a7a42ba",
+      "export_sha256": "c6b6abe10806c4264a80aff69ea8fffd1d9539c13e82f979a728d4c23d9f3e35"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/production/geometry-3/completion.json",
+      "original_sha256": "f74a3840c56b72f05a912f21bd76227e39710f32b746e8f265218915eb5224c4",
+      "export_sha256": "1d601c6eb512d46b0d8fbd84a369c40791cb08b89dae8ce87fe48458e3ca514f"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/production/summary.json",
+      "original_sha256": "ca50bbc2cb15e90b4cd8df67bac8d548bf249684fa2e8249b3c3ddd801aafcbd",
+      "export_sha256": "01dcce76e2bba3bf245ca5116e23b3061c27652f7d91830c1d082798fed1a2f1"
+    },
+    {
+      "path": "studies/gap_encoding/inputs/review_20261006/verification.json",
+      "original_sha256": "af71439b04afe22e7f92c885bbdc0b88667b28d27a8ccc34c6b3652bac8d7981",
+      "export_sha256": "622cf520ea6a6e91758bae7cef90ebe3977c06e8213c647025eaa1d552595cbe"
+    },
+    {
+      "path": "studies/observed_gaps/MANIFEST.json",
+      "original_sha256": "74b07cc14fe12b3b4583c46976e834a2e363b86418ccf6816d8e8f32f2df3dc1",
+      "export_sha256": "91e67f83c30d47bb5f019b518b250605992ef2197ce151b7ec1cfdac093b0898"
+    },
+    {
+      "path": "studies/observed_gaps/expected/provenance.json",
+      "original_sha256": "580828cdd07278f5978a5ec5f2d09f1a9b23bb193552ef53befe60f22c8dbc7a",
+      "export_sha256": "04279ae8d2d2271b6fdf9ad69b89a983bbc768829dff9295301cbe57205b7fac"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/manifest.json",
+      "original_sha256": "dd3c8304baff72cc0d4791265e0a5c1b3ca4b7aa9b083b9860503e6b319141bf",
+      "export_sha256": "1a301822eb6bdef58966bf53bab4a945ac7521c34c00ee054c6bf241f2084f38"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/production/geometry-0/completion.json",
+      "original_sha256": "b3f1c552b5038029f845f8bf845ded2206e600e0777d843d035e3e0e963e77bf",
+      "export_sha256": "bad2994bf28f5445f8de63695564a48b0ec275519ac4b6c91420c45fb0709445"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/production/geometry-1/completion.json",
+      "original_sha256": "50b07534eda2a70e5397d002e16eb49c641dd6e154fbc331735b68f9e02c19e7",
+      "export_sha256": "1b12bff60a5899273c53d4260fb13278bba673930c90f5e137369808fc791a04"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/production/geometry-2/completion.json",
+      "original_sha256": "a9db17f7af36e8c8ee07c91161d7b824f16ed30f04391012de6a384300c53989",
+      "export_sha256": "00d50157001aabc8069ed55ac0fd9715539f4c2ac5c513c8d42bfe82644e30f0"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/production/geometry-3/completion.json",
+      "original_sha256": "5c1eee8486b79dd6033050359044b29ed6ea96569aab0b0d9744398a1fafb80e",
+      "export_sha256": "10eef6341cda773c21988e9c7dec48c601d10020e4ecaa099d0bd3ff76dcfe20"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/production/summary.json",
+      "original_sha256": "68ea264bb62145ccaefc050b03ecce395f942db8449cf16f7bbf3c7dbad3d2dd",
+      "export_sha256": "e105f35399639fb3a435af7af53f8d3dfbeb57cf79ca5eedf6df1ab9435ba45b"
+    },
+    {
+      "path": "studies/observed_gaps/inputs/review_20261005/verification.json",
+      "original_sha256": "1fc4ac116757090f8ce492066f189e7de2ecbcba3e3cee41ec47d0715ecb17b9",
+      "export_sha256": "fcd01c450cd2401c372d1185c670e0380473d6c74b69bb621593f59417834fab"
+    }
+  ],
+  "path_convention": "workspace:/ identifies a historical relative research path, not an installed dependency.",
+  "scope": "Private workspace prefixes normalized in JSON keys and values; dependent hashes and byte counts updated. Scientific arrays, scores, tables, figures and frozen code are unchanged. Original private evidence remains untouched."
+}

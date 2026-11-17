@@ -1,0 +1,71 @@
+{
+  "schema": "cw-gap-figure-example-v1",
+  "files": {
+    "code/frozen/gap/export_results.py": {
+      "sha256": "a258c9381149c17d45cf169dc9c61a29389f48b118c58221fd4a00448c1abbc9",
+      "bytes": 4543,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/gap_confirmation_20261006/export_results.py"
+    },
+    "expected/gap_encoding_confirmation.csv": {
+      "sha256": "d228f48cfafeb145c5fa936e1fc3ae6b24f49dc390c761292d118fe9f377287e",
+      "bytes": 3018,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/gap_confirmation_20261006/gap_encoding_confirmation.csv"
+    },
+    "expected/gap_encoding_confirmation.png": {
+      "sha256": "459325e7a8fbf57329abe4865d28239aaa08ade0370ff03775d76b46e4845eea",
+      "bytes": 81714,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/gap_confirmation_20261006/gap_encoding_confirmation.png"
+    },
+    "expected/provenance.json": {
+      "sha256": "98fdbb9fd888aef173051757acd05633039199a07d32d025cb1f88f6284b9ca0",
+      "bytes": 692,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/gap_confirmation_20261006/provenance.json"
+    },
+    "expected/manuscript_figure.pdf": {
+      "sha256": "89f0a7826a871bc8232eaf5bf49497fb21a6aeae4a5cac02d68d8f7be8d92743",
+      "bytes": 22082,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/gap_encoding_confirmation.pdf"
+    },
+    "reproduce.py": {
+      "sha256": "218e94b0841aeab209fdc69136dac133bec0162b5a93c68146776863159ad578",
+      "bytes": 3341,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_gap.py"
+    },
+    "inputs/manifest.json": {
+      "sha256": "38f05e0e9c0d66511fb0162cc5cfc8410666bdd7826f8e42f2345641213f50e4",
+      "bytes": 1044581,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/manifest.json"
+    },
+    "inputs/production/summary.json": {
+      "sha256": "01dcce76e2bba3bf245ca5116e23b3061c27652f7d91830c1d082798fed1a2f1",
+      "bytes": 223068,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/production/summary.json"
+    },
+    "inputs/review_20261006/verification.json": {
+      "sha256": "622cf520ea6a6e91758bae7cef90ebe3977c06e8213c647025eaa1d552595cbe",
+      "bytes": 2583,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/review_20261006/verification.json"
+    },
+    "inputs/production/geometry-0/completion.json": {
+      "sha256": "bd36916c3ebfc750426cc6e1f1cc444dea5a41e2f91707bde5ae427a62907d36",
+      "bytes": 148078,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/production/geometry-0/completion.json"
+    },
+    "inputs/production/geometry-1/completion.json": {
+      "sha256": "232ccc7aafe4f3d0e70edc4b8a8f0b58c47368d524bd327e5fe1804443fee13b",
+      "bytes": 148078,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/production/geometry-1/completion.json"
+    },
+    "inputs/production/geometry-2/completion.json": {
+      "sha256": "c6b6abe10806c4264a80aff69ea8fffd1d9539c13e82f979a728d4c23d9f3e35",
+      "bytes": 148078,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/production/geometry-2/completion.json"
+    },
+    "inputs/production/geometry-3/completion.json": {
+      "sha256": "1d601c6eb512d46b0d8fbd84a369c40791cb08b89dae8ce87fe48458e3ca514f",
+      "bytes": 148078,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_confirmation_20261005_v1/production/geometry-3/completion.json"
+    }
+  },
+  "scope": "Local-only saved-summary plotting example for fig:gap-encoding. No inference, training or raw-score audit. Embedded historical manifests may contain private server paths; review before publication."
+}

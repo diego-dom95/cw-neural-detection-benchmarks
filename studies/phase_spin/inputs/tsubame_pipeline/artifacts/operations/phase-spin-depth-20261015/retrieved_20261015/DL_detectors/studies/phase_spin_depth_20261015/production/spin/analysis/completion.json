@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "hashes": {
+    "summary.json": "80037e6d068a0a4ff5c8770dacef4d50d288e60b2397d754960272539d58d6ff",
+    "d90_spindown.pdf": "172794a4ef07ed78c0d4f4dd1c53c3589349f640432fe00c4f6b651a48daf539",
+    "bootstrap.npz": "a43fdf5224e63543505e832733dcb6038ca01a08c340073ae18a836f4ab0f1a5",
+    "spindown_depth_curves.png": "6b769225de3f240ad25bcfc02c0a7ab61d2eda8a05ffcb8f0599147ee3223efb",
+    "spindown_depth_curves.pdf": "c156c10de8c06378fd9d99a3fb924fa77ecff195b367b73573c05ae04542676d",
+    "d90.csv": "dd99e1af5bc222891c057aa9e23860bd4b798fc8690d71aee5819c4d3a49a88b",
+    "d90_spindown.png": "d59ee656c0acce5974f7a69c427a947e235b22815903724f7165b8a644c23d5f",
+    "sensitivity.csv": "7055088bf55ab627fc63316e5fe61749e897b69cfaad665c700b187c09680ea9"
+  }
+}

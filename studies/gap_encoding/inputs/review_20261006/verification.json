@@ -1,0 +1,80 @@
+{
+  "status": "verified_saved_results",
+  "manifest_sha256": "38f05e0e9c0d66511fb0162cc5cfc8410666bdd7826f8e42f2345641213f50e4",
+  "summary_sha256": "01dcce76e2bba3bf245ca5116e23b3061c27652f7d91830c1d082798fed1a2f1",
+  "script_sha256": "efc0607a2acf12734e326d2f91d89b642c8c87b5e5a9bf6a98c50f0ae78b0671",
+  "checked_chunks": 3200,
+  "summary_rows": 56,
+  "bootstrap_replays": 52,
+  "bootstrap_repetitions": 2000,
+  "completions_sha256": {
+    "0": "bd36916c3ebfc750426cc6e1f1cc444dea5a41e2f91707bde5ae427a62907d36",
+    "1": "232ccc7aafe4f3d0e70edc4b8a8f0b58c47368d524bd327e5fe1804443fee13b",
+    "2": "c6b6abe10806c4264a80aff69ea8fffd1d9539c13e82f979a728d4c23d9f3e35",
+    "3": "1d601c6eb512d46b0d8fbd84a369c40791cb08b89dae8ce87fe48458e3ca514f"
+  },
+  "diagnostics": [
+    {
+      "geometry": 0,
+      "live_slots": [
+        145,
+        145
+      ],
+      "retained_squared_snr_quantiles": [
+        0.5357888871727158,
+        0.6522636772504631,
+        0.7557624037189468
+      ],
+      "maximum_outside_fraction": 0.0014911523661951332,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 24072.248737392947
+    },
+    {
+      "geometry": 1,
+      "live_slots": [
+        145,
+        145
+      ],
+      "retained_squared_snr_quantiles": [
+        0.5357880836112288,
+        0.6522646456313554,
+        0.7557532935311017
+      ],
+      "maximum_outside_fraction": 0.0013441927677256158,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 24074.682883039117
+    },
+    {
+      "geometry": 2,
+      "live_slots": [
+        145,
+        145
+      ],
+      "retained_squared_snr_quantiles": [
+        0.5331961873549088,
+        0.6552002166377556,
+        0.7604148854702057
+      ],
+      "maximum_outside_fraction": 0.0013101128460420773,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 24529.747494969517
+    },
+    {
+      "geometry": 3,
+      "live_slots": [
+        145,
+        145
+      ],
+      "retained_squared_snr_quantiles": [
+        0.533192936280313,
+        0.6552038826977884,
+        0.7604241469624261
+      ],
+      "maximum_outside_fraction": 0.001702665438188936,
+      "maximum_replay_error": 0.0,
+      "elapsed_seconds": 24156.557808717713
+    }
+  ],
+  "secondary_sha256": "796a0d76f210d483fee5dba87975dfb0cd3818685aadfc254b7cbce78c9cf6a7",
+  "scope": "Saved chunk provenance, exact aggregate reconstruction, threshold/decision recomputation, complete-input identity and deterministic statistical replay. No new waveform or GPU inference replay; one original initialization, Gaussian noise, four conditional geometries."
+}

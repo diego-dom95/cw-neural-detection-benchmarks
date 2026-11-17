@@ -1,0 +1,340 @@
+{
+  "config": {
+    "batch_size": 8,
+    "benchmark": {
+      "bin_width_hz": 0.0005555555555555556,
+      "channels_per_detector": [
+        "real",
+        "imaginary",
+        "validity"
+      ],
+      "config": {
+        "baseband_center": 0.25,
+        "false_alarm_probability": 0.01,
+        "frequency_bins": 512,
+        "maximum_spindown": 0.0,
+        "minimum_spindown": -1e-10,
+        "reference_frequency": 500.0,
+        "sample_rate": 1.0,
+        "sft_window": "tukey",
+        "sft_window_parameter": 0.001,
+        "source_bandwidth": 0.05,
+        "sqrt_sx": 1e-23,
+        "start_time": 1200300463.0,
+        "time_bins": 224,
+        "tsft": 1800.0,
+        "version": "detector-assessment-v0"
+      },
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "duration_seconds": 403200.0,
+      "first_bin_center_hz": 499.88277777777773,
+      "fixed_heterodyne_hz": 499.775,
+      "last_bin_center_hz": 500.16666666666663,
+      "nominal_input_bandwidth_hz": 0.28444444444444444,
+      "reference_epoch_gps": 1200502063.0,
+      "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+      "status": "provisional; spectral coverage and real-data window parity pending",
+      "window": {
+        "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)",
+        "parameter": 0.001,
+        "type": "tukey"
+      }
+    },
+    "bootstrap_seed": 20260925021,
+    "counts": {
+      "calibration": 10000,
+      "noise": 10000,
+      "signals": 2048
+    },
+    "depths": [
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      20,
+      30,
+      40
+    ],
+    "models": [
+      {
+        "kind": "vit",
+        "masked": false,
+        "name": "baseline_4701",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/vit/best.pt",
+        "sha256": "527c9dc5039f3f31d331e128f9a033b03bee5afbcff331180c8b3204435eed9c"
+      },
+      {
+        "kind": "resnet",
+        "masked": false,
+        "name": "resnet",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/resnet/best.pt",
+        "sha256": "d655aadeb249bd40b0b62428c99da120760761e8754284d3b36e6cca63d5d9b8"
+      }
+    ],
+    "nominal_fap": 0.01,
+    "primary_depths": [
+      5,
+      11
+    ],
+    "schema": 1,
+    "scope": "Paired rectangular/Tukey frozen-model transfer",
+    "seeds": {
+      "calibration": 20260925011,
+      "noise": 20260925012,
+      "signals": 20260925013
+    },
+    "smoke_checkpoints": false,
+    "training_initializations": [
+      {
+        "kind": "vit",
+        "masked": false,
+        "name": "baseline_4701",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/vit/best.pt",
+        "sha256": "527c9dc5039f3f31d331e128f9a033b03bee5afbcff331180c8b3204435eed9c"
+      },
+      {
+        "kind": "vit",
+        "masked": false,
+        "name": "baseline_5701",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/vit_seed5701/best.pt",
+        "sha256": "d3ef3ed3344c37914ca5bdb587606edd406e21618ba61b76c5529932582550c8"
+      },
+      {
+        "kind": "vit",
+        "masked": false,
+        "name": "baseline_6701",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/vit_seed6701/best.pt",
+        "sha256": "b2845193d39e41614fb73e6e1264cd7d52864663e3eb8282af00d62a705f45cd"
+      }
+    ],
+    "training_seed_base": 20260924500,
+    "window_batch_size": 8
+  },
+  "config_sha256": "87ca113812239b01a3f2fa444a474e6fec4c8e634dd7e230e9769ab9da10fad1",
+  "benchmark": {
+    "config": {
+      "version": "detector-assessment-v0",
+      "start_time": 1200300463.0,
+      "time_bins": 224,
+      "frequency_bins": 512,
+      "tsft": 1800.0,
+      "reference_frequency": 500.0,
+      "source_bandwidth": 0.05,
+      "minimum_spindown": -1e-10,
+      "maximum_spindown": 0.0,
+      "sqrt_sx": 1e-23,
+      "sample_rate": 1.0,
+      "baseband_center": 0.25,
+      "false_alarm_probability": 0.01,
+      "sft_window": "rectangular",
+      "sft_window_parameter": 0.0
+    },
+    "sha256": "68a159538a1d5b400c6e2a065561f83e0ffb9154ef850502a9fcd6702bd17c30",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "channels_per_detector": [
+      "real",
+      "imaginary",
+      "validity"
+    ],
+    "duration_seconds": 403200.0,
+    "reference_epoch_gps": 1200502063.0,
+    "bin_width_hz": 0.0005555555555555556,
+    "nominal_input_bandwidth_hz": 0.28444444444444444,
+    "first_bin_center_hz": 499.88277777777773,
+    "last_bin_center_hz": 500.16666666666663,
+    "fixed_heterodyne_hz": 499.775,
+    "window": {
+      "type": "rectangular",
+      "parameter": 0.0,
+      "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+    },
+    "status": "provisional; spectral coverage and real-data window parity pending"
+  },
+  "training_benchmark": {
+    "config": {
+      "version": "detector-assessment-v0",
+      "start_time": 1200300463.0,
+      "time_bins": 224,
+      "frequency_bins": 512,
+      "tsft": 1800.0,
+      "reference_frequency": 500.0,
+      "source_bandwidth": 0.05,
+      "minimum_spindown": -1e-10,
+      "maximum_spindown": 0.0,
+      "sqrt_sx": 1e-23,
+      "sample_rate": 1.0,
+      "baseband_center": 0.25,
+      "false_alarm_probability": 0.01,
+      "sft_window": "tukey",
+      "sft_window_parameter": 0.001
+    },
+    "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "channels_per_detector": [
+      "real",
+      "imaginary",
+      "validity"
+    ],
+    "duration_seconds": 403200.0,
+    "reference_epoch_gps": 1200502063.0,
+    "bin_width_hz": 0.0005555555555555556,
+    "nominal_input_bandwidth_hz": 0.28444444444444444,
+    "first_bin_center_hz": 499.88277777777773,
+    "last_bin_center_hz": 500.16666666666663,
+    "fixed_heterodyne_hz": 499.775,
+    "window": {
+      "type": "tukey",
+      "parameter": 0.001,
+      "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+    },
+    "status": "provisional; spectral coverage and real-data window parity pending"
+  },
+  "counts": {
+    "calibration": 10000,
+    "noise": 10000,
+    "signals": 2048
+  },
+  "depths": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    20,
+    30,
+    40
+  ],
+  "seeds": {
+    "calibration": 20260925011,
+    "noise": 20260925012,
+    "signals": 20260925013
+  },
+  "mask": "full",
+  "live_fractions": [
+    1.0,
+    1.0
+  ],
+  "smoke": false,
+  "models": [
+    {
+      "kind": "vit",
+      "masked": false,
+      "name": "baseline_4701",
+      "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/vit/best.pt",
+      "sha256": "527c9dc5039f3f31d331e128f9a033b03bee5afbcff331180c8b3204435eed9c"
+    },
+    {
+      "kind": "resnet",
+      "masked": false,
+      "name": "resnet",
+      "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/resnet/best.pt",
+      "sha256": "d655aadeb249bd40b0b62428c99da120760761e8754284d3b36e6cca63d5d9b8"
+    }
+  ],
+  "source_hashes": {
+    "DL_cw/models/vit_bsed.py": "b807be6ea31c0e699b65b43d32781aff32bac810b6f57786136f9abae13c06e3",
+    "DL_detectors/__init__.py": "ed37bb3437c8a270e72488eb1a8304def0ea8440916ec06a2426193e2dfd2377",
+    "DL_detectors/attribution.py": "f51bb106679f56b859a34fb41d44dc5a12dc7e1ec0ff266dd5765ed1530d11fa",
+    "DL_detectors/band_power.py": "be3b32d0f1a3cd499725cfe816a3e9122612e0ae15648ed1e123256590abf99a",
+    "DL_detectors/benchmark.py": "7b26b3e6790548e8b5a9489ff44a89310a7e3d2495f1a0a565cd16c23a80d1a6",
+    "DL_detectors/compare_budgets.py": "bf237bf9348e12b38d12ff6c7f8fb1c07990934fce755a8d050ee68e9e7a987f",
+    "DL_detectors/compare_models.py": "c21e7f18c3ec68add1f81cdb1441a6dd7d1a50108b9ea5d91aa85549c40e65fc",
+    "DL_detectors/compare_saved_scores.py": "0572837271d88b8cc17b3ef23550de0b4839a99d0218ea42f29c8e18d99b1e7d",
+    "DL_detectors/data.py": "26bdd656f8ed197ad26306f5fa0890e71bf6db199acae5520ebce94cc7e4839d",
+    "DL_detectors/diagnose_amplitude.py": "2b54e171c231e3eafea09cc0a0bb100b840853e209048e88849c633d863778ff",
+    "DL_detectors/distributed_train.py": "badd8afd6ae9f1c3ffe0cb89b1ef65b69c97762f3e51099a73b420929c1c69be",
+    "DL_detectors/evaluation.py": "acfbb2bc3e3ea572b854154096b7ab891086137fe5aeeacf1e43668a582d718b",
+    "DL_detectors/explain_checkpoint.py": "f89efb3ad86e47705c41a4ee16552a7001beb661b8a409480519df2c40fcd3ec",
+    "DL_detectors/inputs.py": "1276081267930e11ec52229c759262c5fdd3eb704ae2f4e1272822c126c7e037",
+    "DL_detectors/models.py": "077b02b9b0a5695051bd37115a254de334e7eadcb418bc3934eb42fa3de110a7",
+    "DL_detectors/pilot.py": "ee0539e9ca5699f45313f35c17cbdc86460347fb34be587d996b94243f69f2ed",
+    "DL_detectors/plot_power_comparison.py": "1aed9038811ed277f413b0304df89e328e27ff35e2b3f03cadd3e08081430d3f",
+    "DL_detectors/plot_run.py": "541f681aa0fae72176b9be8619351f528f96d84b45ae62fba9ac890fc2d3f8ee",
+    "DL_detectors/plot_training_comparison.py": "5399f78e8ea30b62f173e67b3074cabee4e0264fc07ad3540b14cc8f3664e084",
+    "DL_detectors/recovery.py": "47843bf4ead2f5c6038f12856e9a90e4afbc2e13fb19adc5d8b8c76b30c990c4",
+    "DL_detectors/replot_attribution.py": "3237ec08940fc70ef05c2f6c22624e06d441a591bf9712af54b0786c0bbef2ce",
+    "DL_detectors/smoke.py": "9f31c53e154e484665a3207ce122ffa79ea57658159564d2255543dfb31afde0",
+    "DL_detectors/studies/gap_finetune_20260923/analyze.py": "3c0171123d6de3883ff5355b65af408a0724fe27480cd79cbd9c81b181b3f18e",
+    "DL_detectors/studies/gap_finetune_20260923/launch.py": "0c9e4a22d21551bfee0873893411fa796f68ac9097f4ecd274e55db42134e360",
+    "DL_detectors/studies/gap_finetune_20260923/method.py": "4f32bfcaa9a0437b7a1a90261b31babb473818495fda5269c428d568c9baa827",
+    "DL_detectors/studies/gap_finetune_20260923/test_method.py": "2fb79e42a0687a57a259d008a810738dcb9734d9a4e9c7d5615a828f076076c3",
+    "DL_detectors/studies/gap_finetune_20260923/worker.py": "86a3a695cda89483361216a57ecb24527fa563e2bcd437da23b5613088e9bc9d",
+    "DL_detectors/studies/gap_validation_20260924/PROTOCOL.md": "192e4d2a453d0013564a8f5ad4d8365f60363a5dbc2e8d81cd97caf3c4da2c15",
+    "DL_detectors/studies/gap_validation_20260924/analyze.py": "a962ac4deaa4ed57e92f0d09e4c52186e249552a02629294d2295502f9f8cb4f",
+    "DL_detectors/studies/gap_validation_20260924/common.py": "ac812093ed412634191307a05382715df2fa546e3f7875bc52f49e6e67cb3168",
+    "DL_detectors/studies/gap_validation_20260924/launch.py": "41db5419f0fe02d98fc9440aa596cabe62a65ab76645a7744e3b0f0a8a337955",
+    "DL_detectors/studies/gap_validation_20260924/prepare.py": "191058f2bb04eb3562fa83b8a892a984ce18d39bdf7c60d0bf369d9e4895474a",
+    "DL_detectors/studies/gap_validation_20260924/test_validation.py": "d3a8a920f92ff49c38e5c6e2c8bba767f27421190c5e1b5e51d65b764379e8c7",
+    "DL_detectors/studies/gap_validation_20260924/worker.py": "ae5f5ab595d7869db5e8f70aca0db701e54167e5948724dbb0fa2b53bcfa4735",
+    "DL_detectors/summarize_repeats.py": "54144ca109db0cc755df440d8a8dfb8f8a71364aae9e82dd2e9614ac343b95e7",
+    "DL_detectors/train.py": "159a908d3fa11b9c7d24d3ed9a37a1be78029a4b269749dc952e124e673bd2d8",
+    "DL_detectors/validate_coverage.py": "533667ade010445984f6880640e1b800621ce90ed0f232956724a97d11359ae9",
+    "DL_detectors/validate_generation.py": "adab64ac4495849dc78652db54ee8677d6a6893aea5c5e54db1e97bf054f5b54",
+    "DL_detectors/validation.py": "e4720e1c40d705931edffabe1413e3f44ea1a15fc3a008dfdad88cc9c81b3e6c",
+    "DL_detectors/vit_search.py": "98c62666090ad86f43ad1771546fddd8d0ce7713e69daf6f6a4bc1ea25b713a4",
+    "pytorch_cw/__init__.py": "c82ea95a07216c9f1ce0a9b484ad121b2dd17d47bbb7659dcfb3f6005240f810",
+    "pytorch_cw/allsky.py": "264593bdd4715562068564a709bbb854da124c3ccf343201c51471a50985183f",
+    "pytorch_cw/allsky_oracle.py": "bfb1d59445ff4583f04bb0b151a307e530ad2c2fb73ea3430697ed9a79ba863e",
+    "pytorch_cw/benchmark_coherent_weave.py": "09c54bc63772a35e99b7c3fa3c7796f252d4551a9991ad9e9cd70b6dc7dd0546",
+    "pytorch_cw/benchmark_generator.py": "6337a6a0b514cc7f1eb2df7783b57727f2d806db668417e5e9fe67d3782c732a",
+    "pytorch_cw/benchmark_resampling.py": "80c9c0d3657da1e4c58890458dfafa868ac08d6dac50a05f8d42f6de3a0cc70b",
+    "pytorch_cw/build_coherent_weave_bank.py": "c2d4bd60b359f80f2c8e943d28b283b5dbcb6eefd01ab5adc0b8c099b26818fe",
+    "pytorch_cw/coherent_weave.py": "18ba52bfbe15c953a2345b4b40fb65ca51db2b2c18c3111f571c96ae3ca55afa",
+    "pytorch_cw/dataset.py": "aa966780a2f4c69b49013563c1156e4f516470d2d655cf86a4c4773c4e71c8d7",
+    "pytorch_cw/evaluate_direct_demod_benchmarks.py": "2fe9f498791f1ed5dd175a1f81287bc4f4ac87afa11719dcbe0cb5b81c9addf5",
+    "pytorch_cw/evaluate_fstat_weave_benchmarks.py": "c2d8ec31635c93d7f6b15df4d86b99616b04094f436afe67726181eca4448469",
+    "pytorch_cw/fstat_oracle.py": "c81fb01258c8aa7a70edde75b00f8beace3dba742c457b713ee1e685040d1ef3",
+    "pytorch_cw/fstatistic.py": "af9d77c68543838cb5b39d1334a6b9944e81b94810ebdd59609dfa98fd462453",
+    "pytorch_cw/line_artifacts.py": "15e48f65b72018310f799895556fb758123090d5d9cab840229abf200de23125",
+    "pytorch_cw/line_oracle.py": "d83419b8406e2980e1113a2437ff61178ee627b5d2bf85f8d2749196306f048f",
+    "pytorch_cw/line_robust.py": "75bf21b7a3cb8014a312efc3d3ddf6335e4885e7a15167e712e7a7f4b3f5346c",
+    "pytorch_cw/makefakedata_oracle.py": "957c096e7876d075d2e2e11836dd8fdb383116d56864c00da7a755c4edc27866",
+    "pytorch_cw/oracle.py": "ab4e65d017b4ee1641ea8bb66ebc9f76d27c82455416b532b6c66bd2e225736c",
+    "pytorch_cw/resamp_oracle.py": "1fef7a77113fc6f5b1a4ae2a49b11ba30e8081db438125897a5600b4da3f11c5",
+    "pytorch_cw/resampling.py": "83d05908fb3bbf5b59ec30e15f033549e169621eda8a904bb171247ac09227c6",
+    "pytorch_cw/sensitivity_benchmarks.py": "a17712fb0cba74295e5f483b7badaa9889ef22ef512a37ba8273494a1469463c",
+    "pytorch_cw/sft_windows.py": "8bcd4a2964d6a66d79e60c562d05a2feb9c1abd3bbc9601bbe9018bb1abbf063",
+    "pytorch_cw/simulator.py": "933fbb691898d34e9c2107c557337d914aa09b76d3b1dd6cca3594ec73f69be4",
+    "pytorch_cw/trajectory.py": "05a43d9fed3dae8151b428beb79aa72f165d9f8a813b16a4345d610c0e63f7b2",
+    "pytorch_cw/validate_allsky.py": "19dba5ae7de730b8d5024bd83dc3a48819c1899a270fc77194adf6406079f13d",
+    "pytorch_cw/validate_directed_weave_search_parity.py": "2eddf56a5ee34e2f74b646c0e385ce632cbfdb11debb291bc873468305fa9a79",
+    "pytorch_cw/validate_fstat_parity_matrix.py": "8b2f9d3ce8c3ce07017c4c3a64663cea22df06b008288ee45bf35cf6908330a9",
+    "pytorch_cw/validate_p0a.py": "e2c328128405b06dc032ada8e7a77ab3bb4c587dd45e0cbf5ff34216f7c676f5",
+    "pytorch_cw/validate_targeted_cql.py": "70f5c80feaee7d123262e2f9b45a7cf20271df7a091a7532160b49e0ad02f24e",
+    "pytorch_cw/validate_weave_parity.py": "05a498cca5c0f21bf94376281c65aa011b7b3f04f3dddf4fdee6f95876ead6da"
+  },
+  "own_source_hashes": {
+    "/release/source/DL_detectors/studies/window_transfer_20260925/__init__.py": "8d2eabf33ae248f9d0867d026dff88a4add0038ee400f323e50554c22ccc17b9",
+    "/release/source/DL_detectors/studies/window_transfer_20260925/test_worker.py": "4130e7a633c188b5f91a264d52b49b429f583825ee07bd3e4e7a6aed707045d0",
+    "/release/source/DL_detectors/studies/window_transfer_20260925/worker.py": "4bc6d20635b2dcf92171a68d2e118b48ed7391f87f615374a0b0e1bdc4d3ee6b"
+  },
+  "ephemerides": {
+    "/release/source/lalsuite/lalpulsar/lib/earth00-40-DE405.dat.gz": "4995647b2c47617c90804ad0bc814ce42b426f1e5015a90cf939bcdd0c20ea67",
+    "/release/source/lalsuite/lalpulsar/lib/sun00-40-DE405.dat.gz": "0b132dc5a712ebc16661a10cb88409e2577c16723c64f98e9b9b4d265510700f"
+  },
+  "gpu": "NVIDIA H100",
+  "torch": "2.5.1+cu124",
+  "noise": "Shared underlying real Gaussian time samples; unit-mean-square window then rFFT; no DC/Nyquist",
+  "pairing": "Separate source and noise RNGs reset for each depth; raw-noise and parameter hashes must agree between windows",
+  "batch_size": 8,
+  "threshold": "Independent 1% calibration for each model and window",
+  "search": "Maximum model score over the unchanged complete 512-bin input scan"
+}

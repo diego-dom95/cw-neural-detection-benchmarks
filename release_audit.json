@@ -1,0 +1,5 @@
+{
+  "status": "no_flagged_text",
+  "findings": [],
+  "scope": "Bounded text scan; licensing and human publication approval are separate release gates."
+}

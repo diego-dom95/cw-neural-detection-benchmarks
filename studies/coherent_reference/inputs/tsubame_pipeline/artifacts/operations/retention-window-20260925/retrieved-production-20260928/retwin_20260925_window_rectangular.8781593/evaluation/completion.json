@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "smoke": false,
+  "elapsed_seconds": 5892.165945663117,
+  "masks": [
+    "full"
+  ],
+  "models": [
+    "baseline_4701",
+    "resnet"
+  ],
+  "peak_gpu_memory_bytes": 1286306816,
+  "hashes": {
+    "depth_7.npz": "0d1df0815feb2d920ea92e180ce705cc87a4bdfa69b6bfb5613d41e980bb98f8",
+    "depth_10.npz": "b7361093b3b232722e877fa3749c396002deab871f491e09c0866a2129700d44",
+    "depth_3.npz": "4c9e1b35e8d50e38caa3e2c89febd34ad0ed246acde46cf4e3d5648e90352cdc",
+    "physical.npz": "4dd3fd5e6b8c177ae898fb1d4646af5339453bec0d5ebfb480cf37e1ab197a45",
+    "scores.npz": "adfbacecef254406a0e24e534201072700720f8c1945b4935581dfb8f936bd42",
+    "depth_12.npz": "af05ca24e86d193d5e31390dbfff83297c732e9ec4073ef10df33e991d3653a0",
+    "depth_11.npz": "1856c4a4aaf4b89b31ac4f40d89bc4d0fd6d2c6b7c8ae415b49bc8dc7eae0e2d",
+    "depth_5.npz": "04c5183da93d706e23f17c9502082392f685f9fc536a754c2f11677cff47fa2d",
+    "manifest.json": "1345d030f01d49064869001b4cf4b41fc8aba3429d2d22fda4c4b7d177ccafc4",
+    "depth_40.npz": "4f684b9a3dd2ee2710f0d7019a00c4c1e8eee7d820e74ed735d4c3d63b527d13",
+    "calibration.npz": "3d8703d076a8fae529fbe7c740e511c0e1827f1c5231c4840650c59e00dcb4f1",
+    "inputs.jsonl": "eb7cf6f649a1fb627af7bbedb418ee69d08ce949e1d271bf601cfaed00862e30",
+    "depth_30.npz": "9b1a44b851927a2415dcf37a70435f08c754fc3fdd7b46d49d2ded1f40763e2c",
+    "depth_8.npz": "6f4c01b4929332f474ea3f80bab18195f7d5f92d951f6a3f83b898780a77e35a",
+    "depth_9.npz": "30e1b481a1b0a18b49ea54321834db56092151170292900c9b91c51e7e1924f2",
+    "depth_20.npz": "7ffa77dd4d94b25b9222bf16253c76d552c470bdbf45dbc310154a916ac9cfda",
+    "noise.npz": "6a97c931bcfa088e15ea28867e53105fb325d00d410ec554aa18d59d99890c8b",
+    "depth_15.npz": "f4505a80f00818140e15d63387fc75151d78bd7fb2c867bc2d86cea2891255a3"
+  }
+}

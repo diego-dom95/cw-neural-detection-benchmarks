@@ -1,0 +1,36 @@
+{
+  "source_count": 14400,
+  "cells": 72,
+  "sources_per_cell": 200,
+  "max_relative_squared_snr_error": 1.1835779467617158e-08,
+  "minimum_retained_energy_fraction": 0.999560877462763,
+  "thresholds": [
+    -0.5590697526931763,
+    -4.069791793823242,
+    4754.10546875
+  ],
+  "noise_fap": [
+    0.0114,
+    0.0097,
+    0.008
+  ],
+  "source_hashes": {
+    "results/evaluation/physical.npz": "c60123fa5d17ac6942eb7e0593a8915672b65d4046be67ff8edb33776644e391",
+    "results/evaluation/scores.npz": "7e7ee3926bee38390b57417fb0c5b0be4b620110c0f30152c6f24d5a62dd39a4",
+    "results/evaluation/manifest.json": "06002eebfe1c5c8781602ffbe8b137c85ac4ba87cdb0da00bd18650f5e746d42",
+    "results/evaluation/calibration.npz": "c71b4f92cf50914c39f8ade6d74f223b9abb1d36d98137f393915299d22e6966",
+    "results/evaluation/inputs.jsonl": "62e012cd52933e46bddf2e29bd45345d1e26a516ea9a0c7e49d9d08faeb265e6",
+    "results/evaluation/signals.npz": "7f7b871b35ce9399c8fe2e3ae04e1c37ff4c8b986fc61e9ec7030dfc01aa7724",
+    "results/evaluation/noise.npz": "700243784d0c56baa60ff713f8ad80ce02d8ee714d0b30dbb207fa4c05efa494",
+    "results/analysis/pilot_sky_snr22.png": "e8d4c20c12fd3644cc17337b8f5e73347e8a9211e7840fda3d49b4a6686ae050",
+    "results/analysis/pilot_recovery.png": "3eef1be3646bde0583e60ab5b2e7e476699cdb03581503e5b871b886ea0f5556",
+    "results/analysis/summary.json": "f0d6d7d439c873215b305291e0e128107d5dab9308751da7ccbb6d76aa59deb3",
+    "results/analysis/pilot_sky_snr24.png": "e546a5ac924b5b80f8564ead1f1bb7e03035cd67aa0825e10435d9ca07c98c80",
+    "results/analysis/pilot_recovery.pdf": "36c7ecfd38615ea90ecd2bae175943ee2ec6391fa8b5be002daf34d063f58d8f",
+    "results/analysis/pilot_sky_snr20.png": "83aec4a3412726cd103c35810916c983e9f090065a8bb83daa6cfd5578c70be1",
+    "results/analysis/pilot_sky_snr24.pdf": "fe25616d2e66c3e3bd64f54728699e7b29839857452b49a12f21fa000a90b80b",
+    "results/analysis/pilot_sky_snr22.pdf": "fad276f438bd5c2872666bf3c3b8d6ca32fd052835000b93ebc63b3b4b7f83bd",
+    "results/analysis/recovery.csv": "dff3782950b195719d041c8baf57ed9a4e59ea95f3506e11969950076fcd1a0e",
+    "results/analysis/pilot_sky_snr20.pdf": "3cd6f13c256f663408beb386d20cfe04610923a5d6d72cde28f0e7dec8b4c3a4"
+  }
+}

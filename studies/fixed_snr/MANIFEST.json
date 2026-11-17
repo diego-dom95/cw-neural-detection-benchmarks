@@ -1,0 +1,214 @@
+{
+  "schema": "cw-extended-example-v1",
+  "study": "fixed_snr",
+  "review": "fixed_snr_integration_20261003",
+  "script": "export_figures.py",
+  "figures": [
+    "fixed_snr_profiles",
+    "fixed_snr_sky"
+  ],
+  "labels": [
+    "fig:fixed-snr-profiles",
+    "fig:selection-sky"
+  ],
+  "scope": "Replot audited fixed-network-SNR profiles and equal-area sky cells from saved summaries. Verify archived dependency hashes. No new inference, source simulation or bootstrap. The 72 sky cells each contain 200 sources; no spatial interpolation is added.",
+  "files": {
+    "reproduce.py": {
+      "sha256": "4e0b13cdaa619145bd16ecf5a91973a239ac5d125500705deadd1ff5c28f3812",
+      "bytes": 6344,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_extended.py"
+    },
+    "code/frozen/study/export.py": {
+      "sha256": "6109a4e3eb46059a39ffc9d41711902086d90f8435cf864917f18ebf99c050a8",
+      "bytes": 5439,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/fixed_snr_integration_20261003/export_figures.py"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/completion.json": {
+      "sha256": "dffe6acc04d5e40507ada5eb48efdedead93406f49e749cf39fb5a5cab8367c2",
+      "bytes": 1504,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/verification.json": {
+      "sha256": "43ff3a0e1ddb81a13f1aa11a01689c8650617f979a12650d66e95ba8e75971b4",
+      "bytes": 2209,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/verification.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/summary.json": {
+      "sha256": "9c6e9bfb04aed3ce2e8a1c4af0d05d0d4309a961e86e55bffe5772e43c8efbb9",
+      "bytes": 9480,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/summary.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_tests.csv": {
+      "sha256": "3da8ef8c26a981acc4f7c8733e63859948d5de28b467c06cdf4b6be8190219e0",
+      "bytes": 1288,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_tests.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles.csv": {
+      "sha256": "aa13585cf1c8df9d90fc3d6947bb4325a23725dd66bf67d5564d0c2cbdaa9c53",
+      "bytes": 30151,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/diagnostic_arrays.npz": {
+      "sha256": "6f77c9b46ceeb0b2ffa6c5a9f1d19b6585af3556783226ce2d256f72176e39a1",
+      "bytes": 2318717,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/diagnostic_arrays.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr20.png": {
+      "sha256": "9088f4001359d598596992dc02e1bbd60a8166f4843db5bc19a0bc75855bc6e1",
+      "bytes": 114076,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr20.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr20.pdf": {
+      "sha256": "8edab5d23297423f922458a6b7bc6d49addb5724813091d0f249da5a1837ed25",
+      "bytes": 31356,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr20.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr22.png": {
+      "sha256": "8316af9df3c827d12bf9f76f4a63461ac5e72ce0b83a3924c45f52d0f13514b9",
+      "bytes": 124385,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr22.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr22.pdf": {
+      "sha256": "3d0ccd69abed914f643af85ac19efc4f0152590be9dc687f3b5cdfd1ad308530",
+      "bytes": 31449,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr22.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr24.png": {
+      "sha256": "4cfbdd475fc0b5cffbf04308f10a336053dc040b9e069e6105b916d1d7ef1e78",
+      "bytes": 118591,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr24.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr24.pdf": {
+      "sha256": "335c94f003467c1b52870489d038d240e74756077d309cc99b31646d7f145f1e",
+      "bytes": 31352,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/physical_profiles_snr24.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_residuals_snr22.png": {
+      "sha256": "bc2ae37553e5df57c9d075b3604585609b1dd5387c1b85a76f01a54d09fb8369",
+      "bytes": 301243,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_residuals_snr22.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_residuals_snr22.pdf": {
+      "sha256": "aee0ace3893ecc265279bd697f88590c6738910b00eb4f4f1e523fbe58ab2bf6",
+      "bytes": 75588,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/sky_analysis_v1/sky_residuals_snr22.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/completion.json": {
+      "sha256": "0cc8bbb94d5744e039752766d61a4181cb6e53d404837bd4fec93242be971fc6",
+      "bytes": 1070,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr22.png": {
+      "sha256": "e8d4c20c12fd3644cc17337b8f5e73347e8a9211e7840fda3d49b4a6686ae050",
+      "bytes": 169523,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr22.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_recovery.png": {
+      "sha256": "3eef1be3646bde0583e60ab5b2e7e476699cdb03581503e5b871b886ea0f5556",
+      "bytes": 123682,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_recovery.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/summary.json": {
+      "sha256": "f0d6d7d439c873215b305291e0e128107d5dab9308751da7ccbb6d76aa59deb3",
+      "bytes": 52551,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/summary.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr24.png": {
+      "sha256": "e546a5ac924b5b80f8564ead1f1bb7e03035cd67aa0825e10435d9ca07c98c80",
+      "bytes": 171888,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr24.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_recovery.pdf": {
+      "sha256": "36c7ecfd38615ea90ecd2bae175943ee2ec6391fa8b5be002daf34d063f58d8f",
+      "bytes": 21166,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_recovery.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr20.png": {
+      "sha256": "83aec4a3412726cd103c35810916c983e9f090065a8bb83daa6cfd5578c70be1",
+      "bytes": 170351,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr20.png"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr24.pdf": {
+      "sha256": "fe25616d2e66c3e3bd64f54728699e7b29839857452b49a12f21fa000a90b80b",
+      "bytes": 45643,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr24.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr22.pdf": {
+      "sha256": "fad276f438bd5c2872666bf3c3b8d6ca32fd052835000b93ebc63b3b4b7f83bd",
+      "bytes": 45606,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr22.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/recovery.csv": {
+      "sha256": "dff3782950b195719d041c8baf57ed9a4e59ea95f3506e11969950076fcd1a0e",
+      "bytes": 784,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/recovery.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr20.pdf": {
+      "sha256": "3cd6f13c256f663408beb386d20cfe04610923a5d6d72cde28f0e7dec8b4c3a4",
+      "bytes": 45404,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/analysis/pilot_sky_snr20.pdf"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/physical.npz": {
+      "sha256": "c60123fa5d17ac6942eb7e0593a8915672b65d4046be67ff8edb33776644e391",
+      "bytes": 3630424,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/physical.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/scores.npz": {
+      "sha256": "7e7ee3926bee38390b57417fb0c5b0be4b620110c0f30152c6f24d5a62dd39a4",
+      "bytes": 643053,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/scores.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/manifest.json": {
+      "sha256": "06002eebfe1c5c8781602ffbe8b137c85ac4ba87cdb0da00bd18650f5e746d42",
+      "bytes": 6021,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/manifest.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/calibration.npz": {
+      "sha256": "c71b4f92cf50914c39f8ade6d74f223b9abb1d36d98137f393915299d22e6966",
+      "bytes": 98663,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/calibration.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/inputs.jsonl": {
+      "sha256": "62e012cd52933e46bddf2e29bd45345d1e26a516ea9a0c7e49d9d08faeb265e6",
+      "bytes": 1712830,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/inputs.jsonl"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/signals.npz": {
+      "sha256": "7f7b871b35ce9399c8fe2e3ae04e1c37ff4c8b986fc61e9ec7030dfc01aa7724",
+      "bytes": 445797,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/signals.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/noise.npz": {
+      "sha256": "700243784d0c56baa60ff713f8ad80ce02d8ee714d0b30dbb207fa4c05efa494",
+      "bytes": 98627,
+      "source": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002/results/evaluation/noise.npz"
+    },
+    "expected/fixed_snr_profiles.png": {
+      "sha256": "d3ab8f2fbcac7813a521bcf00d8e86af8eb9543e78a388b22982fedbec834a65",
+      "bytes": 86197,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/fixed_snr_integration_20261003/fixed_snr_profiles.png"
+    },
+    "expected/fixed_snr_profiles.pdf": {
+      "sha256": "d8699f4a633daa40d51f2a7e65e1abff97f0371e65ad3ec64828d29b06344326",
+      "bytes": 27268,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/fixed_snr_profiles.pdf"
+    },
+    "expected/fixed_snr_sky.png": {
+      "sha256": "d5a335bc802ce89210ef474e5fc5986ed33943c2bc72026c0ec891b73d87de5c",
+      "bytes": 91753,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/fixed_snr_integration_20261003/fixed_snr_sky.png"
+    },
+    "expected/fixed_snr_sky.pdf": {
+      "sha256": "f8838e94b755c58dfc9908c8ffb95ced5d8cbfbc80b4fe4c032b018f8f55afd6",
+      "bytes": 34690,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/fixed_snr_sky.pdf"
+    }
+  },
+  "paths": {
+    "phase_spin": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production",
+    "weave": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004",
+    "neural": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation",
+    "known": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population",
+    "sky": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "neural": {
+    "depths": [
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      20,
+      30,
+      40
+    ],
+    "pdet": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.9990234375
+      ],
+      [
+        0.9951171875,
+        0.9775390625
+      ],
+      [
+        0.95947265625,
+        0.9052734375
+      ],
+      [
+        0.87890625,
+        0.82080078125
+      ],
+      [
+        0.78369140625,
+        0.7275390625
+      ],
+      [
+        0.6923828125,
+        0.6416015625
+      ],
+      [
+        0.48046875,
+        0.4521484375
+      ],
+      [
+        0.25439453125,
+        0.22705078125
+      ],
+      [
+        0.0224609375,
+        0.0224609375
+      ],
+      [
+        0.01220703125,
+        0.009765625
+      ]
+    ],
+    "fap": [
+      0.0094,
+      0.0091
+    ],
+    "thresholds": [
+      -0.5532932281494141,
+      -4.141937732696533
+    ]
+  },
+  "input_sha256": {
+    "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/completion.json": "b57e1b44848e3136bc50d71a269e00be51d4b9ea1948c8969e8723619a4f2982",
+    "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation/scores.npz": "adfbacecef254406a0e24e534201072700720f8c1945b4935581dfb8f936bd42",
+    "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/analysis_completion.json": "bd3d4453ffc3a4b9ea21eaf144badee598c4ebcefb20aa3a88b8157005ff192b",
+    "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004/summary.json": "54d2f5c1acf8853e2f3391cd8992abdad50554b33cedc2cb4d84a65d87bf2477",
+    "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/summary.json": "49e429beb4e34561da497c01176c60a7f71e064e35452022a1c937c1b2dbd771",
+    "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population/scores.npz": "b26ae7fd1adfff1b346cb649dcaafec31fd8eddfb0d1c1b292ca2936da1d2844"
+  },
+  "figure_sha256": "d70873831efa83f5cbe5c277339f0f21c0d28639225e1d0773ddd7255db35ddb"
+}

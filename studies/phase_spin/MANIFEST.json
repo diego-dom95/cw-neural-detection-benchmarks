@@ -1,0 +1,109 @@
+{
+  "schema": "cw-extended-example-v1",
+  "study": "phase_spin",
+  "review": "phase_spin_integration_20261015",
+  "script": "plot_figures.py",
+  "figures": [
+    "signal_phase_sensitivity",
+    "d90_spindown"
+  ],
+  "labels": [
+    "fig:phase-diagnostic",
+    "fig:spindown-transfer"
+  ],
+  "scope": "Replot saved paired bootstrap draws and summaries. No signal generation, inference or bootstrap resampling. Family curves average three separately trained networks; they are not ensembles.",
+  "files": {
+    "reproduce.py": {
+      "sha256": "4e0b13cdaa619145bd16ecf5a91973a239ac5d125500705deadd1ff5c28f3812",
+      "bytes": 6344,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_extended.py"
+    },
+    "code/frozen/study/export.py": {
+      "sha256": "bc6a35cde3a849e89f88e7ec0f0796f33b0e0e770ac40b4536e86ee6e6da1253",
+      "bytes": 7839,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/phase_spin_integration_20261015/plot_figures.py"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/completion.json": {
+      "sha256": "1c568937016fea490f0c1a06ef29007d5df757fc3f4ce1f33e70e4b8ada0d30b",
+      "bytes": 604,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/summary.json": {
+      "sha256": "cc7094417f8a12f79663f581d94920723a88e36195589b8e504300a1461914b0",
+      "bytes": 16636,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/summary.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/bootstrap.npz": {
+      "sha256": "a82b3135141cefee51769059c947f2251e94652e109ff4a4b069319ce747ffea",
+      "bytes": 577416,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/bootstrap.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/sensitivity.csv": {
+      "sha256": "20d4ebbaaf5ee5c8dd14dc3aac8d4b43b887170aaa19f00a5a18f42d1faea4ed",
+      "bytes": 4952,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/sensitivity.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/d90.csv": {
+      "sha256": "0cf349ffe1c5b21824a64014ada9c21186f3109dede94cf2dc943626dd8d5b1d",
+      "bytes": 1403,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/phase/analysis/d90.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/completion.json": {
+      "sha256": "6f153bb37c827c2fb5c797ad05236f975ebcbc2c35a78620663d6bf919fd4bca",
+      "bytes": 782,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/completion.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/summary.json": {
+      "sha256": "80037e6d068a0a4ff5c8770dacef4d50d288e60b2397d754960272539d58d6ff",
+      "bytes": 46758,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/summary.json"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/bootstrap.npz": {
+      "sha256": "a43fdf5224e63543505e832733dcb6038ca01a08c340073ae18a836f4ab0f1a5",
+      "bytes": 1678229,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/bootstrap.npz"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/sensitivity.csv": {
+      "sha256": "7055088bf55ab627fc63316e5fe61749e897b69cfaad665c700b187c09680ea9",
+      "bytes": 20760,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/sensitivity.csv"
+    },
+    "inputs/tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/d90.csv": {
+      "sha256": "dd99e1af5bc222891c057aa9e23860bd4b798fc8690d71aee5819c4d3a49a88b",
+      "bytes": 4529,
+      "source": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production/spin/analysis/d90.csv"
+    },
+    "expected/reported_numbers.json": {
+      "sha256": "75ea198f21aede96bb74c35431235bebd0e3149f2ebe9615add8355c36a5d80d",
+      "bytes": 4397,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/phase_spin_integration_20261015/figures/reported_numbers.json"
+    },
+    "expected/signal_phase_sensitivity.png": {
+      "sha256": "4af1708eab693561071125f40b2f2341ff6699e39e3ef3578f935bdc9deb8df2",
+      "bytes": 124904,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/phase_spin_integration_20261015/figures/signal_phase_sensitivity.png"
+    },
+    "expected/signal_phase_sensitivity.pdf": {
+      "sha256": "291989df0ba22dbdc5bd8151f6fadebf56a1565407653f54d0763defb76e81e9",
+      "bytes": 21921,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/signal_phase_sensitivity.pdf"
+    },
+    "expected/d90_spindown.png": {
+      "sha256": "4a299ebdacc3c1119b2af3952723817c51bb87d67630f4dcf3378aa23ef2f7ac",
+      "bytes": 83909,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/phase_spin_integration_20261015/figures/d90_spindown.png"
+    },
+    "expected/d90_spindown.pdf": {
+      "sha256": "94a02a9bafa37a14a653d8c1f3f038700b7f2cbe81ec03d0df42bcd816399464",
+      "bytes": 18875,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/figures/d90_spindown.pdf"
+    }
+  },
+  "paths": {
+    "phase_spin": "tsubame_pipeline/artifacts/operations/phase-spin-depth-20261015/retrieved_20261015/DL_detectors/studies/phase_spin_depth_20261015/production",
+    "weave": "tsubame_pipeline/artifacts/operations/weave-injections-20261002/results_review_20261004",
+    "neural": "tsubame_pipeline/artifacts/operations/retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation",
+    "known": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population",
+    "sky": "tsubame_pipeline/artifacts/operations/fixed-snr-sky-20261002"
+  }
+}

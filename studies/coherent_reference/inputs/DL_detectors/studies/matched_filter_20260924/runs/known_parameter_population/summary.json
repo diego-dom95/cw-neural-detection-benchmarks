@@ -1,0 +1,270 @@
+{
+  "kind": "supplied-Doppler-parameter population-averaged sensitivity reference",
+  "benchmark": {
+    "config": {
+      "version": "detector-assessment-v0",
+      "start_time": 1200300463.0,
+      "time_bins": 224,
+      "frequency_bins": 512,
+      "tsft": 1800.0,
+      "reference_frequency": 500.0,
+      "source_bandwidth": 0.05,
+      "minimum_spindown": -1e-10,
+      "maximum_spindown": 0.0,
+      "sqrt_sx": 1e-23,
+      "sample_rate": 1.0,
+      "baseband_center": 0.25,
+      "false_alarm_probability": 0.01,
+      "sft_window": "rectangular",
+      "sft_window_parameter": 0.0
+    },
+    "sha256": "68a159538a1d5b400c6e2a065561f83e0ffb9154ef850502a9fcd6702bd17c30",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "channels_per_detector": [
+      "real",
+      "imaginary",
+      "validity"
+    ],
+    "duration_seconds": 403200.0,
+    "reference_epoch_gps": 1200502063.0,
+    "bin_width_hz": 0.0005555555555555556,
+    "nominal_input_bandwidth_hz": 0.28444444444444444,
+    "first_bin_center_hz": 499.88277777777773,
+    "last_bin_center_hz": 500.16666666666663,
+    "fixed_heterodyne_hz": 499.775,
+    "window": {
+      "type": "rectangular",
+      "parameter": 0.0,
+      "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+    },
+    "status": "provisional; spectral coverage and real-data window parity pending"
+  },
+  "summary": {
+    "threshold": 13.096664428710938,
+    "threshold_bootstrap95": [
+      12.68517780303955,
+      13.454119682312012
+    ],
+    "false_alarm_probability": 0.0098876953125,
+    "false_alarm_bootstrap95": [
+      0.0081787109375,
+      0.0125732421875
+    ],
+    "depths": [
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      90.0,
+      100.0,
+      120.0,
+      160.0,
+      200.0,
+      400.0
+    ],
+    "pdet": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9998779296875,
+      0.9986572265625,
+      0.9932861328125,
+      0.9786376953125,
+      0.9488525390625,
+      0.9127197265625,
+      0.8724365234375,
+      0.8275146484375,
+      0.7821044921875,
+      0.7353515625,
+      0.6929931640625,
+      0.608154296875,
+      0.52880859375,
+      0.390869140625,
+      0.204345703125,
+      0.1119384765625,
+      0.026123046875
+    ],
+    "pdet_bootstrap95": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.9996337890625,
+        1.0
+      ],
+      [
+        0.997802734375,
+        0.9993896484375
+      ],
+      [
+        0.991455078125,
+        0.9951171875
+      ],
+      [
+        0.9739990234375,
+        0.9820556640625
+      ],
+      [
+        0.9427490234375,
+        0.956298828125
+      ],
+      [
+        0.90380859375,
+        0.9226104736328125
+      ],
+      [
+        0.8621795654296875,
+        0.8835479736328125
+      ],
+      [
+        0.814202880859375,
+        0.8405792236328125
+      ],
+      [
+        0.768548583984375,
+        0.79652099609375
+      ],
+      [
+        0.7203338623046875,
+        0.750244140625
+      ],
+      [
+        0.6776092529296875,
+        0.7108154296875
+      ],
+      [
+        0.5914276123046875,
+        0.6262237548828125
+      ],
+      [
+        0.5119476318359375,
+        0.548095703125
+      ],
+      [
+        0.37158203125,
+        0.4100616455078125
+      ],
+      [
+        0.189202880859375,
+        0.217901611328125
+      ],
+      [
+        0.1016815185546875,
+        0.1261016845703125
+      ],
+      [
+        0.021484375,
+        0.0314971923828125
+      ]
+    ],
+    "d90_brackets": [
+      [
+        55.0,
+        60.0
+      ]
+    ],
+    "d90_linear_interpolation": 56.57878787878788,
+    "d90_bootstrap95": [
+      55.49298180460261,
+      57.88047053775743
+    ],
+    "bootstrap_bracketed_fraction": 1.0,
+    "bootstrap_repetitions": 1000,
+    "interval_scope": "pointwise two-stage bootstrap; independent calibration/test resampling; signal rows paired across depth; excludes simulator and discretization systematics"
+  },
+  "arguments": {
+    "output": "DL_detectors/studies/matched_filter_20260924/runs/known_parameter_population",
+    "device": "cuda",
+    "calibration": 16384,
+    "noise": 16384,
+    "signals": 8192,
+    "batch_size": 8,
+    "reference_depth": 50,
+    "depths": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      90,
+      100,
+      120,
+      160,
+      200,
+      400
+    ],
+    "bootstrap": 1000,
+    "seed": 2460924
+  },
+  "torch": "2.5.1+cu124",
+  "timings_seconds": {
+    "calibration": 9.623827802017331,
+    "noise": 9.053493153303862,
+    "signals": 35.99024916626513
+  },
+  "total_seconds_before_plotting": 56.415526039898396,
+  "quadratic_reconstruction_maximum_scaled_error": 5.783932473955478e-07,
+  "source_parameter_columns": [
+    "h0",
+    "cosiota",
+    "psi",
+    "phi0",
+    "alpha",
+    "delta",
+    "f0",
+    "f1"
+  ],
+  "population": "same isotropic sky/orientation, uniform frequency/spin-down priors as Benchmark",
+  "scope": "one supplied Doppler point per example; pooled noise threshold across independent random templates; signal/noise held fixed across depths; not a blind all-sky or fixed-sky targeted search",
+  "source_hashes": {
+    "workspace:/DL_detectors/studies/matched_filter_20260924/known_parameter.py": "f1f669cbc669e885b62faa2d6c1a529d805272554bf07262ceb7036e0e403184",
+    "pytorch_cw/coherent_weave.py": "5236957c9b8985e02735ad9bab4bf077d52a9f2c0f11f21190d2434dcadf7dc2",
+    "pytorch_cw/allsky.py": "264593bdd4715562068564a709bbb854da124c3ccf343201c51471a50985183f",
+    "DL_detectors/benchmark.py": "7b26b3e6790548e8b5a9489ff44a89310a7e3d2495f1a0a565cd16c23a80d1a6"
+  }
+}

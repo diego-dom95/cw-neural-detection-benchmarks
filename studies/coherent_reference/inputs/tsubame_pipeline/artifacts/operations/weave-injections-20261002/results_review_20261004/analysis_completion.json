@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "hashes": {
+    "summary.json": "54d2f5c1acf8853e2f3391cd8992abdad50554b33cedc2cb4d84a65d87bf2477",
+    "sensitivity.csv": "7a0e50f623cc122a3da7935319660e6df0aa74209b46e79a6056f790a3b40b3e",
+    "paired_analysis.npz": "31dac474a94e7874f8636c5e7fedb576bda96d933025f2d627082224c4b31763",
+    "noise_receipt_hashes.json": "02f0f0f3f77a92e534bd9b52d18598a751382591c0a460de4fc069dd67d7353b",
+    "sensitivity_and_false_alarms.pdf": "d703cd4a3eacf268777e7b956c8b1b0debf53e385e204a3b3c5954de0e8c1861",
+    "sensitivity_and_false_alarms.png": "79d6b581aca2d8cd4c96861e00e486a16d2addef7b8a986c4cdb51835c226d80"
+  }
+}

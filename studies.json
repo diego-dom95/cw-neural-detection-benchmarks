@@ -1,0 +1,55 @@
+{
+  "sensitivity": {
+    "description": "Primary architecture/readout sensitivity curves and table",
+    "coverage": [
+      "fig:sensitivity",
+      "tab:results"
+    ],
+    "level": "saved_summary_reproduction",
+    "script": "studies/sensitivity/reproduce.py"
+  },
+  "phase_spin": {
+    "description": "Signal-only phase interventions and spin-down sensitivity",
+    "coverage": [
+      "fig:phase-diagnostic",
+      "fig:spindown-transfer"
+    ],
+    "level": "saved_bootstrap_draw_reduction",
+    "script": "studies/phase_spin/reproduce.py"
+  },
+  "coherent_reference": {
+    "description": "Blind WEAVE and supplied-parameter coherent references",
+    "coverage": [
+      "fig:coherent_reference"
+    ],
+    "level": "saved_score_and_summary_reproduction",
+    "script": "studies/coherent_reference/reproduce.py"
+  },
+  "fixed_snr": {
+    "description": "Fixed-network-SNR physical profiles and sky dependence",
+    "coverage": [
+      "fig:fixed-snr-profiles",
+      "fig:selection-sky"
+    ],
+    "level": "saved_summary_reproduction",
+    "script": "studies/fixed_snr/reproduce.py"
+  },
+  "gap_encoding": {
+    "description": "Validity-channel representation of missing observations",
+    "coverage": [
+      "fig:gap-encoding"
+    ],
+    "level": "saved_summary_reproduction",
+    "script": "studies/gap_encoding/reproduce.py"
+  },
+  "observed_gaps": {
+    "description": "Observed-schedule sensitivity, false alarms and single-carrier layouts",
+    "coverage": [
+      "fig:observed-gaps",
+      "tab:observed-gap-fap"
+    ],
+    "level": "saved_score_recomputation",
+    "additional_layouts": "Historical four-panel figure and 534-Hz technical-record figure",
+    "script": "studies/observed_gaps/reproduce.py"
+  }
+}

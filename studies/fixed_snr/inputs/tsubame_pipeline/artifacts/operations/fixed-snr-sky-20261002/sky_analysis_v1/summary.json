@@ -1,0 +1,333 @@
+{
+  "seed": 202610020401,
+  "permutations": 5000,
+  "homogeneity": [
+    {
+      "snr": 20.0,
+      "model": "ViT-BASE",
+      "recovery": 0.30354166666666665,
+      "cell_min": 0.13,
+      "cell_max": 0.44,
+      "pearson": 416.8526783652049,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 2.1033279425220992e-50
+    },
+    {
+      "snr": 20.0,
+      "model": "ResNet-50 frequency-max",
+      "recovery": 0.214375,
+      "cell_min": 0.13,
+      "cell_max": 0.315,
+      "pearson": 102.24167403067598,
+      "permutation_p": 0.008198360327934412,
+      "permutation_p_holm": 0.016396720655868825,
+      "chi_square_p": 0.00895769796771258
+    },
+    {
+      "snr": 20.0,
+      "model": "10-bin power",
+      "recovery": 0.26513888888888887,
+      "cell_min": 0.17,
+      "cell_max": 0.365,
+      "pearson": 145.09179181782642,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 5.189736062634055e-07
+    },
+    {
+      "snr": 22.0,
+      "model": "ViT-BASE",
+      "recovery": 0.5754861111111111,
+      "cell_min": 0.33,
+      "cell_max": 0.745,
+      "pearson": 664.471428260382,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 3.225229123747867e-97
+    },
+    {
+      "snr": 22.0,
+      "model": "ResNet-50 frequency-max",
+      "recovery": 0.4197222222222222,
+      "cell_min": 0.27,
+      "cell_max": 0.525,
+      "pearson": 126.9480329189581,
+      "permutation_p": 0.0003999200159968006,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 5.1006659914976674e-05
+    },
+    {
+      "snr": 22.0,
+      "model": "10-bin power",
+      "recovery": 0.5040972222222222,
+      "cell_min": 0.38,
+      "cell_max": 0.625,
+      "pearson": 183.34536699889125,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 6.988960767175113e-12
+    },
+    {
+      "snr": 24.0,
+      "model": "ViT-BASE",
+      "recovery": 0.8295833333333333,
+      "cell_min": 0.605,
+      "cell_max": 0.965,
+      "pearson": 778.6216458169342,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 1.2280613219889821e-119
+    },
+    {
+      "snr": 24.0,
+      "model": "ResNet-50 frequency-max",
+      "recovery": 0.67375,
+      "cell_min": 0.58,
+      "cell_max": 0.75,
+      "pearson": 99.7561825148031,
+      "permutation_p": 0.016996600679864027,
+      "permutation_p_holm": 0.016996600679864027,
+      "chi_square_p": 0.013831983704533361
+    },
+    {
+      "snr": 24.0,
+      "model": "10-bin power",
+      "recovery": 0.7492361111111111,
+      "cell_min": 0.62,
+      "cell_max": 0.84,
+      "pearson": 191.11314207402071,
+      "permutation_p": 0.0001999600079984003,
+      "permutation_p_holm": 0.0017996400719856027,
+      "chi_square_p": 5.879826866204769e-13
+    }
+  ],
+  "regression": [
+    {
+      "snr": 20.0,
+      "model": "ViT-BASE",
+      "full_fit_nll": [
+        8839.229040515731,
+        8553.108687335727,
+        8515.71570011532
+      ],
+      "max_gradient": [
+        1.616042247576388e-06,
+        4.414637215954809e-06,
+        3.863824369676472e-06
+      ],
+      "sky_addition_deviance": 74.78597444081606,
+      "sky_addition_df": 8,
+      "sky_addition_p": 5.444208717522842e-13,
+      "cv_log_loss": [
+        0.614009093788838,
+        0.5960383881385876,
+        0.5939110278996441
+      ],
+      "observed_cell_rms": 0.0782288199060224,
+      "physical_oof_residual_cell_rms": 0.03657765866962402,
+      "sky_addition_p_holm": 3.810946102265989e-12
+    },
+    {
+      "snr": 20.0,
+      "model": "ResNet-50 frequency-max",
+      "full_fit_nll": [
+        7483.619849298644,
+        7449.456333664215,
+        7442.932441041599
+      ],
+      "max_gradient": [
+        5.23601428881193e-09,
+        3.438840121772202e-06,
+        7.611159656306654e-06
+      ],
+      "sky_addition_deviance": 13.047785245231353,
+      "sky_addition_df": 8,
+      "sky_addition_p": 0.11021601461244881,
+      "cv_log_loss": [
+        0.5199468570050726,
+        0.5192786856715582,
+        0.5194732782085593
+      ],
+      "observed_cell_rms": 0.03458019564079353,
+      "physical_oof_residual_cell_rms": 0.02933903486063483,
+      "sky_addition_p_holm": 0.44086405844979526
+    },
+    {
+      "snr": 20.0,
+      "model": "10-bin power",
+      "full_fit_nll": [
+        8328.437206063281,
+        8278.520309143221,
+        8274.075737796436
+      ],
+      "max_gradient": [
+        3.046974310194628e-06,
+        1.3994458654131847e-06,
+        6.283440306953381e-06
+      ],
+      "sky_addition_deviance": 8.889142693569738,
+      "sky_addition_df": 8,
+      "sky_addition_p": 0.3517339647515213,
+      "cv_log_loss": [
+        0.5783937251060703,
+        0.5766849562947695,
+        0.5769996381313348
+      ],
+      "observed_cell_rms": 0.044307732443908565,
+      "physical_oof_residual_cell_rms": 0.02800119910152284,
+      "sky_addition_p_holm": 0.5750544089212362
+    },
+    {
+      "snr": 22.0,
+      "model": "ViT-BASE",
+      "full_fit_nll": [
+        9816.583436721303,
+        9393.479868089315,
+        9331.051224182676
+      ],
+      "max_gradient": [
+        3.0407982876567985e-05,
+        6.278958890604258e-06,
+        5.389034737124376e-06
+      ],
+      "sky_addition_deviance": 124.85728781327634,
+      "sky_addition_df": 8,
+      "sky_addition_p": 3.2856143829761373e-23,
+      "cv_log_loss": [
+        0.6819378907968323,
+        0.654140677986052,
+        0.6501739351221107
+      ],
+      "observed_cell_rms": 0.10617451476167218,
+      "physical_oof_residual_cell_rms": 0.046070555295348994,
+      "sky_addition_p_holm": 2.9570529446785235e-22
+    },
+    {
+      "snr": 22.0,
+      "model": "ResNet-50 frequency-max",
+      "full_fit_nll": [
+        9794.911428453393,
+        9751.64728787152,
+        9739.089727565995
+      ],
+      "max_gradient": [
+        1.1237233366045984e-10,
+        7.366638587136265e-06,
+        1.4954355176399758e-06
+      ],
+      "sky_addition_deviance": 25.11512061104804,
+      "sky_addition_df": 8,
+      "sky_addition_p": 0.0014862372458364407,
+      "cv_log_loss": [
+        0.6803162015622563,
+        0.6793868857766876,
+        0.6792353958012228
+      ],
+      "observed_cell_rms": 0.04633729665969298,
+      "physical_oof_residual_cell_rms": 0.03675046832407553,
+      "sky_addition_p_holm": 0.007431186229182204
+    },
+    {
+      "snr": 22.0,
+      "model": "10-bin power",
+      "full_fit_nll": [
+        9980.83592243007,
+        9901.341728412423,
+        9895.561975300543
+      ],
+      "max_gradient": [
+        8.326183030860079e-05,
+        2.1833982488672632e-07,
+        1.254798327021689e-06
+      ],
+      "sky_addition_deviance": 11.559506223758945,
+      "sky_addition_df": 8,
+      "sky_addition_p": 0.17196599558685657,
+      "cv_log_loss": [
+        0.6931332686971661,
+        0.6891711660072833,
+        0.689594425606103
+      ],
+      "observed_cell_rms": 0.056416890625410276,
+      "physical_oof_residual_cell_rms": 0.028077003397949347,
+      "sky_addition_p_holm": 0.5158979867605697
+    },
+    {
+      "snr": 24.0,
+      "model": "ViT-BASE",
+      "full_fit_nll": [
+        6574.266377958989,
+        6173.666550655718,
+        6131.8378794475175
+      ],
+      "max_gradient": [
+        7.1086125750241536e-06,
+        5.14592104972067e-05,
+        3.3552507939793585e-06
+      ],
+      "sky_addition_deviance": 83.65734241640166,
+      "sky_addition_df": 8,
+      "sky_addition_p": 8.949776880780205e-15,
+      "cv_log_loss": [
+        0.45664708322650904,
+        0.43020615012239266,
+        0.42807310284115113
+      ],
+      "observed_cell_rms": 0.08743152082248903,
+      "physical_oof_residual_cell_rms": 0.03480991961369256,
+      "sky_addition_p_holm": 7.159821504624164e-14
+    },
+    {
+      "snr": 24.0,
+      "model": "ResNet-50 frequency-max",
+      "full_fit_nll": [
+        9093.47153585704,
+        9049.784613920161,
+        9032.430686175452
+      ],
+      "max_gradient": [
+        6.810308605054161e-06,
+        1.1263482809331649e-05,
+        3.7771953733667374e-06
+      ],
+      "sky_addition_deviance": 34.70785548941785,
+      "sky_addition_df": 8,
+      "sky_addition_p": 3.022111603717047e-05,
+      "cv_log_loss": [
+        0.6315101269599215,
+        0.630228020411096,
+        0.6298326913146396
+      ],
+      "observed_cell_rms": 0.03902234046742398,
+      "physical_oof_residual_cell_rms": 0.030847998229266205,
+      "sky_addition_p_holm": 0.00018132669622302283
+    },
+    {
+      "snr": 24.0,
+      "model": "10-bin power",
+      "full_fit_nll": [
+        8109.68842546664,
+        8036.188100877762,
+        8031.343542072063
+      ],
+      "max_gradient": [
+        2.011820257052932e-07,
+        1.0207108624982197e-06,
+        2.9208014895587553e-07
+      ],
+      "sky_addition_deviance": 9.689117611396796,
+      "sky_addition_df": 8,
+      "sky_addition_p": 0.2875272044606181,
+      "cv_log_loss": [
+        0.563191732548591,
+        0.5599484479638874,
+        0.5602159096489497
+      ],
+      "observed_cell_rms": 0.0499350948330696,
+      "physical_oof_residual_cell_rms": 0.02828146409802509,
+      "sky_addition_p_holm": 0.5750544089212362
+    }
+  ],
+  "scope": "Exploratory fixed-threshold single-checkpoint analysis; regression associations are not causal explanations"
+}

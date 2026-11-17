@@ -1,0 +1,206 @@
+{
+  "schema": "cw-observed-gap-example-v1",
+  "files": {
+    "code/frozen/observed/export_figures.py": {
+      "sha256": "d7f07d6cf8be3fb2e09f7fa73b503f52545f8b04bfce77dd933e0d198f26f18f",
+      "bytes": 5573,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/observed_gaps_20261005/export_figures.py"
+    },
+    "expected/observed_gap_recovery.png": {
+      "sha256": "ba83f1b3a6966db74c05772e81dbad9c0152e4e718ba1bec97b984c8aa59066a",
+      "bytes": 381229,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/observed_gaps_20261005/observed_gap_recovery.png"
+    },
+    "expected/observed_gap_fap_table.tex": {
+      "sha256": "4dc0ce6a4c05ce7127a108e699a09e8ebb71cc76413e54edea14b6936ccb1bd5",
+      "bytes": 136,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/observed_gaps_20261005/observed_gap_fap_table.tex"
+    },
+    "expected/provenance.json": {
+      "sha256": "04279ae8d2d2271b6fdf9ad69b89a983bbc768829dff9295301cbe57205b7fac",
+      "bytes": 1868,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/observed_gaps_20261005/provenance.json"
+    },
+    "expected/manuscript_figure.pdf": {
+      "sha256": "bb4eb1f88698ca1b70eabe3173d7baeadebe20c018122f5d65081324a1200642",
+      "bytes": 29091,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/observed_gaps_20261005/observed_gap_recovery.pdf"
+    },
+    "expected/manuscript_table.tex": {
+      "sha256": "4dc0ce6a4c05ce7127a108e699a09e8ebb71cc76413e54edea14b6936ccb1bd5",
+      "bytes": 136,
+      "source": "papers/cw_detection_ResNet/overleaf_sync/tex/observed_gap_fap_table.tex"
+    },
+    "reproduce.py": {
+      "sha256": "6f17e025cc3b9b0019e798e82dbe609f8f3ab4ec0b1684ec0a72c13b71a4c168",
+      "bytes": 10186,
+      "source": "papers/cw_detection_ResNet/reproducibility/reproduce_observed_gaps.py"
+    },
+    "code/frozen/observed/current_layout.py": {
+      "sha256": "8e56c11e48a3af0e2bd05e6893bdb60a3bcd9b4da9fed4f6199a23f15a33a4e8",
+      "bytes": 4838,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/replot_observed_gaps.py"
+    },
+    "expected/layout_provenance.json": {
+      "sha256": "4babafb672a9fcebde61e3884f17dfefda30f7ef4fe75bec4fe3cfa901b390f6",
+      "bytes": 933,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/figure_provenance.json"
+    },
+    "expected/observed_gap_recovery_500.png": {
+      "sha256": "bf44bf04610b30d04ce87a1a09264bf54c1dad124c5dcd4514e9fefeceed742c",
+      "bytes": 165338,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/observed_gap_recovery_500.png"
+    },
+    "expected/observed_gap_recovery_500.pdf": {
+      "sha256": "e0720474ebe2e220c51ef0b6c9bdde744b063aca47900fb651433e65a453ee34",
+      "bytes": 23290,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/observed_gap_recovery_500.pdf"
+    },
+    "expected/observed_gap_recovery_534.png": {
+      "sha256": "403952eecd641ec9aa506ababa7427e3d6cc5519f718e7420295325613e0f7f9",
+      "bytes": 165533,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/observed_gap_recovery_534.png"
+    },
+    "expected/observed_gap_recovery_534.pdf": {
+      "sha256": "99dab905bc72bfb33c341b3f694ae4283f019d08479f826fd4ad399f6735e138",
+      "bytes": 23332,
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/readability_20261008/observed_gap_recovery_534.pdf"
+    },
+    "inputs/manifest.json": {
+      "sha256": "1a301822eb6bdef58966bf53bab4a945ac7521c34c00ee054c6bf241f2084f38",
+      "bytes": 588920,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/manifest.json"
+    },
+    "inputs/review_20261005/verification.json": {
+      "sha256": "fcd01c450cd2401c372d1185c670e0380473d6c74b69bb621593f59417834fab",
+      "bytes": 3806,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/review_20261005/verification.json"
+    },
+    "inputs/production/summary.json": {
+      "sha256": "e105f35399639fb3a435af7af53f8d3dfbeb57cf79ca5eedf6df1ab9435ba45b",
+      "bytes": 16731,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/summary.json"
+    },
+    "inputs/production/recovery.pdf": {
+      "sha256": "07f329c0b07ec08461184fdd46dba2291460ed737916bda8ef0137df69903fe8",
+      "bytes": 32136,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/recovery.pdf"
+    },
+    "inputs/production/recovery.png": {
+      "sha256": "abfbeb98205623095f3a23e432239e4dd5f88a2d86553af49eb4215567f40bfd",
+      "bytes": 567803,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/recovery.png"
+    },
+    "inputs/production/score_distributions.pdf": {
+      "sha256": "5d1eef99a5c0b066d3f532af88c7d752c6deca4d23a2e989a4d5d4f48191db2b",
+      "bytes": 133797,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/score_distributions.pdf"
+    },
+    "inputs/production/geometry-0/completion.json": {
+      "sha256": "bad2994bf28f5445f8de63695564a48b0ec275519ac4b6c91420c45fb0709445",
+      "bytes": 473904,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-0/completion.json"
+    },
+    "inputs/production/geometry-0/scores.pt": {
+      "sha256": "367eaaeb0fcbb8cec552c277c9d2e646ddb59fa34d783f5c771d29d7ef545299",
+      "bytes": 1941598,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-0/scores.pt"
+    },
+    "inputs/production/geometry-0/paired-vit.json": {
+      "sha256": "ef0a7bdbd6d4334c04f320f8293503a197970009833d20bc631405c6f3ce7d23",
+      "bytes": 3036,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-0/paired-vit.json"
+    },
+    "inputs/production/geometry-0/paired-resnet.json": {
+      "sha256": "62c676b840858e948b0c996f86f9d9c055c96213133f4ed52b851696cd5b3310",
+      "bytes": 2973,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-0/paired-resnet.json"
+    },
+    "inputs/production/geometry-0/paired-power.json": {
+      "sha256": "fbcce608df4a1908776707e20c3d2da790d5f5db722c54f613715fc1a5334935",
+      "bytes": 2979,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-0/paired-power.json"
+    },
+    "inputs/production/geometry-1/completion.json": {
+      "sha256": "1b12bff60a5899273c53d4260fb13278bba673930c90f5e137369808fc791a04",
+      "bytes": 473903,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-1/completion.json"
+    },
+    "inputs/production/geometry-1/scores.pt": {
+      "sha256": "ef8c4294325070c0e3b955dc65195be87262aa9713e9a8affeeb187f4b250b12",
+      "bytes": 1941598,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-1/scores.pt"
+    },
+    "inputs/production/geometry-1/paired-vit.json": {
+      "sha256": "a78ed6a01469f3eb1b7a149a6589383593c4e8f038be92dd5652b333d47c13d7",
+      "bytes": 3051,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-1/paired-vit.json"
+    },
+    "inputs/production/geometry-1/paired-resnet.json": {
+      "sha256": "9dd00ce5c08ac7f91ad0fd6350dc6f45e173e4fcdf004a8d9c759e391fcde5b1",
+      "bytes": 2988,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-1/paired-resnet.json"
+    },
+    "inputs/production/geometry-1/paired-power.json": {
+      "sha256": "8f5dac9333ad8ddb2dac4436f10e86e6b7430158f49822cd9015d06e68cdd71e",
+      "bytes": 3023,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-1/paired-power.json"
+    },
+    "inputs/production/geometry-2/completion.json": {
+      "sha256": "00d50157001aabc8069ed55ac0fd9715539f4c2ac5c513c8d42bfe82644e30f0",
+      "bytes": 473904,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-2/completion.json"
+    },
+    "inputs/production/geometry-2/scores.pt": {
+      "sha256": "724fbece1fa095aec6d350abf400c6436d67c10cc1e3e74adfaa3b7463ddba74",
+      "bytes": 1941598,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-2/scores.pt"
+    },
+    "inputs/production/geometry-2/paired-vit.json": {
+      "sha256": "aec16ed72b89c08e5f385ae694f253602ce4888ec34e31c792a5f87b2146320f",
+      "bytes": 3066,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-2/paired-vit.json"
+    },
+    "inputs/production/geometry-2/paired-resnet.json": {
+      "sha256": "5e8e193a1d9989db9e4b1151eb5ab507a9fd374f72cb502b676795f23ef078e7",
+      "bytes": 2966,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-2/paired-resnet.json"
+    },
+    "inputs/production/geometry-2/paired-power.json": {
+      "sha256": "60a98168f950e1493d8e4b0bbc1619ae960286d33f99e1d81808bb611044d2ec",
+      "bytes": 2988,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-2/paired-power.json"
+    },
+    "inputs/production/geometry-3/completion.json": {
+      "sha256": "10eef6341cda773c21988e9c7dec48c601d10020e4ecaa099d0bd3ff76dcfe20",
+      "bytes": 473904,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-3/completion.json"
+    },
+    "inputs/production/geometry-3/scores.pt": {
+      "sha256": "69625b87d91558aa1ff23a8230fe4bb43d4dddb23e85235c70799228f24bd463",
+      "bytes": 1941598,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-3/scores.pt"
+    },
+    "inputs/production/geometry-3/paired-vit.json": {
+      "sha256": "157f545a65cc1f6960da7097baceec105f0329cf99d31ed23b8123739cd4afd2",
+      "bytes": 3056,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-3/paired-vit.json"
+    },
+    "inputs/production/geometry-3/paired-resnet.json": {
+      "sha256": "63be9b4b777b73f11f95ab0d2808660c53c9b04a78525f7afefd029a7a5645f8",
+      "bytes": 2967,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-3/paired-resnet.json"
+    },
+    "inputs/production/geometry-3/paired-power.json": {
+      "sha256": "81fa9359d1f8b37a9d35526a1fe489f7a27a2852c99fdd81157571f261910411",
+      "bytes": 3037,
+      "source": "cw_real_data_acq/studies/o3_20260917/paper_extension_20261003_v1/gap_pilot_20261004_v1/production/geometry-3/paired-power.json"
+    }
+  },
+  "current_layout": true,
+  "labels": [
+    "fig:observed-gaps",
+    "tab:observed-gap-fap"
+  ],
+  "scope": "Local-only saved-score figure/table reproduction. Gaussian noise with O3 observing schedules, not real strain. No inference, training, bootstrap rerun or original chunk audit. Historical metadata needs privacy and license review before publication."
+}

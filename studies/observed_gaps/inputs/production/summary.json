@@ -1,0 +1,673 @@
+{
+  "stage": "production",
+  "rows": [
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "vit",
+      "condition": "complete",
+      "threshold": -0.4551260471343994,
+      "calibration_count": 10000,
+      "heldout_alarms": 89,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0089,
+      "heldout_fap_cp95": [
+        0.007153353472805024,
+        0.010940961099560954
+      ],
+      "original_threshold_alarms": 87,
+      "recovery": [
+        1.0,
+        1.0,
+        0.7734375,
+        0.23828125
+      ],
+      "median_injection_score_change": [
+        16.09163010120392,
+        15.838793158531189,
+        14.340274572372437,
+        0.0014424324035644531
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "vit",
+      "condition": "gapped",
+      "threshold": 7.584913730621338,
+      "calibration_count": 10000,
+      "heldout_alarms": 93,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0093,
+      "heldout_fap_cp95": [
+        0.007512675855812095,
+        0.011381186049757058
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        0.97265625,
+        0.15625,
+        0.0390625,
+        0.0078125
+      ],
+      "median_injection_score_change": [
+        1.1847870349884033,
+        6.222724914550781e-05,
+        8.821487426757812e-06,
+        -4.76837158203125e-07
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "resnet",
+      "condition": "complete",
+      "threshold": -4.246361255645752,
+      "calibration_count": 10000,
+      "heldout_alarms": 128,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0128,
+      "heldout_fap_cp95": [
+        0.010689568609121108,
+        0.01520078960014569
+      ],
+      "original_threshold_alarms": 118,
+      "recovery": [
+        1.0,
+        0.9765625,
+        0.7265625,
+        0.2109375
+      ],
+      "median_injection_score_change": [
+        37.69896650314331,
+        25.763823986053467,
+        10.136042475700378,
+        0.06231284141540527
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "resnet",
+      "condition": "gapped",
+      "threshold": 5.923314094543457,
+      "calibration_count": 10000,
+      "heldout_alarms": 99,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0099,
+      "heldout_fap_cp95": [
+        0.008053309278925329,
+        0.01203989854613168
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        1.0,
+        0.82421875,
+        0.59765625,
+        0.07421875
+      ],
+      "median_injection_score_change": [
+        19.20532137155533,
+        9.510581016540527,
+        2.8756043910980225,
+        0.0005943775177001953
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "power",
+      "condition": "complete",
+      "threshold": 4753.83154296875,
+      "calibration_count": 10000,
+      "heldout_alarms": 78,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0078,
+      "heldout_fap_cp95": [
+        0.006170318592204497,
+        0.009725324126475617
+      ],
+      "original_threshold_alarms": 87,
+      "recovery": [
+        1.0,
+        0.96484375,
+        0.796875,
+        0.2421875
+      ],
+      "median_injection_score_change": [
+        5554.9794921875,
+        642.23388671875,
+        265.53466796875,
+        0.464111328125
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/500Hz",
+      "model": "power",
+      "condition": "gapped",
+      "threshold": 2580.005859375,
+      "calibration_count": 10000,
+      "heldout_alarms": 86,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0086,
+      "heldout_fap_cp95": [
+        0.006884481059514031,
+        0.010610182806281643
+      ],
+      "original_threshold_alarms": 0,
+      "recovery": [
+        1.0,
+        0.88671875,
+        0.640625,
+        0.12890625
+      ],
+      "median_injection_score_change": [
+        2916.2979736328125,
+        303.308837890625,
+        123.1827392578125,
+        0.0601806640625
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "vit",
+      "condition": "complete",
+      "threshold": -0.3366807699203491,
+      "calibration_count": 10000,
+      "heldout_alarms": 88,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0088,
+      "heldout_fap_cp95": [
+        0.0070636686927598,
+        0.010830761334579359
+      ],
+      "original_threshold_alarms": 96,
+      "recovery": [
+        1.0,
+        0.98046875,
+        0.76171875,
+        0.19140625
+      ],
+      "median_injection_score_change": [
+        16.086225628852844,
+        15.835059404373169,
+        13.426622986793518,
+        0.0009557008743286133
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "vit",
+      "condition": "gapped",
+      "threshold": 7.582451820373535,
+      "calibration_count": 10000,
+      "heldout_alarms": 111,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0111,
+      "heldout_fap_cp95": [
+        0.009139894279754299,
+        0.01335208015103539
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        0.96484375,
+        0.17578125,
+        0.02734375,
+        0.00390625
+      ],
+      "median_injection_score_change": [
+        1.2347636222839355,
+        5.745887756347656e-05,
+        5.7220458984375e-06,
+        -4.76837158203125e-06
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "resnet",
+      "condition": "complete",
+      "threshold": -4.193923473358154,
+      "calibration_count": 10000,
+      "heldout_alarms": 124,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0124,
+      "heldout_fap_cp95": [
+        0.010323961178173914,
+        0.014766765817111518
+      ],
+      "original_threshold_alarms": 120,
+      "recovery": [
+        1.0,
+        0.97265625,
+        0.765625,
+        0.18359375
+      ],
+      "median_injection_score_change": [
+        37.01645636558533,
+        26.08677315711975,
+        9.660545229911804,
+        0.10892415046691895
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "resnet",
+      "condition": "gapped",
+      "threshold": 6.008714199066162,
+      "calibration_count": 10000,
+      "heldout_alarms": 95,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0095,
+      "heldout_fap_cp95": [
+        0.007692673947713946,
+        0.011600966781280406
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        1.0,
+        0.8359375,
+        0.51953125,
+        0.0625
+      ],
+      "median_injection_score_change": [
+        19.315808296203613,
+        9.231354236602783,
+        2.9624645709991455,
+        0.001090407371520996
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "power",
+      "condition": "complete",
+      "threshold": 4753.318359375,
+      "calibration_count": 10000,
+      "heldout_alarms": 92,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0092,
+      "heldout_fap_cp95": [
+        0.007422759674068749,
+        0.011271214074448428
+      ],
+      "original_threshold_alarms": 104,
+      "recovery": [
+        1.0,
+        0.96484375,
+        0.76953125,
+        0.2109375
+      ],
+      "median_injection_score_change": [
+        5561.768310546875,
+        643.958251953125,
+        262.649169921875,
+        0.3017578125
+      ]
+    },
+    {
+      "geometry": "window-09-crop-00/534Hz",
+      "model": "power",
+      "condition": "gapped",
+      "threshold": 2580.66943359375,
+      "calibration_count": 10000,
+      "heldout_alarms": 101,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0101,
+      "heldout_fap_cp95": [
+        0.008233933708048683,
+        0.012259062079689843
+      ],
+      "original_threshold_alarms": 0,
+      "recovery": [
+        1.0,
+        0.90625,
+        0.62109375,
+        0.10546875
+      ],
+      "median_injection_score_change": [
+        2824.7501220703125,
+        303.494140625,
+        106.0211181640625,
+        0.04150390625
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "vit",
+      "condition": "complete",
+      "threshold": -0.5518321990966797,
+      "calibration_count": 10000,
+      "heldout_alarms": 113,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0113,
+      "heldout_fap_cp95": [
+        0.009321618088081499,
+        0.013570159036567988
+      ],
+      "original_threshold_alarms": 102,
+      "recovery": [
+        1.0,
+        0.9921875,
+        0.7578125,
+        0.2421875
+      ],
+      "median_injection_score_change": [
+        16.035760164260864,
+        15.822587609291077,
+        13.94138789176941,
+        0.0014643669128417969
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "vit",
+      "condition": "gapped",
+      "threshold": 10.672587394714355,
+      "calibration_count": 10000,
+      "heldout_alarms": 108,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0108,
+      "heldout_fap_cp95": [
+        0.008867630217711019,
+        0.013024644293450483
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        0.53515625,
+        0.15625,
+        0.0390625,
+        0.0078125
+      ],
+      "median_injection_score_change": [
+        0.023286819458007812,
+        0.003204345703125,
+        2.0503997802734375e-05,
+        1.430511474609375e-06
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "resnet",
+      "condition": "complete",
+      "threshold": -4.120680332183838,
+      "calibration_count": 10000,
+      "heldout_alarms": 81,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0081,
+      "heldout_fap_cp95": [
+        0.006437623702931369,
+        0.010057643213497811
+      ],
+      "original_threshold_alarms": 89,
+      "recovery": [
+        1.0,
+        0.9765625,
+        0.69921875,
+        0.20703125
+      ],
+      "median_injection_score_change": [
+        36.79268002510071,
+        26.0601224899292,
+        10.401387333869934,
+        0.1048879623413086
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "resnet",
+      "condition": "gapped",
+      "threshold": 8.148974418640137,
+      "calibration_count": 10000,
+      "heldout_alarms": 101,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0101,
+      "heldout_fap_cp95": [
+        0.008233933708048683,
+        0.012259062079689843
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        1.0,
+        0.8671875,
+        0.64453125,
+        0.11328125
+      ],
+      "median_injection_score_change": [
+        20.914871215820312,
+        14.417805194854736,
+        5.25657057762146,
+        0.0024726390838623047
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "power",
+      "condition": "complete",
+      "threshold": 4754.435546875,
+      "calibration_count": 10000,
+      "heldout_alarms": 110,
+      "heldout_count": 10000,
+      "heldout_fap": 0.011,
+      "heldout_fap_cp95": [
+        0.00904909612791293,
+        0.013242977767856597
+      ],
+      "original_threshold_alarms": 125,
+      "recovery": [
+        1.0,
+        0.96875,
+        0.71484375,
+        0.234375
+      ],
+      "median_injection_score_change": [
+        5512.178955078125,
+        618.14013671875,
+        260.824462890625,
+        0.39208984375
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/500Hz",
+      "model": "power",
+      "condition": "gapped",
+      "threshold": 3677.527587890625,
+      "calibration_count": 10000,
+      "heldout_alarms": 107,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0107,
+      "heldout_fap_cp95": [
+        0.008776963654957367,
+        0.012915412032453907
+      ],
+      "original_threshold_alarms": 0,
+      "recovery": [
+        1.0,
+        0.9296875,
+        0.6875,
+        0.1796875
+      ],
+      "median_injection_score_change": [
+        4082.370849609375,
+        452.8582763671875,
+        174.3048095703125,
+        0.0860595703125
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "vit",
+      "condition": "complete",
+      "threshold": -0.4260920584201813,
+      "calibration_count": 10000,
+      "heldout_alarms": 82,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0082,
+      "heldout_fap_cp95": [
+        0.006526863564763729,
+        0.010168280506263994
+      ],
+      "original_threshold_alarms": 82,
+      "recovery": [
+        1.0,
+        0.984375,
+        0.73828125,
+        0.25390625
+      ],
+      "median_injection_score_change": [
+        16.03697907924652,
+        15.76221489906311,
+        14.147547960281372,
+        0.0008084774017333984
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "vit",
+      "condition": "gapped",
+      "threshold": 10.673328399658203,
+      "calibration_count": 10000,
+      "heldout_alarms": 121,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0121,
+      "heldout_fap_cp95": [
+        0.010050134482993398,
+        0.014440873430480346
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        0.5859375,
+        0.12890625,
+        0.03125,
+        0.00390625
+      ],
+      "median_injection_score_change": [
+        0.03184843063354492,
+        0.0023894309997558594,
+        1.33514404296875e-05,
+        -9.5367431640625e-07
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "resnet",
+      "condition": "complete",
+      "threshold": -4.155076503753662,
+      "calibration_count": 10000,
+      "heldout_alarms": 106,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0106,
+      "heldout_fap_cp95": [
+        0.008686342174122615,
+        0.01280613528650083
+      ],
+      "original_threshold_alarms": 106,
+      "recovery": [
+        1.0,
+        0.94140625,
+        0.70703125,
+        0.24609375
+      ],
+      "median_injection_score_change": [
+        36.25507187843323,
+        26.090529441833496,
+        10.55867052078247,
+        0.04456186294555664
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "resnet",
+      "condition": "gapped",
+      "threshold": 8.17153263092041,
+      "calibration_count": 10000,
+      "heldout_alarms": 102,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0102,
+      "heldout_fap_cp95": [
+        0.008324319968065723,
+        0.012368570842078304
+      ],
+      "original_threshold_alarms": 10000,
+      "recovery": [
+        1.0,
+        0.859375,
+        0.625,
+        0.140625
+      ],
+      "median_injection_score_change": [
+        21.08405065536499,
+        13.909005880355835,
+        5.712629318237305,
+        0.002436399459838867
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "power",
+      "condition": "complete",
+      "threshold": 4752.0634765625,
+      "calibration_count": 10000,
+      "heldout_alarms": 115,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0115,
+      "heldout_fap_cp95": [
+        0.009503508198978215,
+        0.013788073706822258
+      ],
+      "original_threshold_alarms": 120,
+      "recovery": [
+        1.0,
+        0.97265625,
+        0.7265625,
+        0.265625
+      ],
+      "median_injection_score_change": [
+        5584.97998046875,
+        669.98681640625,
+        294.014404296875,
+        2.642333984375
+      ]
+    },
+    {
+      "geometry": "window-08-crop-01/534Hz",
+      "model": "power",
+      "condition": "gapped",
+      "threshold": 3680.43798828125,
+      "calibration_count": 10000,
+      "heldout_alarms": 108,
+      "heldout_count": 10000,
+      "heldout_fap": 0.0108,
+      "heldout_fap_cp95": [
+        0.008867630217711019,
+        0.013024644293450483
+      ],
+      "original_threshold_alarms": 0,
+      "recovery": [
+        1.0,
+        0.9296875,
+        0.67578125,
+        0.1875
+      ],
+      "median_injection_score_change": [
+        4015.52978515625,
+        457.499755859375,
+        192.193115234375,
+        0.10302734375
+      ]
+    }
+  ],
+  "elapsed_seconds_by_geometry": [
+    15127.033991340548,
+    15147.726254453883,
+    15456.975578092039,
+    15197.903729727492
+  ],
+  "depths": [
+    3.0,
+    8.0,
+    11.0,
+    20.0
+  ],
+  "manifest_sha256": "1a301822eb6bdef58966bf53bab4a945ac7521c34c00ee054c6bf241f2084f38",
+  "completions_sha256": {
+    "0": "bad2994bf28f5445f8de63695564a48b0ec275519ac4b6c91420c45fb0709445",
+    "1": "1b12bff60a5899273c53d4260fb13278bba673930c90f5e137369808fc791a04",
+    "2": "00d50157001aabc8069ed55ac0fd9715539f4c2ac5c513c8d42bfe82644e30f0",
+    "3": "10eef6341cda773c21988e9c7dec48c601d10020e4ecaa099d0bd3ff76dcfe20"
+  },
+  "scope": "Gaussian noise with fixed observed masks; finite calibration. No real-noise FAP. Smoke is an execution test only."
+}

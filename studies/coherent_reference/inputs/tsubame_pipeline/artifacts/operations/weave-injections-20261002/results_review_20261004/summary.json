@@ -1,0 +1,79 @@
+{
+  "status": "analysis_complete_at_frozen_threshold",
+  "audit_scope": "Receipt hashes, identities, coverage, counts, maxima, decisions; archived FITS/log payloads and SFT bytes were verified by workers before completion but are not rehashed in this metadata audit.",
+  "rows": [
+    {
+      "depth": 10,
+      "total": 200,
+      "detected": 200,
+      "pdet": 1.0,
+      "wilson_lower": 0.9811546736227335,
+      "wilson_upper": 1.0,
+      "joint_bootstrap_lower": 1.0,
+      "joint_bootstrap_upper": 1.0
+    },
+    {
+      "depth": 15,
+      "total": 200,
+      "detected": 200,
+      "pdet": 1.0,
+      "wilson_lower": 0.9811546736227335,
+      "wilson_upper": 1.0,
+      "joint_bootstrap_lower": 1.0,
+      "joint_bootstrap_upper": 1.0
+    },
+    {
+      "depth": 20,
+      "total": 200,
+      "detected": 198,
+      "pdet": 0.99,
+      "wilson_lower": 0.9642782382838231,
+      "wilson_upper": 0.9972533418664555,
+      "joint_bootstrap_lower": 0.975,
+      "joint_bootstrap_upper": 1.0
+    },
+    {
+      "depth": 30,
+      "total": 200,
+      "detected": 151,
+      "pdet": 0.755,
+      "wilson_lower": 0.6909575644379659,
+      "wilson_upper": 0.8094313191096282,
+      "joint_bootstrap_lower": 0.695,
+      "joint_bootstrap_upper": 0.82
+    },
+    {
+      "depth": 40,
+      "total": 200,
+      "detected": 102,
+      "pdet": 0.51,
+      "wilson_lower": 0.44118587678458643,
+      "wilson_upper": 0.5784372166878682,
+      "joint_bootstrap_lower": 0.44,
+      "joint_bootstrap_upper": 0.585
+    }
+  ],
+  "threshold": 68.00835418701172,
+  "validation_alarms": 0,
+  "validation_trials": 500,
+  "validation_fap_clopper_pearson95": [
+    0.0,
+    0.007350610051907784
+  ],
+  "d90_sampled_bracket": [
+    20,
+    30
+  ],
+  "d90_linear_interpolation_descriptive": 23.829787234042552,
+  "minimum_retained_energy_fraction": 0.9995855978864575,
+  "maximum_sft_roundtrip_error": 2.5462819277007603e-08,
+  "nonmonotone_detection_pairs": 0,
+  "bootstrap_seed": 202610040701,
+  "bootstrap_replicates": 10000,
+  "interval_scope": "Wilson: conditional on the frozen threshold. Joint percentile bootstrap: paired source IDs plus original calibration noise, pointwise, exploratory with only five calibration-tail order statistics; not an exact matched-FAP claim.",
+  "provenance": {
+    "retrieved_sha256": "f8243033ce48faae9eaad1968d4ce22925494ee28effbf5018d1c9e6e9e4cfa4",
+    "noise_npz_sha256": "3fd463b757524991edefc20992bccea78a6df6df96cba4a7db2d1d6adeea714e",
+    "analysis_script_sha256": "db5fe6c341172b84f1798efbd17716a8b7bb6c1f724023a72cde4e1e5dbc9420"
+  }
+}

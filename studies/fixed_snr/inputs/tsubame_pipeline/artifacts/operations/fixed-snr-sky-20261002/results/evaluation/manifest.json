@@ -1,0 +1,164 @@
+{
+  "config": {
+    "batch_size": 8,
+    "benchmark": {
+      "bin_width_hz": 0.0005555555555555556,
+      "channels_per_detector": [
+        "real",
+        "imaginary",
+        "validity"
+      ],
+      "config": {
+        "baseband_center": 0.25,
+        "false_alarm_probability": 0.01,
+        "frequency_bins": 512,
+        "maximum_spindown": 0.0,
+        "minimum_spindown": -1e-10,
+        "reference_frequency": 500.0,
+        "sample_rate": 1.0,
+        "sft_window": "tukey",
+        "sft_window_parameter": 0.001,
+        "source_bandwidth": 0.05,
+        "sqrt_sx": 1e-23,
+        "start_time": 1200300463.0,
+        "time_bins": 224,
+        "tsft": 1800.0,
+        "version": "detector-assessment-v0"
+      },
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "duration_seconds": 403200.0,
+      "first_bin_center_hz": 499.88277777777773,
+      "fixed_heterodyne_hz": 499.775,
+      "last_bin_center_hz": 500.16666666666663,
+      "nominal_input_bandwidth_hz": 0.28444444444444444,
+      "reference_epoch_gps": 1200502063.0,
+      "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+      "status": "provisional; spectral coverage and real-data window parity pending",
+      "window": {
+        "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)",
+        "parameter": 0.001,
+        "type": "tukey"
+      }
+    },
+    "counts": {
+      "calibration": 10000,
+      "noise": 10000,
+      "signals": 14400
+    },
+    "experiment": "Expanded independent sky study; pilot-selected SNR levels; 200 sources/cell",
+    "models": [
+      {
+        "kind": "vit",
+        "masked": false,
+        "name": "baseline_4701",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/vit/best.pt",
+        "sha256": "527c9dc5039f3f31d331e128f9a033b03bee5afbcff331180c8b3204435eed9c"
+      },
+      {
+        "kind": "resnet",
+        "masked": false,
+        "name": "resnet",
+        "path": "DL_detectors/runs/phase7_repeats_1m_retry20260917/frozen_seed4701/resnet/best.pt",
+        "sha256": "d655aadeb249bd40b0b62428c99da120760761e8754284d3b36e6cca63d5d9b8"
+      }
+    ],
+    "purpose": "fixed_input_snr_pilot",
+    "schema": 1,
+    "seeds": {
+      "calibration": 202610020101,
+      "noise": 202610020102,
+      "signals": 202610020103
+    },
+    "snrs": [
+      20.0,
+      22.0,
+      24.0
+    ],
+    "window_batch_size": 32
+  },
+  "config_sha256": "91f3a95f242a9ccc93827fa8fbadc260149218a1f4c7111ef23e8c9b50b7f542",
+  "smoke": false,
+  "counts": {
+    "calibration": 10000,
+    "noise": 10000,
+    "signals": 14400
+  },
+  "snrs": [
+    20.0,
+    22.0,
+    24.0
+  ],
+  "models": [
+    "ViT-BASE",
+    "ResNet-50 frequency-max",
+    "10-bin power"
+  ],
+  "source_hashes": {
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/__init__.py": "f3ac85f90263a2203e0b1d11c2a2fcaf5c8246529b0b7960769b38977e4f442f",
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/analyze.py": "1c719dc76d1c3331a827b5e6593ce5ea0776a13c361b611407c1e56bc1f1c651",
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/normalization.py": "db2c1a0c6db63d703bab8258ad1b4e714e83abdab771a8082c7583c84ba31c2b",
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/runtime.py": "624f3f93fac352f122fde3994f31d6ba7b61e89d571a3915031666f5c0925381",
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/test_fixed_snr.py": "d21c1801a3edf07dfd06175cf80b33ff17698560d41ccf95c896066c917125d4",
+    "/release/source/DL_detectors/studies/fixed_snr_sky_20261001/worker.py": "52d519375a8e86a4ef3f738b7ef4df2d3578fcd1c109f680f73a57ded229a52b"
+  },
+  "benchmark": {
+    "config": {
+      "version": "detector-assessment-v0",
+      "start_time": 1200300463.0,
+      "time_bins": 224,
+      "frequency_bins": 512,
+      "tsft": 1800.0,
+      "reference_frequency": 500.0,
+      "source_bandwidth": 0.05,
+      "minimum_spindown": -1e-10,
+      "maximum_spindown": 0.0,
+      "sqrt_sx": 1e-23,
+      "sample_rate": 1.0,
+      "baseband_center": 0.25,
+      "false_alarm_probability": 0.01,
+      "sft_window": "tukey",
+      "sft_window_parameter": 0.001
+    },
+    "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "channels_per_detector": [
+      "real",
+      "imaginary",
+      "validity"
+    ],
+    "duration_seconds": 403200.0,
+    "reference_epoch_gps": 1200502063.0,
+    "bin_width_hz": 0.0005555555555555556,
+    "nominal_input_bandwidth_hz": 0.28444444444444444,
+    "first_bin_center_hz": 499.88277777777773,
+    "last_bin_center_hz": 500.16666666666663,
+    "fixed_heterodyne_hz": 499.775,
+    "window": {
+      "type": "tukey",
+      "parameter": 0.001,
+      "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+    },
+    "status": "provisional; spectral coverage and real-data window parity pending"
+  },
+  "gpu": "NVIDIA H100",
+  "gpu_memory": 99949805568,
+  "torch": "2.5.1+cu124",
+  "checkpoint_hashes": {
+    "baseline_4701": "527c9dc5039f3f31d331e128f9a033b03bee5afbcff331180c8b3204435eed9c",
+    "resnet": "d655aadeb249bd40b0b62428c99da120760761e8754284d3b36e6cca63d5d9b8"
+  },
+  "covariance_sha256": "1a3ecabc3714c115ae56e58018ed78d723105598666d412c71702e0607c709b1",
+  "snr_definition": "rho_input^2=sum_det,time q^T C^-1 q; exact real-windowed cropped quadrature covariance",
+  "noise_window": "Actual float32 noise-generation window, covariance computed in float64",
+  "scope": "Fixed expected SNR in retained input, not full-strain SNR or source localization",
+  "precision": "FP32 inference, TF32 disabled; physical generation and SNR calculation in float64",
+  "pairing": "Same source/noise realization across SNR levels and all models; no sky supplied to classifier",
+  "threshold": "One higher empirical 99th percentile per model across all cells/SNRs; strict exceedance",
+  "sample_ids": "split and zero-based sample index, stable only at the recorded generation batch size"
+}

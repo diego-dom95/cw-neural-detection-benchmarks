@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "analysis_code_sha256": "f906f40a3d95418871825b66f3d74dbbf6a1f27ace6f9a896b2a956aa5ba4bd8",
+  "plan_sha256": "99bf4f0944e6202f480ed567dc32d63a9cb3f386f28dfae168ad01d320d006aa",
+  "hashes": {
+    "verification.json": "43ff3a0e1ddb81a13f1aa11a01689c8650617f979a12650d66e95ba8e75971b4",
+    "summary.json": "9c6e9bfb04aed3ce2e8a1c4af0d05d0d4309a961e86e55bffe5772e43c8efbb9",
+    "sky_tests.csv": "3da8ef8c26a981acc4f7c8733e63859948d5de28b467c06cdf4b6be8190219e0",
+    "physical_profiles.csv": "aa13585cf1c8df9d90fc3d6947bb4325a23725dd66bf67d5564d0c2cbdaa9c53",
+    "diagnostic_arrays.npz": "6f77c9b46ceeb0b2ffa6c5a9f1d19b6585af3556783226ce2d256f72176e39a1",
+    "physical_profiles_snr20.png": "9088f4001359d598596992dc02e1bbd60a8166f4843db5bc19a0bc75855bc6e1",
+    "physical_profiles_snr20.pdf": "8edab5d23297423f922458a6b7bc6d49addb5724813091d0f249da5a1837ed25",
+    "physical_profiles_snr22.png": "8316af9df3c827d12bf9f76f4a63461ac5e72ce0b83a3924c45f52d0f13514b9",
+    "physical_profiles_snr22.pdf": "3d0ccd69abed914f643af85ac19efc4f0152590be9dc687f3b5cdfd1ad308530",
+    "physical_profiles_snr24.png": "4cfbdd475fc0b5cffbf04308f10a336053dc040b9e069e6105b916d1d7ef1e78",
+    "physical_profiles_snr24.pdf": "335c94f003467c1b52870489d038d240e74756077d309cc99b31646d7f145f1e",
+    "sky_residuals_snr22.png": "bc2ae37553e5df57c9d075b3604585609b1dd5387c1b85a76f01a54d09fb8369",
+    "sky_residuals_snr22.pdf": "aee0ace3893ecc265279bd697f88590c6738910b00eb4f4f1e523fbe58ab2bf6"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "reproducibility/verification/observed_gaps_20261008/results/observed_gap_metrics.csv",
+  "source_sha256": "f37097422251deba9f2905c7bfe3422e91ca6ae781d389bfcbb4849edb3876b0",
+  "reproduction_sha256": "6ab4ecddf416475fe59373b64a6bbf50348403d6e7444638daac9e174b9ac221",
+  "exporter_sha256": "8e56c11e48a3af0e2bd05e6893bdb60a3bcd9b4da9fed4f6199a23f15a33a4e8",
+  "outputs_sha256": {
+    "observed_gap_recovery_500.pdf": "e0720474ebe2e220c51ef0b6c9bdde744b063aca47900fb651433e65a453ee34",
+    "observed_gap_recovery_500.png": "bf44bf04610b30d04ce87a1a09264bf54c1dad124c5dcd4514e9fefeceed742c",
+    "observed_gap_recovery_534.pdf": "99dab905bc72bfb33c341b3f694ae4283f019d08479f826fd4ad399f6735e138",
+    "observed_gap_recovery_534.png": "403952eecd641ec9aa506ababa7427e3d6cc5519f718e7420295325613e0f7f9"
+  },
+  "points_preserved": 96,
+  "scope": "Display-only split by carrier; counts, thresholds and intervals unchanged."
+}

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "evaluation_sha256": "2fc06918fb9e8c63672f5ffb7ae0931f6ba9d90a4d153600821445c75c4e61ec",
+  "hashes": {
+    "pilot_sky_snr22.png": "e8d4c20c12fd3644cc17337b8f5e73347e8a9211e7840fda3d49b4a6686ae050",
+    "pilot_recovery.png": "3eef1be3646bde0583e60ab5b2e7e476699cdb03581503e5b871b886ea0f5556",
+    "summary.json": "f0d6d7d439c873215b305291e0e128107d5dab9308751da7ccbb6d76aa59deb3",
+    "pilot_sky_snr24.png": "e546a5ac924b5b80f8564ead1f1bb7e03035cd67aa0825e10435d9ca07c98c80",
+    "pilot_recovery.pdf": "36c7ecfd38615ea90ecd2bae175943ee2ec6391fa8b5be002daf34d063f58d8f",
+    "pilot_sky_snr20.png": "83aec4a3412726cd103c35810916c983e9f090065a8bb83daa6cfd5578c70be1",
+    "pilot_sky_snr24.pdf": "fe25616d2e66c3e3bd64f54728699e7b29839857452b49a12f21fa000a90b80b",
+    "pilot_sky_snr22.pdf": "fad276f438bd5c2872666bf3c3b8d6ca32fd052835000b93ebc63b3b4b7f83bd",
+    "recovery.csv": "dff3782950b195719d041c8baf57ed9a4e59ea95f3506e11969950076fcd1a0e",
+    "pilot_sky_snr20.pdf": "3cd6f13c256f663408beb386d20cfe04610923a5d6d72cde28f0e7dec8b4c3a4"
+  }
+}

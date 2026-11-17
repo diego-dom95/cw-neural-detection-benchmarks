@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "38f05e0e9c0d66511fb0162cc5cfc8410666bdd7826f8e42f2345641213f50e4",
+  "summary_sha256": "01dcce76e2bba3bf245ca5116e23b3061c27652f7d91830c1d082798fed1a2f1",
+  "audit_sha256": "622cf520ea6a6e91758bae7cef90ebe3977c06e8213c647025eaa1d552595cbe",
+  "script_sha256": "a258c9381149c17d45cf169dc9c61a29389f48b118c58221fd4a00448c1abbc9",
+  "rows": 28,
+  "depth": 11,
+  "figure_sha256": "89f0a7826a871bc8232eaf5bf49497fb21a6aeae4a5cac02d68d8f7be8d92743",
+  "scope": "Single-initialization Gaussian confirmation; separately calibrated nominal 1% thresholds. Pointwise nested intervals include calibration and source sampling, not training variability or simultaneous coverage."
+}

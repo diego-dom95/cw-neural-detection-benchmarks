@@ -1,6 +1,8 @@
 """Offline integrity, safe-output and subprocess-failure tests."""
 
 import importlib.util
+import contextlib
+import io
 import json
 from pathlib import Path
 import tempfile
@@ -74,9 +76,11 @@ class CompanionTests(unittest.TestCase):
         self.assertFalse(self.output.exists())
 
     def test_failure_is_recorded(self):
-        self.manifest()
-        with self.assertRaises(RuntimeError):
+        self.manifest('print("underlying study error", flush=True)\nraise SystemExit(2)\n')
+        console = io.StringIO()
+        with contextlib.redirect_stderr(console), self.assertRaises(RuntimeError):
             RUNNER.run(self.root, 'all', self.output)
+        self.assertIn('underlying study error', console.getvalue())
         record = json.loads((self.output / 'REPRODUCTION.json').read_text())
         self.assertEqual(record['status'], 'failed')
         self.assertEqual(record['studies']['example']['returncode'], 2)

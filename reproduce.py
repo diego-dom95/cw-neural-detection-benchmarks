@@ -74,6 +74,7 @@ def run(root, selected, output):
             report['status'] = 'failed'
             report['studies'][name] = {'status': 'failed', 'returncode': completed.returncode}
             receipt.write_text(json.dumps(report, indent=2) + '\n')
+            print((output / f'{name}.log').read_text(errors='replace'), file=sys.stderr, flush=True)
             raise RuntimeError(f'{name} failed; see {output / (name + ".log")}')
         result = output / name / 'REPRODUCTION.json'
         try:

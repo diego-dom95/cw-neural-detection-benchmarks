@@ -14,8 +14,8 @@
   "scope": "Replot saved paired bootstrap draws and summaries. No signal generation, inference or bootstrap resampling. Family curves average three separately trained networks; they are not ensembles.",
   "files": {
     "reproduce.py": {
-      "sha256": "4e0b13cdaa619145bd16ecf5a91973a239ac5d125500705deadd1ff5c28f3812",
-      "bytes": 6344,
+      "sha256": "544716fd05370b3d53afa680170b53ce0f249cda8ca2a2fca632cea849074d05",
+      "bytes": 7962,
       "source": "papers/cw_detection_ResNet/reproducibility/reproduce_extended.py"
     },
     "code/frozen/study/export.py": {

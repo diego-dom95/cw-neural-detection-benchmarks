@@ -53,7 +53,33 @@ def verify_bundle(bundle):
     return manifest
 
 
-def reproduce(bundle, output):
+def compare_rendering(reference, actual, strict=False):
+    import numpy as np
+
+    if reference.shape != actual.shape or reference.size == 0:
+        raise AssertionError('Rendered image dimensions differ or are empty')
+    for values in (reference, actual):
+        if not np.isfinite(values).all() or np.any(values < 0) or np.any(values > 1):
+            raise AssertionError('Expected finite image intensities in [0, 1]')
+    difference = np.abs(reference.astype(float) - actual.astype(float))
+    changed = int(np.count_nonzero(difference))
+    metrics = {
+        'pixels_identical': changed == 0,
+        'changed_channel_values': changed,
+        'total_channel_values': int(reference.size),
+        'changed_fraction': changed / reference.size,
+        'mean_absolute_difference': float(difference.mean()),
+        'max_absolute_difference': float(difference.max()),
+        'max_changed_fraction': 0.0 if strict else 5e-5,
+        'max_mean_absolute_difference': 0.0 if strict else 2e-5,
+    }
+    if (metrics['changed_fraction'] > metrics['max_changed_fraction'] or
+            metrics['mean_absolute_difference'] > metrics['max_mean_absolute_difference']):
+        raise AssertionError(f'Rendered image exceeds tolerance: {metrics}')
+    return metrics
+
+
+def reproduce(bundle, output, strict_rendering=False):
     if not __debug__:
         raise RuntimeError('Python optimization disables archived scientific assertions')
     bundle, output = bundle.resolve(), output.resolve()
@@ -105,12 +131,15 @@ def reproduce(bundle, output):
         function()
         numerical = {'archived_source_hash_checks': True, 'sky_cells': 72,
                      'sources_per_cell': 200, 'new_score_recomputation': False}
+    rendering = {}
     for name in manifest['figures']:
-        np.testing.assert_array_equal(matplotlib.image.imread(bundle / 'expected' / f'{name}.png'),
-                                      matplotlib.image.imread(output / f'{name}.png'))
+        rendering[name] = compare_rendering(
+            matplotlib.image.imread(bundle / 'expected' / f'{name}.png'),
+            matplotlib.image.imread(output / f'{name}.png'), strict=strict_rendering)
     verify_bundle(bundle)
     report = {'status': 'reproduced', 'study': manifest['study'], 'labels': manifest['labels'],
-              'png_pixels_identical': True, 'numerical_checks': numerical,
+              'png_pixels_identical': all(item['pixels_identical'] for item in rendering.values()),
+              'rendering_checks': rendering, 'numerical_checks': numerical,
               'versions': {'python': sys.version, 'numpy': np.__version__, 'matplotlib': matplotlib.__version__},
               'manifest_sha256': digest(bundle / 'MANIFEST.json'), 'scope': manifest['scope'],
               'outputs_sha256': {path.name: digest(path) for path in sorted(output.iterdir()) if path.is_file()}}
@@ -121,5 +150,7 @@ def reproduce(bundle, output):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--strict-rendering', action='store_true',
+                        help='Require exact PNG pixels, including renderer-dependent differences')
     args = parser.parse_args()
-    reproduce(Path(__file__).resolve().parent, args.output)
+    reproduce(Path(__file__).resolve().parent, args.output, args.strict_rendering)

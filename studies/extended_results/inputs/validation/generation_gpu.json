@@ -1,0 +1,1150 @@
+{
+  "passed": true,
+  "scope": "two fixed sources, three frequencies, one epoch, full 224-SFT duration",
+  "reference_sampling": "MakeFakedata fmin and Band matched to simulator heterodyne and sample rate",
+  "phase_convention": "reference translated by existing allsky_oracle epoch convention",
+  "thresholds": {
+    "minimum_match": 0.9999,
+    "maximum_amplitude_error": 0.001,
+    "maximum_relative_l2_without_fit": 0.01
+  },
+  "torch": "2.5.1+cu124",
+  "device": "cuda",
+  "source_hashes": {
+    "workspace:/DL_detectors/validate_generation.py": "adab64ac4495849dc78652db54ee8677d6a6893aea5c5e54db1e97bf054f5b54",
+    "pytorch_cw/allsky.py": "264593bdd4715562068564a709bbb854da124c3ccf343201c51471a50985183f",
+    "pytorch_cw/allsky_oracle.py": "bfb1d59445ff4583f04bb0b151a307e530ad2c2fb73ea3430697ed9a79ba863e",
+    "pytorch_cw/sft_windows.py": "8bcd4a2964d6a66d79e60c562d05a2feb9c1abd3bbc9601bbe9018bb1abbf063",
+    "DL_detectors/benchmark.py": "7b26b3e6790548e8b5a9489ff44a89310a7e3d2495f1a0a565cd16c23a80d1a6"
+  },
+  "cases": [
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 20.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "fe91b88e583e439ea96d9021949e8d61f41b6b7a787d61fa7987fdd13e0862f8",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 19.882777777777775,
+        "last_bin_center_hz": 20.166666666666664,
+        "fixed_heterodyne_hz": 19.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 20.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999996267,
+          "relative_l2_after_fit": 6.10953515799958e-07,
+          "fitted_amplitude": 0.9999984470484311,
+          "fitted_phase": -7.697480401085107e-09,
+          "power_weighted_phase_rms": 4.3187640182265883e-07,
+          "support_phase_rms": 4.16630376759622e-07,
+          "support_bins": 7170,
+          "relative_l2_without_fit": 1.6688261935737162e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999995968,
+          "relative_l2_after_fit": 6.349394500872223e-07,
+          "fitted_amplitude": 0.9999984434824196,
+          "fitted_phase": -5.4635001968269985e-09,
+          "power_weighted_phase_rms": 4.336270116836163e-07,
+          "support_phase_rms": 3.8951793236473945e-07,
+          "support_bins": 6728,
+          "relative_l2_without_fit": 1.6810483864285403e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999996098,
+          "relative_l2_after_fit": 6.24452972930058e-07,
+          "fitted_amplitude": 0.9999984450588677,
+          "fitted_phase": -6.451089171491968e-09,
+          "power_weighted_phase_rms": 4.328554041345807e-07,
+          "support_phase_rms": 3.75506416322986e-07,
+          "support_bins": 12970,
+          "relative_l2_without_fit": 1.6756562426475277e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 2.010656064376235
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 20.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "fe91b88e583e439ea96d9021949e8d61f41b6b7a787d61fa7987fdd13e0862f8",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 19.882777777777775,
+        "last_bin_center_hz": 20.166666666666664,
+        "fixed_heterodyne_hz": 19.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 20.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999980226,
+          "relative_l2_after_fit": 1.406007459860237e-06,
+          "fitted_amplitude": 0.9999984149159058,
+          "fitted_phase": 3.0594952075051265e-09,
+          "power_weighted_phase_rms": 9.869092058944857e-07,
+          "support_phase_rms": 5.0913638123979595e-06,
+          "support_bins": 11389,
+          "relative_l2_without_fit": 2.1188090183073216e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999980331,
+          "relative_l2_after_fit": 1.4022132620870645e-06,
+          "fitted_amplitude": 0.9999984261678527,
+          "fitted_phase": -1.097400863080084e-09,
+          "power_weighted_phase_rms": 1.0104531972860077e-06,
+          "support_phase_rms": 4.4525864793830394e-06,
+          "support_bins": 10654,
+          "relative_l2_without_fit": 2.1078768172096464e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999980277,
+          "relative_l2_after_fit": 1.404453327535609e-06,
+          "fitted_amplitude": 0.9999984195653074,
+          "fitted_phase": 1.341829664828093e-09,
+          "power_weighted_phase_rms": 9.96707315871748e-07,
+          "support_phase_rms": 4.627653781212502e-06,
+          "support_bins": 20809,
+          "relative_l2_without_fit": 2.1142985908157994e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.280527276918292
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 20.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "bab65ad1697183c24104823ec6a1e7b962bbf726e90c01371775bd80cdaa67e8",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 19.882777777777775,
+        "last_bin_center_hz": 20.166666666666664,
+        "fixed_heterodyne_hz": 19.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 20.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999996272,
+          "relative_l2_after_fit": 6.109960214312447e-07,
+          "fitted_amplitude": 0.9999984461533796,
+          "fitted_phase": -7.192098468026725e-09,
+          "power_weighted_phase_rms": 4.3561240773061665e-07,
+          "support_phase_rms": 4.0803049172974833e-07,
+          "support_bins": 7169,
+          "relative_l2_without_fit": 1.66967243024718e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.999999999999598,
+          "relative_l2_after_fit": 6.348955290046224e-07,
+          "fitted_amplitude": 0.9999984444894665,
+          "fitted_phase": -4.915114663016884e-09,
+          "power_weighted_phase_rms": 4.3263727146612243e-07,
+          "support_phase_rms": 3.9344585372741825e-07,
+          "support_bins": 6732,
+          "relative_l2_without_fit": 1.6800976931477135e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999996083,
+          "relative_l2_after_fit": 6.244446714331932e-07,
+          "fitted_amplitude": 0.9999984452250307,
+          "fitted_phase": -5.921699697390038e-09,
+          "power_weighted_phase_rms": 4.339564772149399e-07,
+          "support_phase_rms": 3.8440112907278273e-07,
+          "support_bins": 12980,
+          "relative_l2_without_fit": 1.6754970023269137e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2289915345609188
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 20.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "bab65ad1697183c24104823ec6a1e7b962bbf726e90c01371775bd80cdaa67e8",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 19.882777777777775,
+        "last_bin_center_hz": 20.166666666666664,
+        "fixed_heterodyne_hz": 19.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 20.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999980238,
+          "relative_l2_after_fit": 1.4058895242541997e-06,
+          "fitted_amplitude": 0.999998417354372,
+          "fitted_phase": 3.6369414280282905e-09,
+          "power_weighted_phase_rms": 9.89650572113465e-07,
+          "support_phase_rms": 5.092913503207441e-06,
+          "support_bins": 11368,
+          "relative_l2_without_fit": 2.116908006655845e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999980346,
+          "relative_l2_after_fit": 1.4018993595154079e-06,
+          "fitted_amplitude": 0.9999984246250659,
+          "fitted_phase": -4.775491829983564e-10,
+          "power_weighted_phase_rms": 1.009575115044001e-06,
+          "support_phase_rms": 4.443179655865845e-06,
+          "support_bins": 10617,
+          "relative_l2_without_fit": 2.108820057011764e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999980279,
+          "relative_l2_after_fit": 1.4042481527828888e-06,
+          "fitted_amplitude": 0.9999984203586867,
+          "fitted_phase": 1.9367974385194604e-09,
+          "power_weighted_phase_rms": 9.97933855589487e-07,
+          "support_phase_rms": 4.652255653592973e-06,
+          "support_bins": 20778,
+          "relative_l2_without_fit": 2.1135697463685044e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2194584980607033
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 500.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "68a159538a1d5b400c6e2a065561f83e0ffb9154ef850502a9fcd6702bd17c30",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 499.88277777777773,
+        "last_bin_center_hz": 500.16666666666663,
+        "fixed_heterodyne_hz": 499.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 500.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999988621,
+          "relative_l2_after_fit": 1.0664281013548774e-06,
+          "fitted_amplitude": 0.9999984460329181,
+          "fitted_phase": 1.5226604673225195e-08,
+          "power_weighted_phase_rms": 7.630901439066537e-07,
+          "support_phase_rms": 1.7890161939283423e-06,
+          "support_bins": 4738,
+          "relative_l2_without_fit": 1.8847575180642366e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988525,
+          "relative_l2_after_fit": 1.0713022197044177e-06,
+          "fitted_amplitude": 0.9999984468822325,
+          "fitted_phase": 2.2810163896466987e-08,
+          "power_weighted_phase_rms": 7.540004472899579e-07,
+          "support_phase_rms": 1.6776952097258303e-06,
+          "support_bins": 4307,
+          "relative_l2_without_fit": 1.8868969193161165e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999988572,
+          "relative_l2_after_fit": 1.0691569443712268e-06,
+          "fitted_amplitude": 0.9999984465067706,
+          "fitted_phase": 1.9457651765006686e-08,
+          "power_weighted_phase_rms": 7.580415850606627e-07,
+          "support_phase_rms": 1.4745861775583736e-06,
+          "support_bins": 8364,
+          "relative_l2_without_fit": 1.8859514399305184e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2665978595614433
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 500.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "68a159538a1d5b400c6e2a065561f83e0ffb9154ef850502a9fcd6702bd17c30",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 499.88277777777773,
+        "last_bin_center_hz": 500.16666666666663,
+        "fixed_heterodyne_hz": 499.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 500.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999989034,
+          "relative_l2_after_fit": 1.0468181674171184e-06,
+          "fitted_amplitude": 0.9999984184459582,
+          "fitted_phase": -1.1615877408332535e-08,
+          "power_weighted_phase_rms": 7.41853577563856e-07,
+          "support_phase_rms": 1.6044384691847488e-06,
+          "support_bins": 6720,
+          "relative_l2_without_fit": 1.8966478122809877e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.999999999998901,
+          "relative_l2_after_fit": 1.0478530365741622e-06,
+          "fitted_amplitude": 0.9999984231587045,
+          "fitted_phase": 2.5847732052464746e-08,
+          "power_weighted_phase_rms": 7.41567970849704e-07,
+          "support_phase_rms": 1.2512100129376651e-06,
+          "support_bins": 6351,
+          "relative_l2_without_fit": 1.8934331510312333e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999989042,
+          "relative_l2_after_fit": 1.0474109462559541e-06,
+          "fitted_amplitude": 0.9999984203933161,
+          "fitted_phase": 3.8644809597260345e-09,
+          "power_weighted_phase_rms": 7.419649398644607e-07,
+          "support_phase_rms": 1.3956144981564253e-06,
+          "support_bins": 12319,
+          "relative_l2_without_fit": 1.8953201413858762e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2744085937738419
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 500.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 499.88277777777773,
+        "last_bin_center_hz": 500.16666666666663,
+        "fixed_heterodyne_hz": 499.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 500.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999988625,
+          "relative_l2_after_fit": 1.06663918698717e-06,
+          "fitted_amplitude": 0.9999984459901853,
+          "fitted_phase": 1.477884150791192e-08,
+          "power_weighted_phase_rms": 7.636254007496855e-07,
+          "support_phase_rms": 1.7690669422101189e-06,
+          "support_bins": 4741,
+          "relative_l2_without_fit": 1.884908628309328e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988521,
+          "relative_l2_after_fit": 1.0712540340570122e-06,
+          "fitted_amplitude": 0.9999984491146507,
+          "fitted_phase": 2.299838048234625e-08,
+          "power_weighted_phase_rms": 7.534299992173603e-07,
+          "support_phase_rms": 1.6714421225938443e-06,
+          "support_bins": 4318,
+          "relative_l2_without_fit": 1.8850347309890204e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999988564,
+          "relative_l2_after_fit": 1.069225372514686e-06,
+          "fitted_amplitude": 0.9999984477334515,
+          "fitted_phase": 1.9364856759980048e-08,
+          "power_weighted_phase_rms": 7.579648763144676e-07,
+          "support_phase_rms": 1.4634230293802424e-06,
+          "support_bins": 8374,
+          "relative_l2_without_fit": 1.8849789871645451e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2522508427500725
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 500.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 499.88277777777773,
+        "last_bin_center_hz": 500.16666666666663,
+        "fixed_heterodyne_hz": 499.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 500.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999989017,
+          "relative_l2_after_fit": 1.046874023819585e-06,
+          "fitted_amplitude": 0.9999984184095444,
+          "fitted_phase": -1.0387298231718272e-08,
+          "power_weighted_phase_rms": 7.399026268170807e-07,
+          "support_phase_rms": 1.5883022311863075e-06,
+          "support_bins": 6728,
+          "relative_l2_without_fit": 1.8967018786081457e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999989012,
+          "relative_l2_after_fit": 1.0479839370164365e-06,
+          "fitted_amplitude": 0.999998423553282,
+          "fitted_phase": 2.708725985798095e-08,
+          "power_weighted_phase_rms": 7.404649648766947e-07,
+          "support_phase_rms": 1.3129960753460039e-06,
+          "support_bins": 6354,
+          "relative_l2_without_fit": 1.8931943489784094e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999989039,
+          "relative_l2_after_fit": 1.0474983931971894e-06,
+          "fitted_amplitude": 0.9999984205349506,
+          "fitted_phase": 5.097279251226637e-09,
+          "power_weighted_phase_rms": 7.403650315886034e-07,
+          "support_phase_rms": 1.4083084628968767e-06,
+          "support_bins": 12331,
+          "relative_l2_without_fit": 1.895253345905982e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2397157773375511
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 1000.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "94db39f61b5ba0c028111b8ee9b005907019e62e518041d951273768351a690a",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 999.8827777777777,
+        "last_bin_center_hz": 1000.1666666666666,
+        "fixed_heterodyne_hz": 999.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 1000.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999988262,
+          "relative_l2_after_fit": 1.0832783816258916e-06,
+          "fitted_amplitude": 0.9999984450208125,
+          "fitted_phase": 2.0496846273615024e-07,
+          "power_weighted_phase_rms": 7.847469088817105e-07,
+          "support_phase_rms": 1.361858112844752e-06,
+          "support_bins": 4674,
+          "relative_l2_without_fit": 1.9061638652754055e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988117,
+          "relative_l2_after_fit": 1.0899835128669046e-06,
+          "fitted_amplitude": 0.9999984447229276,
+          "fitted_phase": -7.822551822501756e-08,
+          "power_weighted_phase_rms": 7.795092162801831e-07,
+          "support_phase_rms": 1.5228616515066366e-06,
+          "support_bins": 4292,
+          "relative_l2_without_fit": 1.9008067645700473e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999987986,
+          "relative_l2_after_fit": 1.0960852060719198e-06,
+          "fitted_amplitude": 0.9999984448546052,
+          "fitted_phase": 4.69673390174885e-08,
+          "power_weighted_phase_rms": 7.943784913317201e-07,
+          "support_phase_rms": 1.3560098913025921e-06,
+          "support_bins": 8303,
+          "relative_l2_without_fit": 1.903176862169336e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2721901442855597
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 1000.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "rectangular",
+          "sft_window_parameter": 0.0
+        },
+        "sha256": "94db39f61b5ba0c028111b8ee9b005907019e62e518041d951273768351a690a",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 999.8827777777777,
+        "last_bin_center_hz": 1000.1666666666666,
+        "fixed_heterodyne_hz": 999.775,
+        "window": {
+          "type": "rectangular",
+          "parameter": 0.0,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 1000.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.9999999999988456,
+          "relative_l2_after_fit": 1.0747017908528078e-06,
+          "fitted_amplitude": 0.9999984247625984,
+          "fitted_phase": 8.264348004733231e-08,
+          "power_weighted_phase_rms": 7.619957614926384e-07,
+          "support_phase_rms": 1.117404930752156e-06,
+          "support_bins": 6781,
+          "relative_l2_without_fit": 1.9087124211844936e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988238,
+          "relative_l2_after_fit": 1.0840939519390947e-06,
+          "fitted_amplitude": 0.9999984282394561,
+          "fitted_phase": -6.098346951698405e-08,
+          "power_weighted_phase_rms": 7.74383783701602e-07,
+          "support_phase_rms": 1.2502157805902913e-06,
+          "support_bins": 6248,
+          "relative_l2_without_fit": 1.910341903199953e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999988312,
+          "relative_l2_after_fit": 1.080910176347447e-06,
+          "fitted_amplitude": 0.9999984261992684,
+          "fitted_phase": 2.329536488889446e-08,
+          "power_weighted_phase_rms": 7.703920019271168e-07,
+          "support_phase_rms": 1.1775485533063136e-06,
+          "support_bins": 12326,
+          "relative_l2_without_fit": 1.909385908299867e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2768002562224865
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 1000.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "349779b3f226a9f2e563d6d3cc78bcdfcdc850601dba37c0bdf0220dc82248b2",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 999.8827777777777,
+        "last_bin_center_hz": 1000.1666666666666,
+        "fixed_heterodyne_hz": 999.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 0,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": 0.3,
+        "psi": 0.2,
+        "phi0": 0.7,
+        "alpha": 1.234,
+        "delta": -0.456,
+        "f0": 1000.003,
+        "f1": -1e-10
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.999999999998827,
+          "relative_l2_after_fit": 1.0832320404423429e-06,
+          "fitted_amplitude": 0.9999984487245859,
+          "fitted_phase": 2.064565859368998e-07,
+          "power_weighted_phase_rms": 7.813998499650012e-07,
+          "support_phase_rms": 1.3259225110369265e-06,
+          "support_bins": 4674,
+          "relative_l2_without_fit": 1.9032781404767933e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988132,
+          "relative_l2_after_fit": 1.0899205093344972e-06,
+          "fitted_amplitude": 0.9999984475236887,
+          "fitted_phase": -7.771355545817018e-08,
+          "power_weighted_phase_rms": 7.701792148658075e-07,
+          "support_phase_rms": 1.4528825809460539e-06,
+          "support_bins": 4298,
+          "relative_l2_without_fit": 1.8984586155754359e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999987993,
+          "relative_l2_after_fit": 1.0960925404534184e-06,
+          "fitted_amplitude": 0.9999984480545292,
+          "fitted_phase": 4.7902424490759644e-08,
+          "power_weighted_phase_rms": 7.879015361512682e-07,
+          "support_phase_rms": 1.3955503393432745e-06,
+          "support_bins": 8319,
+          "relative_l2_without_fit": 1.900590569433652e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.236703960224986
+    },
+    {
+      "benchmark": {
+        "config": {
+          "version": "detector-assessment-v0",
+          "start_time": 1200300463.0,
+          "time_bins": 224,
+          "frequency_bins": 512,
+          "tsft": 1800.0,
+          "reference_frequency": 1000.0,
+          "source_bandwidth": 0.05,
+          "minimum_spindown": -1e-10,
+          "maximum_spindown": 0.0,
+          "sqrt_sx": 1e-23,
+          "sample_rate": 1.0,
+          "baseband_center": 0.25,
+          "false_alarm_probability": 0.01,
+          "sft_window": "tukey",
+          "sft_window_parameter": 0.001
+        },
+        "sha256": "349779b3f226a9f2e563d6d3cc78bcdfcdc850601dba37c0bdf0220dc82248b2",
+        "detectors": [
+          "H1",
+          "L1"
+        ],
+        "channels_per_detector": [
+          "real",
+          "imaginary",
+          "validity"
+        ],
+        "duration_seconds": 403200.0,
+        "reference_epoch_gps": 1200502063.0,
+        "bin_width_hz": 0.0005555555555555556,
+        "nominal_input_bandwidth_hz": 0.28444444444444444,
+        "first_bin_center_hz": 999.8827777777777,
+        "last_bin_center_hz": 1000.1666666666666,
+        "fixed_heterodyne_hz": 999.775,
+        "window": {
+          "type": "tukey",
+          "parameter": 0.001,
+          "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+        },
+        "status": "provisional; spectral coverage and real-data window parity pending"
+      },
+      "source_index": 1,
+      "injection": {
+        "h0": 1e-20,
+        "cosiota": -0.8,
+        "psi": 1.0,
+        "phi0": 2.3,
+        "alpha": 4.1,
+        "delta": 1.1,
+        "f0": 1000.047,
+        "f1": 0.0
+      },
+      "metrics": [
+        {
+          "detector": "H1",
+          "match": 0.999999999998845,
+          "relative_l2_after_fit": 1.0744635028940962e-06,
+          "fitted_amplitude": 0.9999984241148979,
+          "fitted_phase": 8.268589850181184e-08,
+          "power_weighted_phase_rms": 7.622453577642449e-07,
+          "support_phase_rms": 1.1019395040194493e-06,
+          "support_bins": 6785,
+          "relative_l2_without_fit": 1.909114711152826e-06,
+          "passed": true
+        },
+        {
+          "detector": "L1",
+          "match": 0.9999999999988256,
+          "relative_l2_after_fit": 1.0840306227577843e-06,
+          "fitted_amplitude": 0.9999984266540611,
+          "fitted_phase": -6.023912069024236e-08,
+          "power_weighted_phase_rms": 7.740495287263807e-07,
+          "support_phase_rms": 1.3166219038732789e-06,
+          "support_bins": 6267,
+          "relative_l2_without_fit": 1.911587006501496e-06,
+          "passed": true
+        },
+        {
+          "detector": "network",
+          "match": 0.9999999999988314,
+          "relative_l2_after_fit": 1.0807216720189724e-06,
+          "fitted_amplitude": 0.9999984251640933,
+          "fitted_phase": 2.362839729787193e-08,
+          "power_weighted_phase_rms": 7.703663785453546e-07,
+          "support_phase_rms": 1.1674055959759602e-06,
+          "support_bins": 12312,
+          "relative_l2_without_fit": 1.9101366668033036e-06,
+          "passed": true
+        }
+      ],
+      "seconds": 1.2554537113755941
+    }
+  ]
+}

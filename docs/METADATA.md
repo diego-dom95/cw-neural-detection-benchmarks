@@ -1,21 +1,20 @@
-# Metadata and provenance
+# Data provenance
 
-The public candidate is a derived export of the archived research inputs.
-Private absolute workspace prefixes in three JSON files have been replaced by
-`workspace:/`. The remainder of each path identifies its original relative
-location. These labels support provenance; they are not local dependencies.
+`MANIFEST.json` records file sizes and SHA-256 checksums. Run
+`python reproduce.py verify` to check the installed files before analysis.
+Each reproduction writes a `REPRODUCTION.json` recording its inputs, checks,
+outputs and software versions.
 
-The change propagates to dependent receipts and study manifests. In total,
-21 JSON files have derived contents. `PUBLIC_EXPORT.json` records the original
-and exported SHA-256 values for every changed file. Private originals remain
-untouched. The exported receipts identify this derived collection and must not
-be described as byte-identical copies of the original receipts.
+Source-to-export records are stored in `PUBLIC_EXPORT.json` and
+`studies/extended_results/EXPORT.json`. Numerical data are preserved; metadata
+paths containing private directory prefixes have been normalized. A path
+starting with `workspace:/` identifies an original research location and needs
+no corresponding directory on the reader's machine.
 
-Saved score tensors, numerical arrays, tables, figures and frozen scientific
-exporters are unchanged by this metadata operation. Every reproduction recipe
-still performs its scientific and integrity checks. `MANIFEST.json` covers the
-exported files, including their updated sizes and checksums.
+Historical dependency hashes inside a summary refer to its original inputs.
+The export records distinguish those identities from any modified metadata.
+Selected plotting functions retain their original source hashes. The manuscript
+version associated with the figures is identified in `COVERAGE.json`.
 
-The bounded text scan in `release_audit.json` checks private host paths and common
-credential markers. Licensing, redistribution permissions and final human review
-remain separate requirements.
+Checksums detect changes relative to the supplied manifest. Obtain the package
+and manifest together from a trusted repository or release.

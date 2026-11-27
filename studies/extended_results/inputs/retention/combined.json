@@ -1,0 +1,254 @@
+{
+  "rows": [
+    {
+      "initialization": 1,
+      "treatment": "complete",
+      "full_d11_pct": 78.90625,
+      "full_fap_pct": 1.18,
+      "gap_d11_pct": 1.46484375,
+      "gap_fap_pct": 0.83,
+      "original_full_d11_pct": 77.685546875,
+      "versus_original": {
+        "difference_pp": 1.220703125,
+        "interval_pp": [
+          0.341796875,
+          2.001953125
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "initialization": 1,
+      "treatment": "augmentation",
+      "full_d11_pct": 74.755859375,
+      "full_fap_pct": 0.8999999999999999,
+      "gap_d11_pct": 21.19140625,
+      "gap_fap_pct": 0.88,
+      "original_full_d11_pct": 77.685546875,
+      "versus_original": {
+        "difference_pp": -2.9296875,
+        "interval_pp": [
+          -4.395751953125,
+          -1.904296875
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": -4.150390625,
+        "interval_pp": [
+          -5.517578125,
+          -2.978515625
+        ]
+      }
+    },
+    {
+      "initialization": 1,
+      "treatment": "masked",
+      "full_d11_pct": 76.26953125,
+      "full_fap_pct": 1.16,
+      "gap_d11_pct": 62.255859375,
+      "gap_fap_pct": 1.03,
+      "original_full_d11_pct": 77.685546875,
+      "versus_original": {
+        "difference_pp": -1.416015625,
+        "interval_pp": [
+          -2.44140625,
+          -0.38940429687500666
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": -2.63671875,
+        "interval_pp": [
+          -3.662109375,
+          -1.513671875
+        ]
+      }
+    },
+    {
+      "initialization": 2,
+      "treatment": "complete",
+      "full_d11_pct": 83.88671875,
+      "full_fap_pct": 1.03,
+      "gap_d11_pct": 22.265625,
+      "gap_fap_pct": 0.91,
+      "original_full_d11_pct": 82.861328125,
+      "versus_original": {
+        "difference_pp": 1.025390625,
+        "interval_pp": [
+          0.09765625,
+          1.611328125
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "initialization": 2,
+      "treatment": "augmentation",
+      "full_d11_pct": 83.935546875,
+      "full_fap_pct": 0.9400000000000001,
+      "gap_d11_pct": 40.087890625,
+      "gap_fap_pct": 1.2,
+      "original_full_d11_pct": 82.861328125,
+      "versus_original": {
+        "difference_pp": 1.07421875,
+        "interval_pp": [
+          -0.29296875,
+          2.05078125
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": 0.048828125,
+        "interval_pp": [
+          -1.124267578125,
+          1.171875
+        ]
+      }
+    },
+    {
+      "initialization": 2,
+      "treatment": "masked",
+      "full_d11_pct": 79.4921875,
+      "full_fap_pct": 1.08,
+      "gap_d11_pct": 65.8203125,
+      "gap_fap_pct": 1.27,
+      "original_full_d11_pct": 82.861328125,
+      "versus_original": {
+        "difference_pp": -3.369140625,
+        "interval_pp": [
+          -4.78515625,
+          -2.197265625
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": -4.39453125,
+        "interval_pp": [
+          -5.6640625,
+          -2.978515625
+        ]
+      }
+    },
+    {
+      "initialization": 3,
+      "treatment": "complete",
+      "full_d11_pct": 78.3203125,
+      "full_fap_pct": 0.96,
+      "gap_d11_pct": 14.990234375,
+      "gap_fap_pct": 0.72,
+      "original_full_d11_pct": 78.41796875,
+      "versus_original": {
+        "difference_pp": -0.09765625,
+        "interval_pp": [
+          -0.87890625,
+          0.87890625
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "initialization": 3,
+      "treatment": "augmentation",
+      "full_d11_pct": 69.189453125,
+      "full_fap_pct": 1.05,
+      "gap_d11_pct": 28.369140625,
+      "gap_fap_pct": 0.9400000000000001,
+      "original_full_d11_pct": 78.41796875,
+      "versus_original": {
+        "difference_pp": -9.228515625,
+        "interval_pp": [
+          -13.330078125,
+          -6.298828125
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": -9.130859375,
+        "interval_pp": [
+          -13.087158203124998,
+          -6.298828125
+        ]
+      }
+    },
+    {
+      "initialization": 3,
+      "treatment": "masked",
+      "full_d11_pct": 76.708984375,
+      "full_fap_pct": 0.91,
+      "gap_d11_pct": 64.35546875,
+      "gap_fap_pct": 0.91,
+      "original_full_d11_pct": 78.41796875,
+      "versus_original": {
+        "difference_pp": -1.708984375,
+        "interval_pp": [
+          -2.685546875,
+          -0.6335449218750067
+        ]
+      },
+      "versus_complete": {
+        "difference_pp": -1.611328125,
+        "interval_pp": [
+          -2.833251953125,
+          -0.439453125
+        ]
+      }
+    }
+  ],
+  "depths": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    20,
+    30,
+    40
+  ],
+  "evidence": {
+    "retention-window-20260925/retrieved-production-20260928/gapval_20260925_retention_r0_full.8780292/evaluation": {
+      "completion_sha256": "0d70fde5751eb81855cb54a1233fd062313bbe048d99260b7c4621dceae7eeed",
+      "inputs_sha256": "415390a08ccebde6e79384f5fe542af900c85d3b0c59fce0b8e725388af05526"
+    },
+    "gap-validation-20260924/followup/retrieved-production-repetition0-8772249/evaluation": {
+      "completion_sha256": "62058d8dcf72bea19b7fa0f418534bfc5f71fe860be59a082add19e4b22ca530",
+      "inputs_sha256": "cf528c2450485c94ccf0298a2e66527e18ddb63e892816d9ed313c91721276ba"
+    },
+    "retention-window-20260925/retrieved-production-20260928/gapval_20260925_retention_r1_full.8780293/evaluation": {
+      "completion_sha256": "1d635ff9e8c9941c100cd3f869ace12f6019a47f080786eaf1ed2b1cb7377b74",
+      "inputs_sha256": "415390a08ccebde6e79384f5fe542af900c85d3b0c59fce0b8e725388af05526"
+    },
+    "gap-validation-20260924/followup/retrieved-production-repetition1-8772252/evaluation": {
+      "completion_sha256": "fb539327736836f57b151e3e18f8d519486a86c0b487c34701cf42c4c837b249",
+      "inputs_sha256": "cf528c2450485c94ccf0298a2e66527e18ddb63e892816d9ed313c91721276ba"
+    },
+    "retention-window-20260925/retrieved-production-20260928/gapval_20260925_retention_r2_full.8780294/evaluation": {
+      "completion_sha256": "8d57fd83daa848542a4fe488e74d6e43d318ca881c40e3c2f7f16d025dfed6ff",
+      "inputs_sha256": "415390a08ccebde6e79384f5fe542af900c85d3b0c59fce0b8e725388af05526"
+    },
+    "gap-validation-20260924/followup/retrieved-production-repetition2-8772253/evaluation": {
+      "completion_sha256": "dbc674ec37b94b97f151aea7eb8c01424bed3512cc117c504d97b034e4647112",
+      "inputs_sha256": "cf528c2450485c94ccf0298a2e66527e18ddb63e892816d9ed313c91721276ba"
+    }
+  },
+  "reference_completion_sha256": "9290f7e5ce4aba7720743a4ee6cf50977d17f2b6cf1def31fec0630557b1ddbe",
+  "window_summary_sha256": "1838d4ececaa16937b558fa901d88bb7b22909d8adaaf378f82030872ca52162",
+  "scope": "Paired pointwise 95% calibration/test bootstrap intervals conditional on fixed checkpoints; three initializations reported separately. Cross-mask recovery includes reduced exposure."
+}

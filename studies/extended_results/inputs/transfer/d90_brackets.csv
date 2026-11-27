@@ -1,0 +1,17 @@
+scenario,model,brackets
+f500_contiguous_50,vit_fp32,[]
+f500_contiguous_50,resnet_fp32,"[[7.0, 7.5]]"
+f500_periodic_50,vit_fp32,[]
+f500_periodic_50,resnet_fp32,"[[6.5, 7.0]]"
+f200_full,vit_fp32,"[[10.0, 11.0]]"
+f200_full,resnet_fp32,"[[9.0, 10.0]]"
+f100_full,vit_fp32,"[[10.0, 11.0]]"
+f100_full,resnet_fp32,"[[9.0, 10.0]]"
+f60_full,vit_fp32,"[[9.0, 10.0]]"
+f60_full,resnet_fp32,"[[9.0, 10.0]]"
+f20_full,vit_fp32,"[[9.0, 10.0]]"
+f20_full,resnet_fp32,"[[9.0, 10.0]]"
+f500_full,vit_fp32,"[[9.0, 10.0]]"
+f500_full,resnet_fp32,"[[9.0, 10.0]]"
+f740_full,vit_fp32,"[[8.0, 9.0]]"
+f740_full,resnet_fp32,"[[8.0, 9.0]]"

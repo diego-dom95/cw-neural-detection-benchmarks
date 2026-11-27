@@ -1,42 +1,40 @@
-# Manuscript display coverage
+# Figure and table index
 
-Manuscript commit: `179563403e3d85a3b14b4a5bf0fca3b42c346083`. Working tree modified: False.
+Run a recipe with `python reproduce.py run NAME --output /tmp/new-results`.
+All twelve figures have saved-result recipes. Table exports contain numerical
+values in CSV format.
 
-A packaged recipe becomes verified only after a successful isolated run for this manifest.
-The whole manuscript is indexed, including unimplemented recipes. Native configuration and
-method tables need a definitions audit rather than artificial numerical regeneration.
+| Paper item | Content | Recipe |
+|---|---|---|
+| Figure 1 | Training-budget gains | `extended_results` |
+| Figure 2 | Architecture and frequency-readout sensitivity | `sensitivity` |
+| Figure 3 | Independent-training variability | `extended_results` |
+| Figure 4 | Blind coherent and supplied-parameter comparisons | `coherent_reference` |
+| Figure 5 | Signal-phase controls | `phase_spin` |
+| Figure 6 | Carrier-frequency transfer | `extended_results` |
+| Figure 7 | Sensitivity versus spin-down | `phase_spin` |
+| Figure 8 | Source selection at fixed network SNR | `fixed_snr` |
+| Figure 9 | Controlled observing gaps | `extended_results` |
+| Figure 10 | Gap adaptation and complete-data retention | `extended_results` |
+| Figure 11 | Validity-channel encoding | `gap_encoding` |
+| Figure 12 | Fixed-SNR sky-efficiency maps | `fixed_snr` |
+| Table I | Benchmark configuration | Code-checked export pending |
+| Table II | Primary and repeated-training results | `extended_results` |
+| Table III | Training and inference costs | `extended_results` |
 
-| Manuscript label | Type | Study | Status |
-|---|---|---|---|
-| `tab:benchmark` | table | — | pending |
-| `tab:search_information` | table | — | pending |
-| `fig:budget` | figure | — | pending |
-| `tab:results` | table | sensitivity | recipe_packaged |
-| `fig:sensitivity` | figure | sensitivity | recipe_packaged |
-| `tab:phase7` | table | — | pending |
-| `fig:phase7` | figure | — | pending |
-| `fig:coherent_reference` | figure | coherent_reference | recipe_packaged |
-| `fig:phase-diagnostic` | figure | phase_spin | recipe_packaged |
-| `tab:cost` | table | — | pending |
-| `tab:inference-time` | table | — | pending |
-| `tab:frequency` | table | — | pending |
-| `fig:frequency` | figure | — | pending |
-| `fig:spindown-transfer` | figure | phase_spin | recipe_packaged |
-| `fig:physical-selection` | figure | — | pending |
-| `fig:fixed-snr-profiles` | figure | fixed_snr | recipe_packaged |
-| `tab:gaps` | table | — | pending |
-| `fig:gaps` | figure | — | pending |
-| `fig:observed-gaps` | figure | observed_gaps | recipe_packaged |
-| `fig:gap-adaptation` | figure | — | pending |
-| `fig:gap-encoding` | figure | gap_encoding | recipe_packaged |
-| `fig:fstat_validation` | figure | — | pending |
-| `fig:selection-sky` | figure | fixed_snr | recipe_packaged |
-| `tab:gap-adaptation` | table | — | pending |
-| `fig:retention-contrasts` | figure | — | pending |
-| `fig:gap-scores` | figure | — | pending |
-| `tab:observed-gap-fap` | table | observed_gaps | recipe_packaged |
-| `tab:window-transfer` | table | — | pending |
-| `fig:window-differences` | figure | — | pending |
-| `tab:results-all` | table | — | pending |
-| `fig:ig_loud` | figure | — | pending |
-| `fig:ig_weak` | figure | — | pending |
+## Analysis performed by each recipe
+
+| Recipe | Computation repeated |
+|---|---|
+| `sensitivity` | Checks archived counts and fractions; redraws the curves and original single-run table. |
+| `extended_results` | Redraws training/transfer/gap summaries; exports numerical tables; checks saved generator metrics and DemodGeneric residuals. |
+| `coherent_reference` | Recalculates neural thresholds and recovery from scores, checks supplied-parameter recovery, and plots the archived WEAVE summary. |
+| `phase_spin` | Reduces saved bootstrap draws and redraws phase/spin-down results. |
+| `fixed_snr` | Checks numerical summaries and redraws profiles and sky maps. |
+| `gap_encoding` | Reconstructs the confirmation figure and table from saved summaries. |
+| `observed_gaps` | Recalculates thresholds and recovery from scores; exports the supporting 500/534-Hz curves and false-alarm table. |
+
+Table II's single-network and repeated-training results use separate populations
+and are exported in separate CSVs. Figure numbers follow the manuscript version
+identified in `COVERAGE.json`. Additional controls are indexed in
+[supporting evidence](EVIDENCE.md).

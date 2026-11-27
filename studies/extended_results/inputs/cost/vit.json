@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "step": 31250,
+  "examples_seen": 1000000,
+  "best_step": 31250,
+  "best_mean_validation_pdet": 0.93994140625,
+  "curriculum_depth": null,
+  "training_depths": [
+    3.0,
+    5.0,
+    8.0,
+    11.0
+  ],
+  "elapsed_seconds": 127397.34543846548,
+  "gpu_hours": 141.55260604487526
+}

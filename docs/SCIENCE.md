@@ -1,48 +1,70 @@
-# Scientific conventions and scope
+# Scientific conventions
 
-The main comparison uses 224 consecutive 1800-second SFTs in H1 and L1,
-covering 4.667 days and 512 Fourier bins near 500 Hz. The primary neural
-comparison uses a Tukey window with parameter 0.001. The blind coherent
-comparison uses rectangular inputs with the corresponding neural evaluation.
-These are separate populations and should not be merged into one calibration.
+## Observing geometry and signal strength
 
-Sensitivity depth is `D = sqrt(S_h) / h0`, with the one-sided noise spectral
-density convention defined in the paper. Larger depth means weaker strain.
-The fixed-SNR study instead controls received network signal-to-noise ratio;
-it answers a different question from a fixed-depth sky map.
+The benchmark uses 224 consecutive 1800-second SFTs from H1 and L1,
+covering 4.667 days and 512 frequency bins near 500 Hz. The primary neural
+comparison uses a Tukey window with parameter 0.001. The coherent comparison
+evaluates both the coherent statistics and neural networks on rectangular
+inputs, with separate calibration and test populations.
 
-A search returns one score for the complete input band. ViT and fixed ten-bin
-power maximize over 503 overlapping ten-bin windows. Noise follows the same
-decision rule as signals. Nominal 1% false alarms refer to this full search,
-not to one pixel, one window, or an event rate per year. FAP denotes false-alarm
-probability. Thresholds and test-noise populations are separate.
+Sensitivity depth is `D = sqrt(S_h) / h0`, where `S_h` is the one-sided
+noise PSD and `h0` is the intrinsic signal amplitude. Increasing depth
+therefore weakens the signal at fixed noise. At a given depth, inclination
+and detector antenna response still affect the received SNR. The fixed-SNR
+study removes this amplitude variation to examine residual dependence on
+signal geometry.
 
-The primary sensitivity example uses 8192 calibration noise searches, another
-8192 test noise searches and 2048 injections at each depth. Its plotted Wilson
-intervals condition on the selected threshold. The phase/spin studies reuse
-paired bootstrap draws that include calibration and test-sample variation.
-Family summaries average individual-network results; they do not combine
-network scores into an ensemble. Replotting draws does not rerun a bootstrap.
+## Search statistic and calibration
 
-The coherent comparison keeps the supplied-parameter F statistic distinct from
-the blind WEAVE bank maximum. Their parameter information and search trials
-differ. WEAVE's finite noise sample limits tail calibration, so the curves
-do not determine a precise equal-realized-FAP sensitivity ratio. The wrapper
-recomputes the saved neural decisions and checks supplied-parameter decisions;
-it reuses the audited WEAVE summary rather than running WEAVE again.
+One search returns one score for the complete input band. ViT-BASE and the
+ten-bin power statistic take a maximum across 503 overlapping windows. Applying
+the same maximization to noise accounts for those search trials when calibrating
+the threshold. The nominal 1% false-alarm probability (FAP) is per complete-band
+search; it is distinct from an event rate per unit time.
 
-The phase intervention rotates signal components. Signal-only rotations
-preserve injected signal power, but their interference with noise can change
-the total pixel power. A measured response to phase is not itself a measurement
-of coherent integration time. In the large-spin-down test, track width exceeds
-the training range; full-band ResNet and ten-bin ViT/power windows have different
-frequency coverage. The power comparator does not follow a candidate track.
+The primary evaluation uses 8192 calibration-noise searches, 8192 independent
+test-noise searches and 2048 injections at each depth. Its Wilson intervals
+condition on the calibrated threshold. Paired bootstrap analyses also include
+calibration and finite-test variation, with pairing preserved across the
+relevant models and conditions. Variation across three training runs is reported
+separately: family means average the detection probabilities of independently
+calibrated networks.
 
-The gap examples contain Gaussian simulations with O3-derived observing masks,
-not calibrated searches of real strain. Fixed-SNR maps display 72 equal-area
-sky cells with 200 sources per cell, without filling in unmeasured fine-scale
-structure. The maps measure recovery averaged over the other sampled parameters.
+## Coherent references
 
-Hash checks establish file integrity relative to the supplied manifest. They
-are not signatures or independent verification of the physical model. The
-manifest should be obtained from a trusted, reviewed release.
+Supplied-parameter filtering evaluates the phase history specified by the
+injection. Blind WEAVE searches a fixed bank and returns its maximum statistic,
+incurring both template mismatch and a larger noise-trials threshold. These
+differences in supplied information govern the interpretation of their
+sensitivity curves. WEAVE's finite noise sample further limits the precision
+of an equal-realized-FAP sensitivity ratio.
+
+The companion recalculates saved neural decisions, checks supplied-parameter
+recovery and plots the recorded WEAVE results. The computation performed by
+each recipe is listed in the [figure index](COVERAGE.md).
+
+## Phase and frequency evolution
+
+The signal-only phase intervention preserves injected signal power and
+simultaneous inter-detector signal phase. Its interference with fixed noise can
+still change total pixel power. The resulting recovery change measures dependence
+on the altered phase relations; assigning a coherent integration time would
+require an additional test.
+
+Larger spin-down broadens tracks beyond the training range. Full-band ResNet
+and the ten-bin ViT windows then have different frequency coverage. The power
+reference also integrates within stationary ten-bin windows, so its loss on a
+drifting track must be interpreted alongside that limited coverage.
+
+## Source selection and observing gaps
+
+Fixed-SNR maps use 72 equal-area sky cells with 200 sources per cell. Each cell
+reports recovery averaged over the other sampled source parameters at the
+measured resolution.
+
+The observing-gap studies apply controlled masks or O3-derived schedules to
+Gaussian simulations. They separate changes in physical exposure from changes
+in the trained response to missing-data encoding. Their calibration and recovery
+measurements apply to these simulated backgrounds; real detector strain requires
+a separate assessment of non-Gaussian noise and instrumental artifacts.

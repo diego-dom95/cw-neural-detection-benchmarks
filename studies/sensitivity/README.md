@@ -1,8 +1,20 @@
-# Principal sensitivity comparison: local reproduction
+# Sensitivity and frequency readout
 
-Run `python reproduce.py --output /absolute/path/to/a/new/directory`.
-Requires Python 3.10+, NumPy and Matplotlib; no GPU, PyTorch, LALSuite, checkpoint or original workspace is used. The unchanged historical `make_figures.py` exporter is called with redirected paths. Its compact sizing operation is reproduced by the wrapper; the included compact script is reference source only and is never executed.
+From the repository root:
 
-All six archived method summaries are checked against the 102-row CSV; only the four principal methods are plotted and exported as 68 CSV rows. The four native manuscript table rows and PNG pixels must match exactly. PDF metadata may change. Confidence intervals are archived conditional Wilson intervals; thresholds and raw scores are not recomputed here.
+```bash
+python reproduce.py run sensitivity --output /tmp/cw-sensitivity
+```
 
-Validated environment and scientific scope are recorded in the output `REPRODUCTION.json`. Exact pixels depend on the plotting environment. Run only trusted reviewed code: hashes check integrity, not authorship. Historical provenance and redistribution rights still need review. This is a local preparation bundle; do not upload it yet.
+The recipe compares global-mean ResNet-50, frequency-max ResNet-50, ViT-BASE
+and ten-bin accumulated power. It checks all six saved method summaries against
+the 102-row numerical table, then exports the four principal methods as 68 rows
+and reproduces their sensitivity figure.
+
+Outputs include `sensitivity.csv`, the original four-row results table and
+PDF/PNG figures. The intervals are the saved conditional Wilson intervals.
+The [complete Table II](../../docs/COVERAGE.md) also includes the independent
+training comparison, exported by `extended_results`.
+
+This command uses saved numerical summaries. The output record contains the
+table and image checks and software versions.

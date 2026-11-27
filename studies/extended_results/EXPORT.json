@@ -1,0 +1,372 @@
+{
+  "schema": "cw-review-export-v1",
+  "files": {
+    "inputs/budget/phase4c_mixture_400k_seed4701/budget_comparison/model_1_global_mean/comparison.json": {
+      "source": "DL_detectors/runs/phase4c_mixture_400k_seed4701/budget_comparison/model_1_global_mean/comparison.json",
+      "source_sha256": "86c5be05da296e6e19b7ff0ac968889e21179778c62c6c40f360dc3b6172bc05",
+      "export_sha256": "86c5be05da296e6e19b7ff0ac968889e21179778c62c6c40f360dc3b6172bc05",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/budget/phase4c_mixture_400k_seed4701/budget_comparison/model_2_frequency_max/comparison.json": {
+      "source": "DL_detectors/runs/phase4c_mixture_400k_seed4701/budget_comparison/model_2_frequency_max/comparison.json",
+      "source_sha256": "ca9bffa7cea1e3cf3727578f03d84623c9073972e66c243db0d5ab56318e059d",
+      "export_sha256": "ca9bffa7cea1e3cf3727578f03d84623c9073972e66c243db0d5ab56318e059d",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/budget/phase4d_mixture_1m_seed4701/budget_comparison/model_1_global_mean/comparison.json": {
+      "source": "DL_detectors/runs/phase4d_mixture_1m_seed4701/budget_comparison/model_1_global_mean/comparison.json",
+      "source_sha256": "c92f768d87581081fba5415435f6e07bc88701a24a9f851335729876171c6b83",
+      "export_sha256": "c92f768d87581081fba5415435f6e07bc88701a24a9f851335729876171c6b83",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/budget/phase4d_mixture_1m_seed4701/budget_comparison/model_2_frequency_max/comparison.json": {
+      "source": "DL_detectors/runs/phase4d_mixture_1m_seed4701/budget_comparison/model_2_frequency_max/comparison.json",
+      "source_sha256": "6b1a7077f1ad34048357195914eb07666d75b5838aaf36840fbe9cd6a7c98ea4",
+      "export_sha256": "6b1a7077f1ad34048357195914eb07666d75b5838aaf36840fbe9cd6a7c98ea4",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/training_repetitions.json": {
+      "source": "DL_detectors/reports/phase7_three_seed_v1/summary.json",
+      "source_sha256": "28ad030dd4efab56721582e0e8fffcfba4e29a4f82ccce2d0e8ffd407cf43607",
+      "export_sha256": "a2f06df626b1b9629cb90b4f3af74abef2d82db0f14a8859801ef0ee3447544a",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/20.json": {
+      "source": "tsubame_pipeline/artifacts/operations/frequency-transfer/analysis/analysis.json",
+      "source_sha256": "5b3ec5b902d50cc7b12b7da1914083e62e13bc48873d65726eb0b945a0f77141",
+      "export_sha256": "5b3ec5b902d50cc7b12b7da1914083e62e13bc48873d65726eb0b945a0f77141",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/transfer/60.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/analysis/f60_full/analysis.json",
+      "source_sha256": "d17902dc16990579e409c71a18df3ade855e3b1958aa504d2d42abbc84f1a97e",
+      "export_sha256": "634d19f09b9f706dad5e08d157aa78a56a007c265c9fb17da4d49909d58bda5f",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/100.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/analysis/f100_full/analysis.json",
+      "source_sha256": "56dd103036f023d4bc0bc6735bc80464f567047bcecbe4137d251deb388ecba1",
+      "export_sha256": "d1321f5414552615ccd9d86170300abb9b704d364550c77df993ea8d90601626",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/200.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/analysis/f200_full/analysis.json",
+      "source_sha256": "7ff5cf8f95a9fcfa2ad22cf88657c83ba08cc874ce9c7ae5aa66899af488ac79",
+      "export_sha256": "8dcc70437f1c682ffb741c04955594540c3c81b0f6d5303c34eba83392853524",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/500.json": {
+      "source": "tsubame_pipeline/artifacts/operations/physics-f500-control/analysis/analysis.json",
+      "source_sha256": "e9829bb0e528fed4c37ada2c7b74c928bc4d509fb66ba38f534b6056f083cf26",
+      "export_sha256": "e9829bb0e528fed4c37ada2c7b74c928bc4d509fb66ba38f534b6056f083cf26",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/transfer/740.json": {
+      "source": "tsubame_pipeline/artifacts/operations/frequency-transfer/f740/analysis/analysis.json",
+      "source_sha256": "e69e9881fbd6a58c8b04533b74c4806aeb2e71f41a4da16aa24445651a7b891e",
+      "export_sha256": "e69e9881fbd6a58c8b04533b74c4806aeb2e71f41a4da16aa24445651a7b891e",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/gaps/contiguous.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/analysis/f500_contiguous_50/analysis.json",
+      "source_sha256": "780c4feed8ab1c7c991302fbf4af63ec9802515fbd30f4c3679c70926571813a",
+      "export_sha256": "e825d0bc5168722b827ee61a66a00f37eb60f32737f9d1c05f984f4fb9f6ae3a",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/gaps/periodic.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/analysis/f500_periodic_50/analysis.json",
+      "source_sha256": "5bf19227f67c7319b95d0f185f733ed57f169e3a47285273185ccc745779e1fd",
+      "export_sha256": "581826f62b107795d182273f52ae1a8c5aef3faf69379238a46f7390ffa324b1",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/comparison.json": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/comparison/comparison.json",
+      "source_sha256": "a57df53bce745dc360fc3022c502823d9e2ae6b82720125afda9541fc8f027fa",
+      "export_sha256": "8f465ae6401458687af24efd9179b30e257846dd3e17cf17397bec61d4483ff2",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/transfer/metrics.csv": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/comparison/metrics.csv",
+      "source_sha256": "ae9b7edb672a9a5d8599bd0d5ea4f945da2c9c9f918b761ca4e25b9b2691bdf2",
+      "export_sha256": "ae9b7edb672a9a5d8599bd0d5ea4f945da2c9c9f918b761ca4e25b9b2691bdf2",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/transfer/d90_brackets.csv": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/comparison/d90_brackets.csv",
+      "source_sha256": "a1986527e7031af758ca6b50a2eaeda432fe3302b744a9f0ae96fb913fda1eca",
+      "export_sha256": "a1986527e7031af758ca6b50a2eaeda432fe3302b744a9f0ae96fb913fda1eca",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/transfer/scenario_differences.csv": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/comparison/scenario_differences.csv",
+      "source_sha256": "2cc2461572d8a9dbfddfe25048c28ad3d87c085eae5fbb687227069120896af8",
+      "export_sha256": "2cc2461572d8a9dbfddfe25048c28ad3d87c085eae5fbb687227069120896af8",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/references-full.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/references-full/summary.json",
+      "source_sha256": "f9b66e89a6868bbfea34224831195e0dff3a3e520a4c16590d1850a41f3ecc21",
+      "export_sha256": "f9b66e89a6868bbfea34224831195e0dff3a3e520a4c16590d1850a41f3ecc21",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/combined.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/combined/summary.json",
+      "source_sha256": "b4f8ece39755af75026fa985a2626d4af2396f8f7723f0bb538fe6cfa0a7aabe",
+      "export_sha256": "b4f8ece39755af75026fa985a2626d4af2396f8f7723f0bb538fe6cfa0a7aabe",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/window-transfer.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/window-transfer/summary.json",
+      "source_sha256": "1838d4ececaa16937b558fa901d88bb7b22909d8adaaf378f82030872ca52162",
+      "export_sha256": "1838d4ececaa16937b558fa901d88bb7b22909d8adaaf378f82030872ca52162",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/retention-r0.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/retention-r0/summary.json",
+      "source_sha256": "9c60726076eeefff71ff5527f25ed639b8873ec8c9b83e1a43aa4f233c170e2a",
+      "export_sha256": "9c60726076eeefff71ff5527f25ed639b8873ec8c9b83e1a43aa4f233c170e2a",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/retention-r1.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/retention-r1/summary.json",
+      "source_sha256": "6073ef3a255c3019c7f691673c2bc8ab082733d2f81e3065e5d1127c51114e24",
+      "export_sha256": "6073ef3a255c3019c7f691673c2bc8ab082733d2f81e3065e5d1127c51114e24",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/retention-r2.json": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/retention-r2/summary.json",
+      "source_sha256": "07307ddcef15fbdcd53bffc25e2e09aa9d1b53cec3cac7e1222e9347adba9c1c",
+      "export_sha256": "07307ddcef15fbdcd53bffc25e2e09aa9d1b53cec3cac7e1222e9347adba9c1c",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/gaps-r0.json": {
+      "source": "tsubame_pipeline/artifacts/operations/gap-validation-20260924/followup/analysis-repetition0-blocks50/summary.json",
+      "source_sha256": "eb7221f3ea8c535e36b52b0e12ee959cd05f6c041178891986b0fc9afe4ba8c9",
+      "export_sha256": "eb7221f3ea8c535e36b52b0e12ee959cd05f6c041178891986b0fc9afe4ba8c9",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/gaps-r1.json": {
+      "source": "tsubame_pipeline/artifacts/operations/gap-validation-20260924/followup/analysis-repetition1-blocks50/summary.json",
+      "source_sha256": "ad7ca3947184f2f36a906a347ca73684ac3eb93cbde871afa304456fa3df9329",
+      "export_sha256": "ad7ca3947184f2f36a906a347ca73684ac3eb93cbde871afa304456fa3df9329",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/retention/gaps-r2.json": {
+      "source": "tsubame_pipeline/artifacts/operations/gap-validation-20260924/followup/analysis-repetition2-blocks50/summary.json",
+      "source_sha256": "f76fed3083ecfc5d7970eb7573dff8b5721ebe88ec83c5aee70d94cc354c2c07",
+      "export_sha256": "f76fed3083ecfc5d7970eb7573dff8b5721ebe88ec83c5aee70d94cc354c2c07",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/cost/resnet_mean.json": {
+      "source": "DL_detectors/runs/phase4d_mixture_1m_seed4701/global_mean/status.json",
+      "source_sha256": "cc6777c8b798d9c08fb61f0e7190ace26604e34e83c3bcbdd842fb0893d7317b",
+      "export_sha256": "cc6777c8b798d9c08fb61f0e7190ace26604e34e83c3bcbdd842fb0893d7317b",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/cost/resnet_max.json": {
+      "source": "DL_detectors/runs/phase4d_mixture_1m_seed4701/frequency_max/status.json",
+      "source_sha256": "3b931b8c47eca73791f14675aab7d1f8ab1e4a732ddf5dfc9a73c85c936d23c6",
+      "export_sha256": "3b931b8c47eca73791f14675aab7d1f8ab1e4a732ddf5dfc9a73c85c936d23c6",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/cost/vit.json": {
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/vit/status.json",
+      "source_sha256": "eac2d0bf259e6fac5313df3339000d9e6f49a6c0275226a5046963ecf4e080d6",
+      "export_sha256": "eac2d0bf259e6fac5313df3339000d9e6f49a6c0275226a5046963ecf4e080d6",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/cost/timings.csv": {
+      "source": "tsubame_pipeline/artifacts/operations/inference-timing-20261021/analysis/timings.csv",
+      "source_sha256": "9c174df5b820b6acad9b5bfdcd33ff5311652ce1ec6b0936545b18afccf54fba",
+      "export_sha256": "9c174df5b820b6acad9b5bfdcd33ff5311652ce1ec6b0936545b18afccf54fba",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/validation/generation_cpu.json": {
+      "source": "DL_detectors/runs/phase1_generation_comparison.json",
+      "source_sha256": "c6de0cc6021d6a865743e633ae7b8d21ace9a9f34b08e3e54145c184ffdd23ea",
+      "export_sha256": "e8b8d7dcb46157bd3ee72e5884f19b6784f25111d954d528f023569b557e30b2",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/validation/generation_gpu.json": {
+      "source": "DL_detectors/runs/phase1_generation_comparison_cuda.json",
+      "source_sha256": "6aac355d919b815bd71f6f101ac948db0512cf1a4138a03643e1559119d0945f",
+      "export_sha256": "373d4ec99c9069793a3fc9cd7a0413cf604053c1e6f9d709bc02ae4bb9011efa",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/validation/containment.json": {
+      "source": "DL_detectors/runs/phase3_coverage.json",
+      "source_sha256": "2522cde6a93fd41068ed1159233229e1140170113175415cb73e2eb0b7c52350",
+      "export_sha256": "623139b20ecb3f6f9e5ce8b4ca7abb021b35f3efb0027fbd50d52eac4a96094e",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/validation/demod.json": {
+      "source": "DL_detectors/studies/matched_filter_20260924/runs/full_duration_lal_response/summary.json",
+      "source_sha256": "fa3e6b69ceac489d81ebae2721e2bec2adbd8cd0c221877b02c9e1c3b2328eeb",
+      "export_sha256": "06a255ea2eb7c23e8a049d5cdc59a113b3a0e20c0623e0e2a844d94fe40cd0f8",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/validation/demod_points.csv": {
+      "source": "papers/cw_detection_ResNet/revised/fstat_validation_points.csv",
+      "source_sha256": "155fe6938ff91133e62b7ebf4af0a592522329b0d8c5f582c7a21b828412547e",
+      "export_sha256": "155fe6938ff91133e62b7ebf4af0a592522329b0d8c5f582c7a21b828412547e",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/contrasts/comparison.json": {
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/comparison.json",
+      "source_sha256": "5a0bd6645393d7219740a5fe78622c092c51158d30c01f66941a009ce72e636c",
+      "export_sha256": "5a0bd6645393d7219740a5fe78622c092c51158d30c01f66941a009ce72e636c",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/contrasts/power_vs_vit_paired.json": {
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/power_vs_vit_paired/comparison.json",
+      "source_sha256": "9270cee88cb62852527ef0124159ad323c79b00057ceaa5c79ae9807d68f8649",
+      "export_sha256": "3db1b8b653f770efd3567aa3e3c113a5e13f1e77b47035a794a803cb52b5ae80",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/contrasts/power_vs_resnet_paired.json": {
+      "source": "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/power_vs_resnet_paired/comparison.json",
+      "source_sha256": "b5e5d3554d569db9498d19a9323b58a69a29c2d7e8aced99aef089c52a2cf856",
+      "export_sha256": "00d67331e40b8439360a89e6617dbd7189bb1181cb5b629b1fad1aac32096c93",
+      "transformation": "workspace prefixes normalized; original dependency hashes retained as historical references"
+    },
+    "inputs/phase/whole_input.json": {
+      "source": "DL_detectors/studies/phase_diagnostic_20261013/production_v1/analysis/summary.json",
+      "source_sha256": "956cdb13c1754417b4d800d84e4e724203cfe453972d7f15eb8f30aff4fbe7e8",
+      "export_sha256": "956cdb13c1754417b4d800d84e4e724203cfe453972d7f15eb8f30aff4fbe7e8",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/selection/profiles.csv": {
+      "source": "DL_detectors/reports/physical_selection_20260926/profiles.csv",
+      "source_sha256": "16de73007e2c8502b130b083c65ef9bc02b8316a565b6059c72c581c0fe7d45b",
+      "export_sha256": "16de73007e2c8502b130b083c65ef9bc02b8316a565b6059c72c581c0fe7d45b",
+      "transformation": "byte-identical copy"
+    },
+    "archive/source_orientation_selection_column.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/source_orientation_selection_column.pdf",
+      "source_sha256": "5a4be3934ce5c2beb929deeea490d902f4582499872e78eb0de04d79cec8b44e",
+      "export_sha256": "5a4be3934ce5c2beb929deeea490d902f4582499872e78eb0de04d79cec8b44e",
+      "transformation": "byte-identical copy"
+    },
+    "archive/frozen_gap_score_distributions.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/frozen_gap_score_distributions.pdf",
+      "source_sha256": "37f2a5ff8f123ee8c29225b0fec53eba8dfc6ec7f17fb5c6692c7574909ad890",
+      "export_sha256": "37f2a5ff8f123ee8c29225b0fec53eba8dfc6ec7f17fb5c6692c7574909ad890",
+      "transformation": "byte-identical copy"
+    },
+    "archive/window_transfer_difference.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/window_transfer_difference.pdf",
+      "source_sha256": "79fb54a2f6838ed17d67fa4bf9be4ac8891f200744b6b6733f422a4a7049dd17",
+      "export_sha256": "79fb54a2f6838ed17d67fa4bf9be4ac8891f200744b6b6733f422a4a7049dd17",
+      "transformation": "byte-identical copy"
+    },
+    "archive/retention_contrasts_column.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/retention_contrasts_column.pdf",
+      "source_sha256": "4ceb04af570b79394c196c63155e2f4028206e65406825de20c52265bd8db89f",
+      "export_sha256": "4ceb04af570b79394c196c63155e2f4028206e65406825de20c52265bd8db89f",
+      "transformation": "byte-identical copy"
+    },
+    "archive/fstat_validation.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/fstat_validation.pdf",
+      "source_sha256": "ce80b63525fd0436edfda070899224cbe6be5bef5e5f3f3b4ea2f03616b0ddcb",
+      "export_sha256": "ce80b63525fd0436edfda070899224cbe6be5bef5e5f3f3b4ea2f03616b0ddcb",
+      "transformation": "byte-identical copy"
+    },
+    "archive/attribution_loud_compact.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/attribution_loud_compact.pdf",
+      "source_sha256": "46f50711e5a62e881ebb092cf045fa10167956fb032091a75977411bfa35e238",
+      "export_sha256": "46f50711e5a62e881ebb092cf045fa10167956fb032091a75977411bfa35e238",
+      "transformation": "byte-identical copy"
+    },
+    "archive/attribution_weak_compact.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/attribution_weak_compact.pdf",
+      "source_sha256": "f168fe3108177159cf753808816320f5c27cafb3010dbc476d149958312ab3e4",
+      "export_sha256": "f168fe3108177159cf753808816320f5c27cafb3010dbc476d149958312ab3e4",
+      "transformation": "byte-identical copy"
+    },
+    "inputs/attribution/mask_metrics.csv": {
+      "source": "papers/cw_detection_ResNet/revised/attribution_final/mask_metrics.csv",
+      "source_sha256": "aba43d4c76bc36fd45b314a24aa8224ca90827211d9e14ffdde9e4f72d17bf75",
+      "export_sha256": "aba43d4c76bc36fd45b314a24aa8224ca90827211d9e14ffdde9e4f72d17bf75",
+      "transformation": "byte-identical copy"
+    },
+    "code/budget.py": {
+      "source": "papers/cw_detection_ResNet/revised/make_figures.py",
+      "source_sha256": "ddf5ccd825f69e006dfff876734af3fa079765e45ef4cb594b991d8f2513821f",
+      "export_sha256": "8083caa63ecc2b73cb52dd73b19008b501c42446266283eebbffd68c3c556655",
+      "transformation": "Verbatim function extraction: budget_comparison"
+    },
+    "code/training.py": {
+      "source": "papers/cw_detection_ResNet/revised/compact_paper_figures.py",
+      "source_sha256": "a78d1cc169ddd1b716469ecc7abc805a954620ec8cfea9486221b224aae3b42f",
+      "export_sha256": "2be52c13851e4b8d803128680ff342b29756247ebae0fa2b840941809d5792e7",
+      "transformation": "Verbatim function extraction: training_figure"
+    },
+    "code/frequency.py": {
+      "source": "papers/cw_detection_ResNet/revised/comparison_redraw.py",
+      "source_sha256": "addfb4afe9bed8d71c05693734a699c6677e05ec0099924abb8ceac2fc4b0ea0",
+      "export_sha256": "008f22f796ab6fee882ce20da48e17c316bdd2c99fb3d774c50878dda6e318dc",
+      "transformation": "Verbatim function extraction: metric, frequency_figure"
+    },
+    "expected/budget.png": {
+      "source": "papers/cw_detection_ResNet/revised/figures/budget.png",
+      "source_sha256": "5f43a877aa3ca0195a7fb1fb2c16c14f0fc528d43d383fdf0dd53972e49ea983",
+      "export_sha256": "5f43a877aa3ca0195a7fb1fb2c16c14f0fc528d43d383fdf0dd53972e49ea983",
+      "transformation": "byte-identical copy"
+    },
+    "expected/budget.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/budget.pdf",
+      "source_sha256": "768e51cb75c4e26064b7cfe2d5488012273c8689248eb9d86fa18b978739b7d5",
+      "export_sha256": "768e51cb75c4e26064b7cfe2d5488012273c8689248eb9d86fa18b978739b7d5",
+      "transformation": "byte-identical copy"
+    },
+    "expected/training_uncertainty_compact.png": {
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/compact_figures/training_uncertainty_compact.png",
+      "source_sha256": "7150af3ded4ad701c6510cf096fa558114cbd1039c484136cc09a15fbf38252e",
+      "export_sha256": "7150af3ded4ad701c6510cf096fa558114cbd1039c484136cc09a15fbf38252e",
+      "transformation": "byte-identical copy"
+    },
+    "expected/training_uncertainty_compact.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/training_uncertainty_compact.pdf",
+      "source_sha256": "4a368f7dc53187dab44d5d36a63328934fba577bd45969a79bf0fc3e53d1eaee",
+      "export_sha256": "4a368f7dc53187dab44d5d36a63328934fba577bd45969a79bf0fc3e53d1eaee",
+      "transformation": "byte-identical copy"
+    },
+    "expected/frequency_transfer_combined.png": {
+      "source": "papers/cw_detection_ResNet/overleaf_sync_review/comparison_redraw/frequency_transfer_combined.png",
+      "source_sha256": "e179b1d889d6344fa36c27c73575621efa59b83c0550888209c6836974405fa7",
+      "export_sha256": "e179b1d889d6344fa36c27c73575621efa59b83c0550888209c6836974405fa7",
+      "transformation": "byte-identical copy"
+    },
+    "expected/frequency_transfer_combined.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/frequency_transfer_combined.pdf",
+      "source_sha256": "a472b69a4335f9e70e6584545238f94e4d184fa21cbf3ca07401a57ac9b51d17",
+      "export_sha256": "a472b69a4335f9e70e6584545238f94e4d184fa21cbf3ca07401a57ac9b51d17",
+      "transformation": "byte-identical copy"
+    },
+    "expected/frozen_gap_depth_curves.png": {
+      "source": "tsubame_pipeline/artifacts/operations/completed_20260923/comparison/gap_depth_curves.png",
+      "source_sha256": "ec2394d505ca6fffa28589c0031efcd19ccfc387545b018cb2a744d46df5308d",
+      "export_sha256": "ec2394d505ca6fffa28589c0031efcd19ccfc387545b018cb2a744d46df5308d",
+      "transformation": "byte-identical copy"
+    },
+    "expected/frozen_gap_depth_curves.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/frozen_gap_depth_curves.pdf",
+      "source_sha256": "e6b6ca2da125b06ae724acd53a0b8ecbd740feae615f07505c6d7953aed2694a",
+      "export_sha256": "e6b6ca2da125b06ae724acd53a0b8ecbd740feae615f07505c6d7953aed2694a",
+      "transformation": "byte-identical copy"
+    },
+    "expected/retention_and_gap_recovery.png": {
+      "source": "tsubame_pipeline/artifacts/operations/retention-window-20260925/analysis-20260928/combined/retention_and_gap_recovery.png",
+      "source_sha256": "ce48bcc75ccf1b8128b425be73714fa7c98b7db031ba9430e8b01236e09cc358",
+      "export_sha256": "ce48bcc75ccf1b8128b425be73714fa7c98b7db031ba9430e8b01236e09cc358",
+      "transformation": "byte-identical copy"
+    },
+    "expected/retention_and_gap_recovery.pdf": {
+      "source": "papers/cw_detection_ResNet/me_and_supervisor_edit/figures/retention_and_gap_recovery.pdf",
+      "source_sha256": "3f595ed2a8b8be0733031d24effbb137a0a521c94edb386b79e337f81c879318",
+      "export_sha256": "3f595ed2a8b8be0733031d24effbb137a0a521c94edb386b79e337f81c879318",
+      "transformation": "byte-identical copy"
+    }
+  },
+  "scope": "Saved numerical records and figures. No simulation, model inference or statistical resampling. Original dependency hashes refer to immutable research originals, not normalized public metadata."
+}

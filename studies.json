@@ -2,11 +2,14 @@
   "sensitivity": {
     "description": "Primary architecture/readout sensitivity curves and table",
     "coverage": [
-      "fig:sensitivity",
-      "tab:results"
+      "fig:sensitivity"
     ],
     "level": "saved_summary_reproduction",
-    "script": "studies/sensitivity/reproduce.py"
+    "script": "studies/sensitivity/reproduce.py",
+    "supporting_coverage": [
+      "primary_single_run_table",
+      "supplementary_cnns"
+    ]
   },
   "phase_spin": {
     "description": "Signal-only phase interventions and spin-down sensitivity",
@@ -44,12 +47,27 @@
   },
   "observed_gaps": {
     "description": "Observed-schedule sensitivity, false alarms and single-carrier layouts",
-    "coverage": [
-      "fig:observed-gaps",
-      "tab:observed-gap-fap"
-    ],
+    "coverage": [],
     "level": "saved_score_recomputation",
     "additional_layouts": "Historical four-panel figure and 534-Hz technical-record figure",
-    "script": "studies/observed_gaps/reproduce.py"
+    "script": "studies/observed_gaps/reproduce.py",
+    "supporting_coverage": [
+      "observed_schedule_curves",
+      "observed_schedule_false_alarms"
+    ]
+  },
+  "extended_results": {
+    "description": "Training, carrier transfer, controlled gaps, retention and numerical records",
+    "coverage": [
+      "fig:budget",
+      "fig:phase7",
+      "fig:frequency",
+      "fig:gaps",
+      "fig:gap-adaptation",
+      "tab:results",
+      "tab:cost"
+    ],
+    "level": "saved_summary_reproduction",
+    "script": "studies/extended_results/reproduce.py"
   }
 }

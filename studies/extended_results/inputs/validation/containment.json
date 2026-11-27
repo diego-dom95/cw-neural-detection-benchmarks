@@ -1,0 +1,1815 @@
+{
+  "benchmark": {
+    "config": {
+      "version": "detector-assessment-v0",
+      "start_time": 1200300463.0,
+      "time_bins": 224,
+      "frequency_bins": 512,
+      "tsft": 1800.0,
+      "reference_frequency": 500.0,
+      "source_bandwidth": 0.05,
+      "minimum_spindown": -1e-10,
+      "maximum_spindown": 0.0,
+      "sqrt_sx": 1e-23,
+      "sample_rate": 1.0,
+      "baseband_center": 0.25,
+      "false_alarm_probability": 0.01,
+      "sft_window": "tukey",
+      "sft_window_parameter": 0.001
+    },
+    "sha256": "1edca4f2b99f3c36e46ec03ae5ec664d9e1948ba37d556176aa041e6f14eab0f",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "channels_per_detector": [
+      "real",
+      "imaginary",
+      "validity"
+    ],
+    "duration_seconds": 403200.0,
+    "reference_epoch_gps": 1200502063.0,
+    "bin_width_hz": 0.0005555555555555556,
+    "nominal_input_bandwidth_hz": 0.28444444444444444,
+    "first_bin_center_hz": 499.88277777777773,
+    "last_bin_center_hz": 500.16666666666663,
+    "fixed_heterodyne_hz": 499.775,
+    "window": {
+      "type": "tukey",
+      "parameter": 0.001,
+      "normalization": "unit mean-square; physical SFT = dt * FFT(w * strain)"
+    },
+    "status": "provisional; spectral coverage and real-data window parity pending"
+  },
+  "simulator_config": {
+    "start_time": 1200300463.0,
+    "duration_seconds": 403200.0,
+    "tsft": 1800.0,
+    "sample_rate": 1.0,
+    "ephemeris_step": 60.0,
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "reference_frequency": 500.0,
+    "search_bandwidth": 0.05,
+    "minimum_spindown": -1e-10,
+    "maximum_spindown": 0.0,
+    "baseband_center": 0.25,
+    "number_frequency_bins": 512,
+    "center_signals_in_band": false,
+    "sqrt_sx": 1e-23,
+    "depth": 13.3,
+    "lal_compatibility_mode": true,
+    "sft_window": "tukey",
+    "sft_window_parameter": 0.001
+  },
+  "device": "cpu",
+  "threads": 4,
+  "interop_threads": 1,
+  "batch_size": 2,
+  "source_count": 32,
+  "seed": 730031,
+  "torch": "2.5.1+cu124",
+  "sampling": "16 endpoint cases: eight skies including both exact poles, each at lower/upper f0 with minimum/maximum f1 respectively; 16 random prior sources; other parameters sampled from simulator prior",
+  "energy_definition": "sum of squared complex whitened signal SFT magnitudes; network is ratio of summed energies, not mean detector/SFT fractions; 512 bins sliced from the same 898-bin FFT output",
+  "crop_fft_bins_half_open": [
+    194,
+    706
+  ],
+  "reference_fft_bins_half_open": [
+    1,
+    899
+  ],
+  "reference_excluded_fft_bins": [
+    0,
+    899,
+    900
+  ],
+  "track_definition": "generator physical track (f0 + f1 * SSB offset) * tdot minus fixed heterodyne, sampled every second; per-SFT extrema use all 1800 samples and are checked against generator midpoint metadata",
+  "limitations": [
+    "Sampled diagnostic, not a worst-case bound or a population confidence interval.",
+    "One epoch, 500-500.05 Hz, 224 SFTs, Tukey 0.001, equal detector PSDs.",
+    "Reference omits DC, bin 899, and Nyquist; does not measure power outside the sampled baseband or aliasing.",
+    "Tracks use the generator's physical-track formula, not a numerical derivative of its compatibility-interpolated phase; extrema between one-second samples are not bounded.",
+    "Spectral-energy retention is not a measured neural pdet or sensitivity loss."
+  ],
+  "source_hashes": {
+    "workspace:/DL_detectors/validate_coverage.py": "533667ade010445984f6880640e1b800621ce90ed0f232956724a97d11359ae9",
+    "DL_detectors/benchmark.py": "7b26b3e6790548e8b5a9489ff44a89310a7e3d2495f1a0a565cd16c23a80d1a6",
+    "pytorch_cw/allsky.py": "264593bdd4715562068564a709bbb854da124c3ccf343201c51471a50985183f",
+    "pytorch_cw/sft_windows.py": "8bcd4a2964d6a66d79e60c562d05a2feb9c1abd3bbc9601bbe9018bb1abbf063"
+  },
+  "ephemeris_hashes": {
+    "earth00-40-DE405.dat.gz": "4995647b2c47617c90804ad0bc814ce42b426f1e5015a90cf939bcdd0c20ea67",
+    "sun00-40-DE405.dat.gz": "0b132dc5a712ebc16661a10cb88409e2577c16723c64f98e9b9b4d265510700f"
+  },
+  "summary": {
+    "maximum_network_lost_fraction": 0.00040754479068583205,
+    "maximum_detector_lost_fraction": 0.00041653860535784126,
+    "maximum_single_sft_lost_fraction": 0.002132673540734209,
+    "minimum_track_margin_hz": 0.07152831074570637,
+    "maximum_within_sft_span_bins": 0.18581702632900488,
+    "maximum_midpoint_displacement_hz": 5.1646569545482635e-05,
+    "samples_outside_crop_bin_centers": 0
+  },
+  "sources": [
+    {
+      "source_index": 0,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.3116011842804489,
+        "psi": 0.26985640361555396,
+        "phi0": 2.6309378294551715,
+        "alpha": 0.0,
+        "delta": 1.5707963267948966,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9996698164092163,
+      "detectors": {
+        "H1": {
+          "reference_energy": 847.4068639152993,
+          "retained_energy": 847.1248047982556,
+          "retained_fraction": 0.9996671503039987,
+          "minimum_sft_retained_fraction": 0.9993723421709858,
+          "minimum_retention_sft_index": 209,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.214227943002129,
+            "maximum_baseband_track_hz": 0.21568533417746494,
+            "minimum_lower_bin_center_margin_hz": 0.10645016522435122,
+            "minimum_upper_bin_center_margin_hz": 0.17598133248920173,
+            "maximum_within_sft_span_hz": 6.776574934974633e-06,
+            "maximum_within_sft_span_bins": 0.01219783488295434,
+            "maximum_span_sft_index": 6,
+            "maximum_midpoint_displacement_hz": 3.3901732194863143e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 556.2166725887199,
+          "retained_energy": 556.0352782463722,
+          "retained_fraction": 0.9996738782721066,
+          "minimum_sft_retained_fraction": 0.9993776339629263,
+          "minimum_retention_sft_index": 200,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.21422850194932153,
+            "maximum_baseband_track_hz": 0.2156850356179234,
+            "minimum_lower_bin_center_margin_hz": 0.10645072417154375,
+            "minimum_upper_bin_center_margin_hz": 0.17598163104874326,
+            "maximum_within_sft_span_hz": 6.812224285113189e-06,
+            "maximum_within_sft_span_bins": 0.01226200371320374,
+            "maximum_span_sft_index": 2,
+            "maximum_midpoint_displacement_hz": 3.407945314393146e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 1,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.9047362897250819,
+        "psi": -0.593187131014772,
+        "phi0": 6.1360027301497615,
+        "alpha": 0.0,
+        "delta": 1.5707963267948966,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9997002524483662,
+      "detectors": {
+        "H1": {
+          "reference_energy": 3519.7953404417212,
+          "retained_energy": 3518.74098324459,
+          "retained_fraction": 0.999700449288907,
+          "minimum_sft_retained_fraction": 0.9994705942910522,
+          "minimum_retention_sft_index": 96,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26424704383788367,
+            "maximum_baseband_track_hz": 0.2656642584408928,
+            "minimum_lower_bin_center_margin_hz": 0.1564692660601059,
+            "minimum_upper_bin_center_margin_hz": 0.12600240822577385,
+            "maximum_within_sft_span_hz": 6.597341041469917e-06,
+            "maximum_within_sft_span_bins": 0.011875213874645851,
+            "maximum_span_sft_index": 6,
+            "maximum_midpoint_displacement_hz": 3.3005064210556156e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2314.634346523053,
+          "retained_energy": 2313.939847706338,
+          "retained_fraction": 0.9996999531188334,
+          "minimum_sft_retained_fraction": 0.9994730457335731,
+          "minimum_retention_sft_index": 184,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2642476028405554,
+            "maximum_baseband_track_hz": 0.2656639598509969,
+            "minimum_lower_bin_center_margin_hz": 0.1564698250627776,
+            "minimum_upper_bin_center_margin_hz": 0.12600270681566977,
+            "maximum_within_sft_span_hz": 6.632993972743861e-06,
+            "maximum_within_sft_span_bins": 0.01193938915093895,
+            "maximum_span_sft_index": 2,
+            "maximum_midpoint_displacement_hz": 3.3182803917952697e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 2,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.7434429688991246,
+        "psi": -0.7470235977290457,
+        "phi0": 3.1147822781778625,
+        "alpha": 0.0,
+        "delta": -1.5707963267948966,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9996999258670739,
+      "detectors": {
+        "H1": {
+          "reference_energy": 2471.0797953120837,
+          "retained_energy": 2470.336452063818,
+          "retained_fraction": 0.9996991828229602,
+          "minimum_sft_retained_fraction": 0.9994736820166105,
+          "minimum_retention_sft_index": 186,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.23435531556435762,
+            "maximum_baseband_track_hz": 0.2357320558434708,
+            "minimum_lower_bin_center_margin_hz": 0.12657753778657985,
+            "minimum_upper_bin_center_margin_hz": 0.15593461082319587,
+            "maximum_within_sft_span_hz": 6.416736141545698e-06,
+            "maximum_within_sft_span_bins": 0.011550125054782256,
+            "maximum_span_sft_index": 6,
+            "maximum_midpoint_displacement_hz": 3.2101538067763613e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1625.463990345565,
+          "retained_energy": 1624.9780667693565,
+          "retained_fraction": 0.999701055465335,
+          "minimum_sft_retained_fraction": 0.9994695534542203,
+          "minimum_retention_sft_index": 7,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.234355614123956,
+            "maximum_baseband_track_hz": 0.23573149689622142,
+            "minimum_lower_bin_center_margin_hz": 0.12657783634617822,
+            "minimum_upper_bin_center_margin_hz": 0.15593516977044525,
+            "maximum_within_sft_span_hz": 6.452385946431605e-06,
+            "maximum_within_sft_span_bins": 0.011614294703576888,
+            "maximum_span_sft_index": 2,
+            "maximum_midpoint_displacement_hz": 3.2279260722134495e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 3,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.38515290667060587,
+        "psi": 0.5638046843583779,
+        "phi0": 4.466040528365362,
+        "alpha": 0.0,
+        "delta": -1.5707963267948966,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9996692107111715,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1025.3654367001839,
+          "retained_energy": 1025.0283405254438,
+          "retained_fraction": 0.999671242892851,
+          "minimum_sft_retained_fraction": 0.9993738509332171,
+          "minimum_retention_sft_index": 118,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2843360713333709,
+            "maximum_baseband_track_hz": 0.2857532748390099,
+            "minimum_lower_bin_center_margin_hz": 0.17655829355559313,
+            "minimum_upper_bin_center_margin_hz": 0.10591339182765674,
+            "maximum_within_sft_span_hz": 6.5973022174148355e-06,
+            "maximum_within_sft_span_bins": 0.011875143991346704,
+            "maximum_span_sft_index": 6,
+            "maximum_midpoint_displacement_hz": 3.300487037449784e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 675.4686293526436,
+          "retained_energy": 675.2431078362587,
+          "retained_fraction": 0.9996661258471751,
+          "minimum_sft_retained_fraction": 0.9993738521885526,
+          "minimum_retention_sft_index": 201,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.28433636992326683,
+            "maximum_baseband_track_hz": 0.2857527158363382,
+            "minimum_lower_bin_center_margin_hz": 0.17655859214548905,
+            "minimum_upper_bin_center_margin_hz": 0.10591395083032845,
+            "maximum_within_sft_span_hz": 6.63295560343613e-06,
+            "maximum_within_sft_span_bins": 0.011939320086185035,
+            "maximum_span_sft_index": 2,
+            "maximum_midpoint_displacement_hz": 3.318261065032857e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 4,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.8025038715730173,
+        "psi": 0.7619015086497407,
+        "phi0": 0.5468626405344121,
+        "alpha": 0.0,
+        "delta": 0.0,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9996012229954968,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1669.4087461108415,
+          "retained_energy": 1668.7485192275492,
+          "retained_fraction": 0.9996045145415522,
+          "minimum_sft_retained_fraction": 0.9990873326521171,
+          "minimum_retention_sft_index": 179,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.17988666709027257,
+            "maximum_baseband_track_hz": 0.18275910539051665,
+            "minimum_lower_bin_center_margin_hz": 0.07210888931249479,
+            "minimum_upper_bin_center_margin_hz": 0.20890756127615,
+            "maximum_within_sft_span_hz": 7.979378079880917e-05,
+            "maximum_within_sft_span_bins": 0.1436288054378565,
+            "maximum_span_sft_index": 198,
+            "maximum_midpoint_displacement_hz": 3.997442308900645e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2366.0562728698396,
+          "retained_energy": 2365.1072491010855,
+          "retained_fraction": 0.9995989005926714,
+          "minimum_sft_retained_fraction": 0.9990736755613486,
+          "minimum_retention_sft_index": 47,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.17995953674187604,
+            "maximum_baseband_track_hz": 0.18285406722219477,
+            "minimum_lower_bin_center_margin_hz": 0.07218175896409826,
+            "minimum_upper_bin_center_margin_hz": 0.2088125994444719,
+            "maximum_within_sft_span_hz": 9.728534701025637e-05,
+            "maximum_within_sft_span_bins": 0.17511362461846147,
+            "maximum_span_sft_index": 194,
+            "maximum_midpoint_displacement_hz": 4.870251092370381e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 5,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.8919886344918397,
+        "psi": -0.6281729706405528,
+        "phi0": 3.2554189157570015,
+        "alpha": 0.0,
+        "delta": 0.0,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9997110545082734,
+      "detectors": {
+        "H1": {
+          "reference_energy": 2008.5851947080225,
+          "retained_energy": 2007.994013563031,
+          "retained_fraction": 0.9997056728554263,
+          "minimum_sft_retained_fraction": 0.9994475183312771,
+          "minimum_retention_sft_index": 211,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22986197262571295,
+            "maximum_baseband_track_hz": 0.2327727064587748,
+            "minimum_lower_bin_center_margin_hz": 0.12208419484793517,
+            "minimum_upper_bin_center_margin_hz": 0.15889396020789187,
+            "maximum_within_sft_span_hz": 7.998164988975986e-05,
+            "maximum_within_sft_span_bins": 0.14396696980156776,
+            "maximum_span_sft_index": 198,
+            "maximum_midpoint_displacement_hz": 4.006841538739536e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2879.054261178737,
+          "retained_energy": 2878.233180937764,
+          "retained_fraction": 0.9997148090426622,
+          "minimum_sft_retained_fraction": 0.9994496852725047,
+          "minimum_retention_sft_index": 38,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22994168609704957,
+            "maximum_baseband_track_hz": 0.23286695352072684,
+            "minimum_lower_bin_center_margin_hz": 0.12216390831927179,
+            "minimum_upper_bin_center_margin_hz": 0.15879971314593982,
+            "maximum_within_sft_span_hz": 9.747496551426593e-05,
+            "maximum_within_sft_span_bins": 0.17545493792567868,
+            "maximum_span_sft_index": 194,
+            "maximum_midpoint_displacement_hz": 4.879737616647617e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 6,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.30096587685853726,
+        "psi": 0.7422284759487909,
+        "phi0": 3.25984887431683,
+        "alpha": 1.5707963267948966,
+        "delta": 0.0,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.999670458741485,
+      "detectors": {
+        "H1": {
+          "reference_energy": 590.7574489148276,
+          "retained_energy": 590.5653742390124,
+          "retained_fraction": 0.9996748671114211,
+          "minimum_sft_retained_fraction": 0.9990911291470892,
+          "minimum_retention_sft_index": 199,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.19999841501061155,
+            "maximum_baseband_track_hz": 0.20356463424081994,
+            "minimum_lower_bin_center_margin_hz": 0.09222063723283377,
+            "minimum_upper_bin_center_margin_hz": 0.18810203242584672,
+            "maximum_within_sft_span_hz": 8.517623484749492e-05,
+            "maximum_within_sft_span_bins": 0.15331722272549086,
+            "maximum_span_sft_index": 42,
+            "maximum_midpoint_displacement_hz": 4.2602805308433744e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 625.7078550962894,
+          "retained_energy": 625.4990542648812,
+          "retained_fraction": 0.9996662966115775,
+          "minimum_sft_retained_fraction": 0.9992603052906068,
+          "minimum_retention_sft_index": 198,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.1999225438579515,
+            "maximum_baseband_track_hz": 0.2037526540465251,
+            "minimum_lower_bin_center_margin_hz": 0.09214476608017372,
+            "minimum_upper_bin_center_margin_hz": 0.18791401262014157,
+            "maximum_within_sft_span_hz": 0.00010259998407491366,
+            "maximum_within_sft_span_bins": 0.1846799713348446,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 5.131903736810273e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 7,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.6674522039151054,
+        "psi": 0.652248631906108,
+        "phi0": 2.947268224223126,
+        "alpha": 1.5707963267948966,
+        "delta": 0.0,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9997183328448022,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1210.4093036271381,
+          "retained_energy": 1210.069531923983,
+          "retained_fraction": 0.9997192918939595,
+          "minimum_sft_retained_fraction": 0.9994315542268623,
+          "minimum_retention_sft_index": 55,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2500117402314004,
+            "maximum_baseband_track_hz": 0.25354758213501327,
+            "minimum_lower_bin_center_margin_hz": 0.1422339624536226,
+            "minimum_upper_bin_center_margin_hz": 0.1381190845316534,
+            "maximum_within_sft_span_hz": 8.500484830165078e-05,
+            "maximum_within_sft_span_bins": 0.1530087269429714,
+            "maximum_span_sft_index": 42,
+            "maximum_midpoint_displacement_hz": 4.251706343438855e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1660.9356266539928,
+          "retained_energy": 1660.4666347990442,
+          "retained_fraction": 0.9997176339363053,
+          "minimum_sft_retained_fraction": 0.9995141175977698,
+          "minimum_retention_sft_index": 124,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.24993511962139792,
+            "maximum_baseband_track_hz": 0.25373499443600167,
+            "minimum_lower_bin_center_margin_hz": 0.14215734184362014,
+            "minimum_upper_bin_center_margin_hz": 0.137931672230665,
+            "maximum_within_sft_span_hz": 0.00010243033921142342,
+            "maximum_within_sft_span_bins": 0.18437461058056215,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 5.123426683439902e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 8,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.9612292861617606,
+        "psi": -0.04881476651787131,
+        "phi0": 0.08622187366729422,
+        "alpha": 3.141592653589793,
+        "delta": 0.0,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9997089422984814,
+      "detectors": {
+        "H1": {
+          "reference_energy": 2312.1750293338655,
+          "retained_energy": 2311.5002081383745,
+          "retained_fraction": 0.9997081444151374,
+          "minimum_sft_retained_fraction": 0.9993816525914452,
+          "minimum_retention_sft_index": 19,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26720550671780074,
+            "maximum_baseband_track_hz": 0.27015398141929836,
+            "minimum_lower_bin_center_margin_hz": 0.15942772894002297,
+            "minimum_upper_bin_center_margin_hz": 0.1215126852473683,
+            "maximum_within_sft_span_hz": 8.015363926006103e-05,
+            "maximum_within_sft_span_bins": 0.14427655066810985,
+            "maximum_span_sft_index": 198,
+            "maximum_midpoint_displacement_hz": 4.015445222194103e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 3327.0276927451223,
+          "retained_energy": 3326.0611805579265,
+          "retained_fraction": 0.9997094968012129,
+          "minimum_sft_retained_fraction": 0.9994458538099695,
+          "minimum_retention_sft_index": 41,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2671119944806719,
+            "maximum_baseband_track_hz": 0.27006743887602624,
+            "minimum_lower_bin_center_margin_hz": 0.15933421670289413,
+            "minimum_upper_bin_center_margin_hz": 0.12159922779064042,
+            "maximum_within_sft_span_hz": 9.764520490307405e-05,
+            "maximum_within_sft_span_bins": 0.17576136882553328,
+            "maximum_span_sft_index": 194,
+            "maximum_midpoint_displacement_hz": 4.888253999979497e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 9,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.34695450236881054,
+        "psi": -0.18416874864061195,
+        "phi0": 0.037215536625604693,
+        "alpha": 3.141592653589793,
+        "delta": 0.0,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9995924552093142,
+      "detectors": {
+        "H1": {
+          "reference_energy": 452.4883045553685,
+          "retained_energy": 452.3112577773094,
+          "retained_fraction": 0.9996087262891069,
+          "minimum_sft_retained_fraction": 0.9990678722986802,
+          "minimum_retention_sft_index": 77,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.31722761151831946,
+            "maximum_baseband_track_hz": 0.3201383559209603,
+            "minimum_lower_bin_center_margin_hz": 0.20944983374054169,
+            "minimum_upper_bin_center_margin_hz": 0.07152831074570637,
+            "maximum_within_sft_span_hz": 7.998170826795103e-05,
+            "maximum_within_sft_span_bins": 0.14396707488231186,
+            "maximum_span_sft_index": 198,
+            "maximum_midpoint_displacement_hz": 4.00684444343824e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 818.6151902561755,
+          "retained_energy": 818.2742054265015,
+          "retained_fraction": 0.9995834613946422,
+          "minimum_sft_retained_fraction": 0.999062504113002,
+          "minimum_retention_sft_index": 89,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.3171333646943708,
+            "maximum_baseband_track_hz": 0.3200586408817685,
+            "minimum_lower_bin_center_margin_hz": 0.20935558691659303,
+            "minimum_upper_bin_center_margin_hz": 0.07160802578489817,
+            "maximum_within_sft_span_hz": 9.747502343770975e-05,
+            "maximum_within_sft_span_bins": 0.17545504218787755,
+            "maximum_span_sft_index": 194,
+            "maximum_midpoint_displacement_hz": 4.8797405270306626e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 10,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.055245675447449294,
+        "psi": -0.4242569337646595,
+        "phi0": 3.1555342526205243,
+        "alpha": 4.71238898038469,
+        "delta": 0.0,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9997212928787287,
+      "detectors": {
+        "H1": {
+          "reference_energy": 339.41520523346605,
+          "retained_energy": 339.3209618993021,
+          "retained_fraction": 0.9997223361454914,
+          "minimum_sft_retained_fraction": 0.9990303728899471,
+          "minimum_retention_sft_index": 103,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.24646558777942573,
+            "maximum_baseband_track_hz": 0.2499703380799474,
+            "minimum_lower_bin_center_margin_hz": 0.13868781000164795,
+            "minimum_upper_bin_center_margin_hz": 0.14169632858671927,
+            "maximum_within_sft_span_hz": 8.48163912792188e-05,
+            "maximum_within_sft_span_bins": 0.15266950430259385,
+            "maximum_span_sft_index": 42,
+            "maximum_midpoint_displacement_hz": 4.242278339461336e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 464.0337986527952,
+          "retained_energy": 463.9041150279977,
+          "retained_fraction": 0.9997205297864638,
+          "minimum_sft_retained_fraction": 0.9994468585252447,
+          "minimum_retention_sft_index": 148,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.24627882144443447,
+            "maximum_baseband_track_hz": 0.25004769246885417,
+            "minimum_lower_bin_center_margin_hz": 0.1385010436666567,
+            "minimum_upper_bin_center_margin_hz": 0.1416189741978125,
+            "maximum_within_sft_span_hz": 0.00010224014101822831,
+            "maximum_within_sft_span_bins": 0.18403225383281097,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 5.113921577049041e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 11,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.863240560400292,
+        "psi": -0.4308158794359049,
+        "phi0": 1.477669297184342,
+        "alpha": 4.71238898038469,
+        "delta": 0.0,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9996761611678834,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1822.4085594696378,
+          "retained_energy": 1821.8345537187838,
+          "retained_fraction": 0.9996850290524201,
+          "minimum_sft_retained_fraction": 0.9991434239691551,
+          "minimum_retention_sft_index": 7,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2964527483773054,
+            "maximum_baseband_track_hz": 0.29998858163259,
+            "minimum_lower_bin_center_margin_hz": 0.18867497059952762,
+            "minimum_upper_bin_center_margin_hz": 0.09167808503407665,
+            "maximum_within_sft_span_hz": 8.500480470274852e-05,
+            "maximum_within_sft_span_bins": 0.15300864846494733,
+            "maximum_span_sft_index": 42,
+            "maximum_midpoint_displacement_hz": 4.2517041549672285e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2603.8851456877005,
+          "retained_energy": 2603.0257456544705,
+          "retained_fraction": 0.999669954708005,
+          "minimum_sft_retained_fraction": 0.9992828500363183,
+          "minimum_retention_sft_index": 5,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.29626533622194984,
+            "maximum_baseband_track_hz": 0.3000652024810506,
+            "minimum_lower_bin_center_margin_hz": 0.18848755844417206,
+            "minimum_upper_bin_center_margin_hz": 0.09160146418561604,
+            "maximum_within_sft_span_hz": 0.00010243029623779876,
+            "maximum_within_sft_span_bins": 0.18437453322803776,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 5.1234245290743274e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 12,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.11357723743072712,
+        "psi": 0.4953677702312984,
+        "phi0": 3.128498108031933,
+        "alpha": 0.7853981633974483,
+        "delta": 0.7853981633974483,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9996242484105153,
+      "detectors": {
+        "H1": {
+          "reference_energy": 482.2434955126572,
+          "retained_energy": 482.06076187849925,
+          "retained_fraction": 0.9996210760002814,
+          "minimum_sft_retained_fraction": 0.9985046650474585,
+          "minimum_retention_sft_index": 13,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.1834922646587529,
+            "maximum_baseband_track_hz": 0.1854764301451155,
+            "minimum_lower_bin_center_margin_hz": 0.07571448688097512,
+            "minimum_upper_bin_center_margin_hz": 0.20619023652155116,
+            "maximum_within_sft_span_hz": 5.7256134880390164e-05,
+            "maximum_within_sft_span_bins": 0.1030610427847023,
+            "maximum_span_sft_index": 36,
+            "maximum_midpoint_displacement_hz": 2.8639677168484923e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 399.259495532197,
+          "retained_energy": 399.1110030163344,
+          "retained_fraction": 0.9996280801896404,
+          "minimum_sft_retained_fraction": 0.9991186265363706,
+          "minimum_retention_sft_index": 222,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.1834247952982082,
+            "maximum_baseband_track_hz": 0.18559918284626065,
+            "minimum_lower_bin_center_margin_hz": 0.07564701752043043,
+            "minimum_upper_bin_center_margin_hz": 0.20606748382040602,
+            "maximum_within_sft_span_hz": 6.956968923077511e-05,
+            "maximum_within_sft_span_bins": 0.1252254406153952,
+            "maximum_span_sft_index": 32,
+            "maximum_midpoint_displacement_hz": 3.47977481851558e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 13,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.08752229266735001,
+        "psi": -0.5314804729705518,
+        "phi0": 2.2144059569485632,
+        "alpha": 0.7853981633974483,
+        "delta": 0.7853981633974483,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9997066185912379,
+      "detectors": {
+        "H1": {
+          "reference_energy": 467.3663098966364,
+          "retained_energy": 467.2281544149715,
+          "retained_fraction": 0.9997043957197185,
+          "minimum_sft_retained_fraction": 0.9990098828541,
+          "minimum_retention_sft_index": 14,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.23350274613699185,
+            "maximum_baseband_track_hz": 0.23545655583848202,
+            "minimum_lower_bin_center_margin_hz": 0.12572496835921407,
+            "minimum_upper_bin_center_margin_hz": 0.15621011082818465,
+            "maximum_within_sft_span_hz": 5.7081969771388685e-05,
+            "maximum_within_sft_span_bins": 0.10274754558849963,
+            "maximum_span_sft_index": 36,
+            "maximum_midpoint_displacement_hz": 2.855254581390909e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 364.3541446367488,
+          "retained_energy": 364.24828879976644,
+          "retained_fraction": 0.9997094699249602,
+          "minimum_sft_retained_fraction": 0.9992076614810891,
+          "minimum_retention_sft_index": 62,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2334345482037179,
+            "maximum_baseband_track_hz": 0.23557867775946306,
+            "minimum_lower_bin_center_margin_hz": 0.12565677042594012,
+            "minimum_upper_bin_center_margin_hz": 0.1560879889072036,
+            "maximum_within_sft_span_hz": 6.939675500916564e-05,
+            "maximum_within_sft_span_bins": 0.12491415901649816,
+            "maximum_span_sft_index": 32,
+            "maximum_midpoint_displacement_hz": 3.4711332318693167e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 14,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.025220071371071073,
+        "psi": 0.4842857937476681,
+        "phi0": 4.997733977036823,
+        "alpha": 3.9269908169872414,
+        "delta": -0.7853981633974483,
+        "f0": 500.0,
+        "f1": -1e-10
+      },
+      "network_retained_fraction": 0.9997086473302706,
+      "detectors": {
+        "H1": {
+          "reference_energy": 444.20951271370416,
+          "retained_energy": 444.08222493584503,
+          "retained_fraction": 0.9997134510310652,
+          "minimum_sft_retained_fraction": 0.9988548249380913,
+          "minimum_retention_sft_index": 14,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2645557785491519,
+            "maximum_baseband_track_hz": 0.2664788333941601,
+            "minimum_lower_bin_center_margin_hz": 0.15677800077137413,
+            "minimum_upper_bin_center_margin_hz": 0.12518783327250654,
+            "maximum_within_sft_span_hz": 5.689629193739165e-05,
+            "maximum_within_sft_span_bins": 0.10241332548730497,
+            "maximum_span_sft_index": 36,
+            "maximum_midpoint_displacement_hz": 2.845965576625531e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 352.3393543246572,
+          "retained_energy": 352.23456546353475,
+          "retained_fraction": 0.9997025910962364,
+          "minimum_sft_retained_fraction": 0.9990758713863894,
+          "minimum_retention_sft_index": 186,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26443431319330557,
+            "maximum_baseband_track_hz": 0.2665477457132397,
+            "minimum_lower_bin_center_margin_hz": 0.1566565354155278,
+            "minimum_upper_bin_center_margin_hz": 0.12511892095342697,
+            "maximum_within_sft_span_hz": 6.920984679936737e-05,
+            "maximum_within_sft_span_bins": 0.12457772423886126,
+            "maximum_span_sft_index": 32,
+            "maximum_midpoint_displacement_hz": 3.4617926871760574e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 15,
+      "source_group": "endpoint_sky_grid",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.15444324292636247,
+        "psi": 0.3292432769377407,
+        "phi0": 1.8292446051041444,
+        "alpha": 3.9269908169872414,
+        "delta": -0.7853981633974483,
+        "f0": 500.05,
+        "f1": 0.0
+      },
+      "network_retained_fraction": 0.9996221178438501,
+      "detectors": {
+        "H1": {
+          "reference_energy": 488.27617844239734,
+          "retained_energy": 488.090835791134,
+          "retained_fraction": 0.9996204143076269,
+          "minimum_sft_retained_fraction": 0.9978673264592658,
+          "minimum_retention_sft_index": 14,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.31454377365554365,
+            "maximum_baseband_track_hz": 0.31649757485246255,
+            "minimum_lower_bin_center_margin_hz": 0.20676599587776587,
+            "minimum_upper_bin_center_margin_hz": 0.07516909181420411,
+            "maximum_within_sft_span_hz": 5.7081926797764027e-05,
+            "maximum_within_sft_span_bins": 0.10274746823597525,
+            "maximum_span_sft_index": 36,
+            "maximum_midpoint_displacement_hz": 2.855252438394018e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 422.1167777389678,
+          "retained_energy": 421.9580991370058,
+          "retained_fraction": 0.9996240883794953,
+          "minimum_sft_retained_fraction": 0.998857862669001,
+          "minimum_retention_sft_index": 158,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.3144216518822418,
+            "maximum_baseband_track_hz": 0.31656577301583866,
+            "minimum_lower_bin_center_margin_hz": 0.20664387410446403,
+            "minimum_upper_bin_center_margin_hz": 0.075100893650828,
+            "maximum_within_sft_span_hz": 6.939671260397517e-05,
+            "maximum_within_sft_span_bins": 0.12491408268715531,
+            "maximum_span_sft_index": 32,
+            "maximum_midpoint_displacement_hz": 3.471131105925451e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 16,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.5606432847381415,
+        "psi": 0.25404251321364546,
+        "phi0": 5.225544276215869,
+        "alpha": 1.643171713360211,
+        "delta": 0.9399525926452222,
+        "f0": 500.047788859876,
+        "f1": -7.952967058413423e-12
+      },
+      "network_retained_fraction": 0.9997173819871137,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1386.6889038948266,
+          "retained_energy": 1386.3001494377272,
+          "retained_fraction": 0.999719652723832,
+          "minimum_sft_retained_fraction": 0.9995072573626064,
+          "minimum_retention_sft_index": 115,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2513420961134898,
+            "maximum_baseband_track_hz": 0.25437175450861105,
+            "minimum_lower_bin_center_margin_hz": 0.143564318335712,
+            "minimum_upper_bin_center_margin_hz": 0.13729491215805562,
+            "maximum_within_sft_span_hz": 5.566117044963903e-05,
+            "maximum_within_sft_span_bins": 0.10019010680935025,
+            "maximum_span_sft_index": 43,
+            "maximum_midpoint_displacement_hz": 2.7879132346697588e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1035.0243846882588,
+          "retained_energy": 1034.7287193479583,
+          "retained_fraction": 0.9997143397347208,
+          "minimum_sft_retained_fraction": 0.999459636061063,
+          "minimum_retention_sft_index": 212,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2513197574107835,
+            "maximum_baseband_track_hz": 0.25450111098348316,
+            "minimum_lower_bin_center_margin_hz": 0.14354197963300572,
+            "minimum_upper_bin_center_margin_hz": 0.1371655556831835,
+            "maximum_within_sft_span_hz": 6.600692233860173e-05,
+            "maximum_within_sft_span_bins": 0.1188124602094831,
+            "maximum_span_sft_index": 39,
+            "maximum_midpoint_displacement_hz": 3.3041678932477225e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 17,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.7118298987858027,
+        "psi": -0.045684835025685655,
+        "phi0": 0.19821483213107202,
+        "alpha": 0.4411889211379627,
+        "delta": -0.038707693740664746,
+        "f0": 500.0325037281451,
+        "f1": -9.483298163636985e-11
+      },
+      "network_retained_fraction": 0.9996809525008744,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1294.411477049432,
+          "retained_energy": 1294.0013546807995,
+          "retained_fraction": 0.9996831591994476,
+          "minimum_sft_retained_fraction": 0.9992961365484877,
+          "minimum_retention_sft_index": 214,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2077614317156531,
+            "maximum_baseband_track_hz": 0.20930128828081251,
+            "minimum_lower_bin_center_margin_hz": 0.09998365393787531,
+            "minimum_upper_bin_center_margin_hz": 0.18236537838585415,
+            "maximum_within_sft_span_hz": 7.307066800876783e-05,
+            "maximum_within_sft_span_bins": 0.13152720241578209,
+            "maximum_span_sft_index": 201,
+            "maximum_midpoint_displacement_hz": 3.6556467250647984e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1943.38384896174,
+          "retained_energy": 1942.7609608289288,
+          "retained_fraction": 0.9996794827058257,
+          "minimum_sft_retained_fraction": 0.9993215336933685,
+          "minimum_retention_sft_index": 44,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.20768185083261415,
+            "maximum_baseband_track_hz": 0.20942284926729826,
+            "minimum_lower_bin_center_margin_hz": 0.09990407305483637,
+            "minimum_upper_bin_center_margin_hz": 0.1822438173993684,
+            "maximum_within_sft_span_hz": 9.046258310263511e-05,
+            "maximum_within_sft_span_bins": 0.1628326495847432,
+            "maximum_span_sft_index": 197,
+            "maximum_midpoint_displacement_hz": 4.524144236484062e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 18,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.7784328966191936,
+        "psi": -0.3272993971561335,
+        "phi0": 0.32567512658158204,
+        "alpha": 3.399940553481852,
+        "delta": 1.1079995110600704,
+        "f0": 500.0417465534429,
+        "f1": -1.3305173942712492e-12
+      },
+      "network_retained_fraction": 0.9996986884879656,
+      "detectors": {
+        "H1": {
+          "reference_energy": 2636.3253577718956,
+          "retained_energy": 2635.526198986865,
+          "retained_fraction": 0.9996968664043402,
+          "minimum_sft_retained_fraction": 0.9994046317282265,
+          "minimum_retention_sft_index": 38,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2782042816735384,
+            "maximum_baseband_track_hz": 0.2803726978505665,
+            "minimum_lower_bin_center_margin_hz": 0.1704265038957606,
+            "minimum_upper_bin_center_margin_hz": 0.11129396881610015,
+            "maximum_within_sft_span_hz": 3.9574865922986646e-05,
+            "maximum_within_sft_span_bins": 0.07123475866137596,
+            "maximum_span_sft_index": 200,
+            "maximum_midpoint_displacement_hz": 1.9824660341782874e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1842.3084419326797,
+          "retained_energy": 1841.7581367956725,
+          "retained_fraction": 0.9997012958718086,
+          "minimum_sft_retained_fraction": 0.9994136567943835,
+          "minimum_retention_sft_index": 98,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.27817749562882454,
+            "maximum_baseband_track_hz": 0.28033246815380153,
+            "minimum_lower_bin_center_margin_hz": 0.17039971785104677,
+            "minimum_upper_bin_center_margin_hz": 0.11133419851286513,
+            "maximum_within_sft_span_hz": 4.7418245230801404e-05,
+            "maximum_within_sft_span_bins": 0.08535284141544253,
+            "maximum_span_sft_index": 196,
+            "maximum_midpoint_displacement_hz": 2.3739077391837782e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 19,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.8168225921635563,
+        "psi": 0.2926936693812461,
+        "phi0": 5.838142154403657,
+        "alpha": 3.172789679941918,
+        "delta": -0.11965860856908653,
+        "f0": 500.0048106748748,
+        "f1": -4.760750783318553e-11
+      },
+      "network_retained_fraction": 0.999702285307205,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1719.2451075206382,
+          "retained_energy": 1718.7286410629192,
+          "retained_fraction": 0.999699596959468,
+          "minimum_sft_retained_fraction": 0.9988414424004708,
+          "minimum_retention_sft_index": 91,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.27373808881952755,
+            "maximum_baseband_track_hz": 0.2764021249687971,
+            "minimum_lower_bin_center_margin_hz": 0.16596031104174977,
+            "minimum_upper_bin_center_margin_hz": 0.11526454169786954,
+            "maximum_within_sft_span_hz": 7.835929397970176e-05,
+            "maximum_within_sft_span_bins": 0.14104672916346317,
+            "maximum_span_sft_index": 198,
+            "maximum_midpoint_displacement_hz": 3.922073062767595e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2454.9684893529743,
+          "retained_energy": 2454.2422310920383,
+          "retained_fraction": 0.9997041679907153,
+          "minimum_sft_retained_fraction": 0.9994313920423376,
+          "minimum_retention_sft_index": 132,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2736401555620773,
+            "maximum_baseband_track_hz": 0.27635443926146763,
+            "minimum_lower_bin_center_margin_hz": 0.16586237778429955,
+            "minimum_upper_bin_center_margin_hz": 0.11531222740519903,
+            "maximum_within_sft_span_hz": 9.567004138943958e-05,
+            "maximum_within_sft_span_bins": 0.17220607450099124,
+            "maximum_span_sft_index": 194,
+            "maximum_midpoint_displacement_hz": 4.7849636530372663e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 20,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.4838846342590597,
+        "psi": 0.03963673860568806,
+        "phi0": 1.2590712303357363,
+        "alpha": 4.352272190270478,
+        "delta": -0.11185540293493958,
+        "f0": 500.02930653270977,
+        "f1": -2.8297624740735773e-11
+      },
+      "network_retained_fraction": 0.9996949444515678,
+      "detectors": {
+        "H1": {
+          "reference_energy": 654.2965560179065,
+          "retained_energy": 654.1112362499351,
+          "retained_fraction": 0.9997167648732568,
+          "minimum_sft_retained_fraction": 0.9990612703355346,
+          "minimum_retention_sft_index": 100,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.29083212220660926,
+            "maximum_baseband_track_hz": 0.2937418833923857,
+            "minimum_lower_bin_center_margin_hz": 0.18305434442883148,
+            "minimum_upper_bin_center_margin_hz": 0.09792478327428095,
+            "maximum_within_sft_span_hz": 8.101907337731973e-05,
+            "maximum_within_sft_span_bins": 0.1458343320791755,
+            "maximum_span_sft_index": 39,
+            "maximum_midpoint_displacement_hz": 4.053465056585992e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1092.1946486745956,
+          "retained_energy": 1091.8471916102874,
+          "retained_fraction": 0.9996818725812933,
+          "minimum_sft_retained_fraction": 0.9993277775740192,
+          "minimum_retention_sft_index": 107,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2906577455256638,
+            "maximum_baseband_track_hz": 0.29383314647986936,
+            "minimum_lower_bin_center_margin_hz": 0.18287996774788604,
+            "minimum_upper_bin_center_margin_hz": 0.09783352018679731,
+            "maximum_within_sft_span_hz": 9.825563290632999e-05,
+            "maximum_within_sft_span_bins": 0.176860139231394,
+            "maximum_span_sft_index": 36,
+            "maximum_midpoint_displacement_hz": 4.925149545442764e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 21,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.09077350738652745,
+        "psi": 0.6162334109373662,
+        "phi0": 1.769166508583989,
+        "alpha": 4.801043500599581,
+        "delta": 0.6651186599014608,
+        "f0": 500.0228137915143,
+        "f1": -3.121333373818163e-11
+      },
+      "network_retained_fraction": 0.9997160679961381,
+      "detectors": {
+        "H1": {
+          "reference_energy": 512.0645954346253,
+          "retained_energy": 511.922020254317,
+          "retained_fraction": 0.9997215679787678,
+          "minimum_sft_retained_fraction": 0.9994258270978469,
+          "minimum_retention_sft_index": 30,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.25565879006245495,
+            "maximum_baseband_track_hz": 0.2578702783577569,
+            "minimum_lower_bin_center_margin_hz": 0.14788101228467718,
+            "minimum_upper_bin_center_margin_hz": 0.13379638830890977,
+            "maximum_within_sft_span_hz": 6.339489084439265e-05,
+            "maximum_within_sft_span_bins": 0.11411080351990677,
+            "maximum_span_sft_index": 43,
+            "maximum_midpoint_displacement_hz": 3.174780061954152e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 403.76892753218783,
+          "retained_energy": 403.65146826511625,
+          "retained_fraction": 0.9997090928522175,
+          "minimum_sft_retained_fraction": 0.999247019044655,
+          "minimum_retention_sft_index": 124,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.25552359149492077,
+            "maximum_baseband_track_hz": 0.25794372953896527,
+            "minimum_lower_bin_center_margin_hz": 0.147745813717143,
+            "minimum_upper_bin_center_margin_hz": 0.1337229371277014,
+            "maximum_within_sft_span_hz": 7.716606211261023e-05,
+            "maximum_within_sft_span_bins": 0.13889891180269842,
+            "maximum_span_sft_index": 39,
+            "maximum_midpoint_displacement_hz": 3.8616766630639177e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 22,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.7185626222241654,
+        "psi": 0.22436865768477499,
+        "phi0": 2.2768345525392686,
+        "alpha": 4.219394003381337,
+        "delta": -0.3444877357401546,
+        "f0": 500.03884762422524,
+        "f1": -1.0029694363450993e-11
+      },
+      "network_retained_fraction": 0.9996460237005476,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1413.4818450984867,
+          "retained_energy": 1412.9649952867055,
+          "retained_fraction": 0.9996343428013784,
+          "minimum_sft_retained_fraction": 0.9992090100469344,
+          "minimum_retention_sft_index": 146,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.3045648855047034,
+            "maximum_baseband_track_hz": 0.3072670849529686,
+            "minimum_lower_bin_center_margin_hz": 0.19678710772692562,
+            "minimum_upper_bin_center_margin_hz": 0.08439958171369805,
+            "maximum_within_sft_span_hz": 7.646958289342365e-05,
+            "maximum_within_sft_span_bins": 0.13764524920816257,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 3.825729174877779e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1804.4735766984486,
+          "retained_energy": 1803.8513465582191,
+          "retained_fraction": 0.9996551735928614,
+          "minimum_sft_retained_fraction": 0.9992107289635093,
+          "minimum_retention_sft_index": 138,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.3044006052232362,
+            "maximum_baseband_track_hz": 0.3073550543420538,
+            "minimum_lower_bin_center_margin_hz": 0.19662282744545842,
+            "minimum_upper_bin_center_margin_hz": 0.08431161232461287,
+            "maximum_within_sft_span_hz": 9.279761030711597e-05,
+            "maximum_within_sft_span_bins": 0.16703569855280875,
+            "maximum_span_sft_index": 35,
+            "maximum_midpoint_displacement_hz": 4.651324752558139e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 23,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.6320982192782338,
+        "psi": 0.7232261912918962,
+        "phi0": 4.6028078629885085,
+        "alpha": 6.072851030057311,
+        "delta": 1.0104598320712617,
+        "f0": 500.02309792729795,
+        "f1": -9.171787779535246e-11
+      },
+      "network_retained_fraction": 0.9997283953742152,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1776.9763439074734,
+          "retained_energy": 1776.4972184807111,
+          "retained_fraction": 0.9997303703966545,
+          "minimum_sft_retained_fraction": 0.9994002675135584,
+          "minimum_retention_sft_index": 5,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.21909292826671845,
+            "maximum_baseband_track_hz": 0.2198307921137257,
+            "minimum_lower_bin_center_margin_hz": 0.11131515048894067,
+            "minimum_upper_bin_center_margin_hz": 0.17183587455294097,
+            "maximum_within_sft_span_hz": 3.849997108318348e-05,
+            "maximum_within_sft_span_bins": 0.06929994794973027,
+            "maximum_span_sft_index": 196,
+            "maximum_midpoint_displacement_hz": 1.9255244524174486e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1311.831305525924,
+          "retained_energy": 1311.47149650694,
+          "retained_fraction": 0.9997257200545006,
+          "minimum_sft_retained_fraction": 0.999399657162809,
+          "minimum_retention_sft_index": 220,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2190198021978631,
+            "maximum_baseband_track_hz": 0.2198962315539461,
+            "minimum_lower_bin_center_margin_hz": 0.11124202442008532,
+            "minimum_upper_bin_center_margin_hz": 0.17177043511272055,
+            "maximum_within_sft_span_hz": 4.7717856261897396e-05,
+            "maximum_within_sft_span_bins": 0.08589214127141531,
+            "maximum_span_sft_index": 192,
+            "maximum_midpoint_displacement_hz": 2.38709150721661e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 24,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.13683543799018238,
+        "psi": 0.26685063970060363,
+        "phi0": 0.883034120164161,
+        "alpha": 5.554966088866058,
+        "delta": 0.1950437001907693,
+        "f0": 500.0221557566992,
+        "f1": -1.2466923150885212e-11
+      },
+      "network_retained_fraction": 0.9997163292771635,
+      "detectors": {
+        "H1": {
+          "reference_energy": 288.1526448851656,
+          "retained_energy": 288.07110015740966,
+          "retained_fraction": 0.9997170085744365,
+          "minimum_sft_retained_fraction": 0.9992944981325773,
+          "minimum_retention_sft_index": 133,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22659032164000337,
+            "maximum_baseband_track_hz": 0.23029488054265812,
+            "minimum_lower_bin_center_margin_hz": 0.11881254386222559,
+            "minimum_upper_bin_center_margin_hz": 0.16137178612400854,
+            "maximum_within_sft_span_hz": 8.4137905218995e-05,
+            "maximum_within_sft_span_bins": 0.151448229394191,
+            "maximum_span_sft_index": 192,
+            "maximum_midpoint_displacement_hz": 4.207821365298514e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 500.7552650403769,
+          "retained_energy": 500.61301969107296,
+          "retained_fraction": 0.9997159383850064,
+          "minimum_sft_retained_fraction": 0.9994463030988234,
+          "minimum_retention_sft_index": 103,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22649535970384704,
+            "maximum_baseband_track_hz": 0.2303644691946829,
+            "minimum_lower_bin_center_margin_hz": 0.11871758192606927,
+            "minimum_upper_bin_center_margin_hz": 0.16130219747198377,
+            "maximum_within_sft_span_hz": 0.00010119871819824766,
+            "maximum_within_sft_span_bins": 0.1821576927568458,
+            "maximum_span_sft_index": 188,
+            "maximum_midpoint_displacement_hz": 5.062410116352112e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 25,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.5118350725130829,
+        "psi": -0.09008397031727167,
+        "phi0": 4.392473941700875,
+        "alpha": 2.9278476563176534,
+        "delta": 0.2294454278706291,
+        "f0": 500.03800698338046,
+        "f1": -3.6756669817886186e-11
+      },
+      "network_retained_fraction": 0.9996663131788226,
+      "detectors": {
+        "H1": {
+          "reference_energy": 803.6005011325428,
+          "retained_energy": 803.3406691740709,
+          "retained_fraction": 0.9996766652607785,
+          "minimum_sft_retained_fraction": 0.9992662305852674,
+          "minimum_retention_sft_index": 40,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.29567951657918456,
+            "maximum_baseband_track_hz": 0.29932421752050686,
+            "minimum_lower_bin_center_margin_hz": 0.1879017388014068,
+            "minimum_upper_bin_center_margin_hz": 0.0923424491461598,
+            "maximum_within_sft_span_hz": 8.218318441777228e-05,
+            "maximum_within_sft_span_bins": 0.1479297319519901,
+            "maximum_span_sft_index": 196,
+            "maximum_midpoint_displacement_hz": 4.111001572937312e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1166.4716782116964,
+          "retained_energy": 1166.0741230471526,
+          "retained_fraction": 0.9996591814683806,
+          "minimum_sft_retained_fraction": 0.9992845151089503,
+          "minimum_retention_sft_index": 1,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.29560472546955907,
+            "maximum_baseband_track_hz": 0.2991810989884698,
+            "minimum_lower_bin_center_margin_hz": 0.1878269476917813,
+            "minimum_upper_bin_center_margin_hz": 0.09248556767819688,
+            "maximum_within_sft_span_hz": 9.914372304820063e-05,
+            "maximum_within_sft_span_bins": 0.17845870148676113,
+            "maximum_span_sft_index": 192,
+            "maximum_midpoint_displacement_hz": 4.958435499702318e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 26,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.6599997879280852,
+        "psi": 0.7021563943100917,
+        "phi0": 0.8565558316464257,
+        "alpha": 5.340138730972429,
+        "delta": -0.2947085304930648,
+        "f0": 500.04933131910286,
+        "f1": -8.984960092923418e-11
+      },
+      "network_retained_fraction": 0.9997130227448923,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1300.8423364697271,
+          "retained_energy": 1300.4661521196942,
+          "retained_fraction": 0.9997108148009283,
+          "minimum_sft_retained_fraction": 0.9994476102338479,
+          "minimum_retention_sft_index": 142,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26864432536530103,
+            "maximum_baseband_track_hz": 0.272840034330045,
+            "minimum_lower_bin_center_margin_hz": 0.16086654758752325,
+            "minimum_upper_bin_center_margin_hz": 0.11882663233662166,
+            "maximum_within_sft_span_hz": 8.53784865171292e-05,
+            "maximum_within_sft_span_bins": 0.15368127573083257,
+            "maximum_span_sft_index": 47,
+            "maximum_midpoint_displacement_hz": 4.274607135812403e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1549.7217465623717,
+          "retained_energy": 1549.2798838563474,
+          "retained_fraction": 0.999714876101465,
+          "minimum_sft_retained_fraction": 0.9994205785778444,
+          "minimum_retention_sft_index": 9,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.2685287526391562,
+            "maximum_baseband_track_hz": 0.2728942529338383,
+            "minimum_lower_bin_center_margin_hz": 0.16075097486137843,
+            "minimum_upper_bin_center_margin_hz": 0.11877241373282837,
+            "maximum_within_sft_span_hz": 0.00010211254584646667,
+            "maximum_within_sft_span_bins": 0.18380258252364,
+            "maximum_span_sft_index": 91,
+            "maximum_midpoint_displacement_hz": 5.111411462621618e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 27,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.6711151225647658,
+        "psi": 0.20198946793219186,
+        "phi0": 3.1411813384211,
+        "alpha": 5.558324131445252,
+        "delta": -0.7224110187879598,
+        "f0": 500.0045188189362,
+        "f1": -2.6123794225326353e-11
+      },
+      "network_retained_fraction": 0.9997019941922206,
+      "detectors": {
+        "H1": {
+          "reference_energy": 1682.7039261180673,
+          "retained_energy": 1682.2040878393047,
+          "retained_fraction": 0.9997029553024722,
+          "minimum_sft_retained_fraction": 0.9990917940174228,
+          "minimum_retention_sft_index": 170,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22123519114808232,
+            "maximum_baseband_track_hz": 0.2251223764105248,
+            "minimum_lower_bin_center_margin_hz": 0.11345741337030454,
+            "minimum_upper_bin_center_margin_hz": 0.16654429025614187,
+            "maximum_within_sft_span_hz": 6.938720014204591e-05,
+            "maximum_within_sft_span_bins": 0.12489696025568264,
+            "maximum_span_sft_index": 192,
+            "maximum_midpoint_displacement_hz": 3.469919454346382e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 1430.7648815975876,
+          "retained_energy": 1430.3368880893108,
+          "retained_fraction": 0.9997008638429824,
+          "minimum_sft_retained_fraction": 0.9994104028835421,
+          "minimum_retention_sft_index": 39,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22132820234850215,
+            "maximum_baseband_track_hz": 0.22515474085457754,
+            "minimum_lower_bin_center_margin_hz": 0.11355042457072437,
+            "minimum_upper_bin_center_margin_hz": 0.16651192581208912,
+            "maximum_within_sft_span_hz": 8.244872685736482e-05,
+            "maximum_within_sft_span_bins": 0.14840770834325667,
+            "maximum_span_sft_index": 188,
+            "maximum_midpoint_displacement_hz": 4.12605719475323e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 28,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.25697209025003476,
+        "psi": 0.6577397589118772,
+        "phi0": 4.345510475078663,
+        "alpha": 1.0921451747064403,
+        "delta": 0.04162821805250562,
+        "f0": 500.04530885354757,
+        "f1": -5.352463843265474e-11
+      },
+      "network_retained_fraction": 0.9997071443791136,
+      "detectors": {
+        "H1": {
+          "reference_energy": 528.8235990173805,
+          "retained_energy": 528.6675906182704,
+          "retained_fraction": 0.9997049897179325,
+          "minimum_sft_retained_fraction": 0.9991547217051673,
+          "minimum_retention_sft_index": 195,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22794017909802733,
+            "maximum_baseband_track_hz": 0.23052481635738786,
+            "minimum_lower_bin_center_margin_hz": 0.12016240132024955,
+            "minimum_upper_bin_center_margin_hz": 0.1611418503092788,
+            "maximum_within_sft_span_hz": 7.943484223460473e-05,
+            "maximum_within_sft_span_bins": 0.14298271602228851,
+            "maximum_span_sft_index": 38,
+            "maximum_midpoint_displacement_hz": 3.977569741664411e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 569.9830434581827,
+          "retained_energy": 569.8172601557764,
+          "retained_fraction": 0.999709143448548,
+          "minimum_sft_retained_fraction": 0.9994506722771777,
+          "minimum_retention_sft_index": 176,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22784023498530814,
+            "maximum_baseband_track_hz": 0.23069307483274315,
+            "minimum_lower_bin_center_margin_hz": 0.12006245720753037,
+            "minimum_upper_bin_center_margin_hz": 0.1609735918339235,
+            "maximum_within_sft_span_hz": 9.68866286825687e-05,
+            "maximum_within_sft_span_bins": 0.17439593162862366,
+            "maximum_span_sft_index": 35,
+            "maximum_midpoint_displacement_hz": 4.854450338598326e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 29,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.9104275499884957,
+        "psi": 0.48280627788310126,
+        "phi0": 1.3182702318787751,
+        "alpha": 4.795493628246152,
+        "delta": -1.4308190158785077,
+        "f0": 500.04093518400344,
+        "f1": -8.563917485784763e-11
+      },
+      "network_retained_fraction": 0.9996748111008016,
+      "detectors": {
+        "H1": {
+          "reference_energy": 3504.8059410606647,
+          "retained_energy": 3503.6645819846776,
+          "retained_fraction": 0.9996743445728006,
+          "minimum_sft_retained_fraction": 0.999422599249994,
+          "minimum_retention_sft_index": 87,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.27771744174253854,
+            "maximum_baseband_track_hz": 0.27944798985305397,
+            "minimum_lower_bin_center_margin_hz": 0.16993966396476076,
+            "minimum_upper_bin_center_margin_hz": 0.1122186768136127,
+            "maximum_within_sft_span_hz": 1.8174545857618796e-05,
+            "maximum_within_sft_span_bins": 0.03271418254371383,
+            "maximum_span_sft_index": 43,
+            "maximum_midpoint_displacement_hz": 9.096848657463852e-06,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2307.765177962944,
+          "retained_energy": 2307.0163534352228,
+          "retained_fraction": 0.9996755196174758,
+          "minimum_sft_retained_fraction": 0.9994124790167065,
+          "minimum_retention_sft_index": 18,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.27775840852916645,
+            "maximum_baseband_track_hz": 0.27944794942845874,
+            "minimum_lower_bin_center_margin_hz": 0.16998063075138867,
+            "minimum_upper_bin_center_margin_hz": 0.11221871723820792,
+            "maximum_within_sft_span_hz": 2.0624561045679002e-05,
+            "maximum_within_sft_span_bins": 0.0371242098822222,
+            "maximum_span_sft_index": 39,
+            "maximum_midpoint_displacement_hz": 1.0318584543256293e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 30,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": -0.8742633150183712,
+        "psi": -0.7245088950022338,
+        "phi0": 3.7028049585002663,
+        "alpha": 2.083006764851767,
+        "delta": 0.25881099220099185,
+        "f0": 500.0479975617487,
+        "f1": -7.475472867042058e-11
+      },
+      "network_retained_fraction": 0.9997104149073792,
+      "detectors": {
+        "H1": {
+          "reference_energy": 2008.4588328976506,
+          "retained_energy": 2007.868843414903,
+          "retained_fraction": 0.9997062476596066,
+          "minimum_sft_retained_fraction": 0.999434257738627,
+          "minimum_retention_sft_index": 24,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26938953065638316,
+            "maximum_baseband_track_hz": 0.2735661110019123,
+            "minimum_lower_bin_center_margin_hz": 0.16161175287860538,
+            "minimum_upper_bin_center_margin_hz": 0.11810055566475436,
+            "maximum_within_sft_span_hz": 8.636706780862369e-05,
+            "maximum_within_sft_span_bins": 0.15546072205552264,
+            "maximum_span_sft_index": 46,
+            "maximum_midpoint_displacement_hz": 4.3215188100020896e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2548.127319411349,
+          "retained_energy": 2547.397789471145,
+          "retained_fraction": 0.9997136995727621,
+          "minimum_sft_retained_fraction": 0.999442361256542,
+          "minimum_retention_sft_index": 105,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.26933474326870055,
+            "maximum_baseband_track_hz": 0.2737545656639213,
+            "minimum_lower_bin_center_margin_hz": 0.16155696549092277,
+            "minimum_upper_bin_center_margin_hz": 0.11791210100274535,
+            "maximum_within_sft_span_hz": 0.0001032316812938916,
+            "maximum_within_sft_span_bins": 0.18581702632900488,
+            "maximum_span_sft_index": 90,
+            "maximum_midpoint_displacement_hz": 5.1646569545482635e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    },
+    {
+      "source_index": 31,
+      "source_group": "random_prior",
+      "parameters": {
+        "h0": 2.0000000000000002e-24,
+        "cosiota": 0.9725630377006822,
+        "psi": 0.5889983565510155,
+        "phi0": 5.509977954189054,
+        "alpha": 5.708903932345913,
+        "delta": -1.1892753936168865,
+        "f0": 500.00455724718074,
+        "f1": -8.765632991521019e-11
+      },
+      "network_retained_fraction": 0.9996433054590133,
+      "detectors": {
+        "H1": {
+          "reference_energy": 3916.8782208018088,
+          "retained_energy": 3915.475180170076,
+          "retained_fraction": 0.9996417962079389,
+          "minimum_sft_retained_fraction": 0.9994437007686983,
+          "minimum_retention_sft_index": 28,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22855646475585445,
+            "maximum_baseband_track_hz": 0.2312205848687654,
+            "minimum_lower_bin_center_margin_hz": 0.12077868697807667,
+            "minimum_upper_bin_center_margin_hz": 0.16044608179790126,
+            "maximum_within_sft_span_hz": 3.781574861250192e-05,
+            "maximum_within_sft_span_bins": 0.06806834750250346,
+            "maximum_span_sft_index": 2,
+            "maximum_midpoint_displacement_hz": 1.8929691407265636e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        },
+        "L1": {
+          "reference_energy": 2646.7932138956576,
+          "retained_energy": 2645.8550287578028,
+          "retained_fraction": 0.9996455389363516,
+          "minimum_sft_retained_fraction": 0.9994465571742727,
+          "minimum_retention_sft_index": 5,
+          "tracks": {
+            "minimum_baseband_track_hz": 0.22866506050223734,
+            "maximum_baseband_track_hz": 0.23122231195117138,
+            "minimum_lower_bin_center_margin_hz": 0.12088728272445956,
+            "minimum_upper_bin_center_margin_hz": 0.16044435471549529,
+            "maximum_within_sft_span_hz": 4.434260449670546e-05,
+            "maximum_within_sft_span_bins": 0.07981668809406983,
+            "maximum_span_sft_index": 46,
+            "maximum_midpoint_displacement_hz": 2.2193404277004447e-05,
+            "samples_outside_crop_bin_centers": 0
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 7.8774026315659285
+}

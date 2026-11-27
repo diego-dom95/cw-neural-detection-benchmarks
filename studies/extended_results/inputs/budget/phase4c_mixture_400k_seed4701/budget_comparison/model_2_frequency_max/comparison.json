@@ -1,0 +1,1002 @@
+{
+  "metadata": {
+    "labels": [
+      "frequency max / 100,000-example budget",
+      "frequency max / 400,000-example budget"
+    ],
+    "budget_examples": [
+      100000,
+      400000
+    ],
+    "checkpoint_steps": [
+      3000,
+      12500
+    ],
+    "evaluation_manifests": [
+      "DL_detectors/runs/phase4c_mixture_400k_seed4701/short_budget_comparison/manifest.json",
+      "DL_detectors/runs/phase4c_mixture_400k_seed4701/comparison/manifest.json"
+    ],
+    "score_sha256": [
+      "925fb53510c47fd222d55af7640f6e726b45bf61584fb246da36829ee30d8953",
+      "a7c93d8bd071c800853a56944ceb3bc1be102577a23d11b098e60958eab32d21"
+    ],
+    "scope": "Paired calibration and test uncertainty at frozen checkpoints; one initialization seed"
+  },
+  "models": [
+    {
+      "seed": 882001,
+      "batch_size": 8,
+      "calibration_count": 8192,
+      "threshold": -4.17952823638916,
+      "target_false_alarm_probability": 0.01,
+      "noise": {
+        "count": 8192,
+        "exceedances": 73,
+        "fraction": 0.0089111328125,
+        "threshold": -4.17952823638916,
+        "comparison": "strictly greater than",
+        "wilson_95_conditional_on_threshold": [
+          0.007093754587292658,
+          0.011188865882314979
+        ]
+      },
+      "signals": {
+        "3.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "4.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "5.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "6.0": {
+          "count": 2048,
+          "exceedances": 1998,
+          "fraction": 0.9755859375,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9679587134367476,
+            0.98143237700336
+          ]
+        },
+        "6.5": {
+          "count": 2048,
+          "exceedances": 1913,
+          "fraction": 0.93408203125,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9225019344804655,
+            0.9440367507364293
+          ]
+        },
+        "7.0": {
+          "count": 2048,
+          "exceedances": 1792,
+          "fraction": 0.875,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.8599708577039907,
+            0.8886249918422132
+          ]
+        },
+        "7.5": {
+          "count": 2048,
+          "exceedances": 1680,
+          "fraction": 0.8203125,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.8030898803895663,
+            0.8363357410978163
+          ]
+        },
+        "8.0": {
+          "count": 2048,
+          "exceedances": 1560,
+          "fraction": 0.76171875,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.7427882971348352,
+            0.779669222860953
+          ]
+        },
+        "9.0": {
+          "count": 2048,
+          "exceedances": 1350,
+          "fraction": 0.6591796875,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.6383706784735602,
+            0.6793926639119378
+          ]
+        },
+        "10.0": {
+          "count": 2048,
+          "exceedances": 1179,
+          "fraction": 0.57568359375,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.554156243600734,
+            0.5969275541592421
+          ]
+        },
+        "11.0": {
+          "count": 2048,
+          "exceedances": 1003,
+          "fraction": 0.48974609375,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.4681353657433453,
+            0.5113952164956255
+          ]
+        },
+        "13.0": {
+          "count": 2048,
+          "exceedances": 704,
+          "fraction": 0.34375,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.3234894852620649,
+            0.36459557742701665
+          ]
+        },
+        "15.0": {
+          "count": 2048,
+          "exceedances": 445,
+          "fraction": 0.21728515625,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.19996257423242642,
+            0.23566633607063076
+          ]
+        },
+        "20.0": {
+          "count": 2048,
+          "exceedances": 102,
+          "fraction": 0.0498046875,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.041197106108554114,
+            0.06009798076436248
+          ]
+        },
+        "30.0": {
+          "count": 2048,
+          "exceedances": 22,
+          "fraction": 0.0107421875,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.007104658561723914,
+            0.0162116939834631
+          ]
+        },
+        "40.0": {
+          "count": 2048,
+          "exceedances": 18,
+          "fraction": 0.0087890625,
+          "threshold": -4.17952823638916,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.005566726169095139,
+            0.013850689659705397
+          ]
+        }
+      },
+      "interval_scope": "95% Wilson binomial intervals conditional on the calibrated threshold",
+      "sampling": "separate calibration/noise/signal seeds; signals paired across depths at fixed batch size",
+      "label": "ResNet-50 / frequency max [model 2]",
+      "checkpoint_step": 3000,
+      "checkpoint_examples_seen": 96000,
+      "parameter_count": 47540609,
+      "device": "cuda:1",
+      "calibration": {
+        "count": 8192,
+        "exceedances": 81,
+        "fraction": 0.0098876953125,
+        "threshold": -4.17952823638916,
+        "comparison": "strictly greater than"
+      },
+      "d90_sampled_brackets": [
+        [
+          6.5,
+          7.0
+        ]
+      ],
+      "d90_scope": "Sampled brackets only; no D90 estimate or extrapolation"
+    },
+    {
+      "seed": 882001,
+      "batch_size": 8,
+      "calibration_count": 8192,
+      "threshold": -5.650670051574707,
+      "target_false_alarm_probability": 0.01,
+      "noise": {
+        "count": 8192,
+        "exceedances": 76,
+        "fraction": 0.00927734375,
+        "threshold": -5.650670051574707,
+        "comparison": "strictly greater than",
+        "wilson_95_conditional_on_threshold": [
+          0.007419065718490825,
+          0.011595633333913523
+        ]
+      },
+      "signals": {
+        "3.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "4.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "5.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "6.0": {
+          "count": 2048,
+          "exceedances": 2048,
+          "fraction": 1.0,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9981277993949387,
+            1.0
+          ]
+        },
+        "6.5": {
+          "count": 2048,
+          "exceedances": 2046,
+          "fraction": 0.9990234375,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9964461805612286,
+            0.9997321504755168
+          ]
+        },
+        "7.0": {
+          "count": 2048,
+          "exceedances": 2031,
+          "fraction": 0.99169921875,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9867463946217417,
+            0.9948109237285544
+          ]
+        },
+        "7.5": {
+          "count": 2048,
+          "exceedances": 1988,
+          "fraction": 0.970703125,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9624720915260544,
+            0.977171657123087
+          ]
+        },
+        "8.0": {
+          "count": 2048,
+          "exceedances": 1917,
+          "fraction": 0.93603515625,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.9245998972885147,
+            0.9458377246447668
+          ]
+        },
+        "9.0": {
+          "count": 2048,
+          "exceedances": 1723,
+          "fraction": 0.84130859375,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.824846735297633,
+            0.8564924558909042
+          ]
+        },
+        "10.0": {
+          "count": 2048,
+          "exceedances": 1554,
+          "fraction": 0.7587890625,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.7397869903559118,
+            0.7768221245652966
+          ]
+        },
+        "11.0": {
+          "count": 2048,
+          "exceedances": 1360,
+          "fraction": 0.6640625,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.6433163743464725,
+            0.6841943098299916
+          ]
+        },
+        "13.0": {
+          "count": 2048,
+          "exceedances": 1086,
+          "fraction": 0.5302734375,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.5086219099961733,
+            0.5518116091078171
+          ]
+        },
+        "15.0": {
+          "count": 2048,
+          "exceedances": 843,
+          "fraction": 0.41162109375,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.390492095384424,
+            0.43308101819908773
+          ]
+        },
+        "20.0": {
+          "count": 2048,
+          "exceedances": 338,
+          "fraction": 0.1650390625,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.1495918272342749,
+            0.18174052590544393
+          ]
+        },
+        "30.0": {
+          "count": 2048,
+          "exceedances": 39,
+          "fraction": 0.01904296875,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.013961432218717762,
+            0.025925401371111788
+          ]
+        },
+        "40.0": {
+          "count": 2048,
+          "exceedances": 27,
+          "fraction": 0.01318359375,
+          "threshold": -5.650670051574707,
+          "comparison": "strictly greater than",
+          "wilson_95_conditional_on_threshold": [
+            0.009076285480360087,
+            0.019113737960310025
+          ]
+        }
+      },
+      "interval_scope": "95% Wilson binomial intervals conditional on the calibrated threshold",
+      "sampling": "separate calibration/noise/signal seeds; signals paired across depths at fixed batch size",
+      "label": "ResNet-50 / frequency max [model 2]",
+      "checkpoint_step": 12500,
+      "checkpoint_examples_seen": 400000,
+      "parameter_count": 47540609,
+      "device": "cuda:1",
+      "calibration": {
+        "count": 8192,
+        "exceedances": 81,
+        "fraction": 0.0098876953125,
+        "threshold": -5.650670051574707,
+        "comparison": "strictly greater than"
+      },
+      "d90_sampled_brackets": [
+        [
+          8.0,
+          9.0
+        ]
+      ],
+      "d90_scope": "Sampled brackets only; no D90 estimate or extrapolation"
+    }
+  ],
+  "bootstrap": {
+    "depths": [
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "6.5",
+      "7.0",
+      "7.5",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "13.0",
+      "15.0",
+      "20.0",
+      "30.0",
+      "40.0"
+    ],
+    "metrics": [
+      "false_alarm_probability",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "6.5",
+      "7.0",
+      "7.5",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "13.0",
+      "15.0",
+      "20.0",
+      "30.0",
+      "40.0"
+    ],
+    "repetitions": 1000,
+    "seed": 882004,
+    "interval_scope": "Pointwise 95% percentile paired two-stage nested-bootstrap intervals: resample shared calibration indices, recalibrate each model, then resample shared independent test indices (one inner draw per outer replicate). Signal indices are also shared across depths; noise indices are separate. Includes finite calibration and test sampling uncertainty, not training, checkpoint selection, simulator systematics, or simultaneous coverage.",
+    "difference_direction": "long-budget checkpoint minus short-budget checkpoint",
+    "conditional_interval_scope": "Paired test resampling with original thresholds held fixed",
+    "point": [
+      [
+        0.0089111328125,
+        1.0,
+        1.0,
+        1.0,
+        0.9755859375,
+        0.93408203125,
+        0.875,
+        0.8203125,
+        0.76171875,
+        0.6591796875,
+        0.57568359375,
+        0.48974609375,
+        0.34375,
+        0.21728515625,
+        0.0498046875,
+        0.0107421875,
+        0.0087890625
+      ],
+      [
+        0.00927734375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9990234375,
+        0.99169921875,
+        0.970703125,
+        0.93603515625,
+        0.84130859375,
+        0.7587890625,
+        0.6640625,
+        0.5302734375,
+        0.41162109375,
+        0.1650390625,
+        0.01904296875,
+        0.01318359375
+      ]
+    ],
+    "delta": [
+      0.0003662109375,
+      0.0,
+      0.0,
+      0.0,
+      0.0244140625,
+      0.06494140625,
+      0.11669921875,
+      0.150390625,
+      0.17431640625,
+      0.18212890625,
+      0.18310546875,
+      0.17431640625,
+      0.1865234375,
+      0.1943359375,
+      0.115234375,
+      0.00830078125,
+      0.00439453125
+    ],
+    "model_nested_95": [
+      [
+        [
+          0.0062255859375,
+          0.011474609375
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.9677734375,
+          0.98291015625
+        ],
+        [
+          0.92430419921875,
+          0.9462890625
+        ],
+        [
+          0.86033935546875,
+          0.89208984375
+        ],
+        [
+          0.80322265625,
+          0.8359375
+        ],
+        [
+          0.74169921875,
+          0.78077392578125
+        ],
+        [
+          0.64061279296875,
+          0.681640625
+        ],
+        [
+          0.55419921875,
+          0.5986328125
+        ],
+        [
+          0.47020263671875,
+          0.515625
+        ],
+        [
+          0.32177734375,
+          0.36669921875
+        ],
+        [
+          0.19677734375,
+          0.2392578125
+        ],
+        [
+          0.0390625,
+          0.060546875
+        ],
+        [
+          0.0068359375,
+          0.0166015625
+        ],
+        [
+          0.0048828125,
+          0.01318359375
+        ]
+      ],
+      [
+        [
+          0.0057373046875,
+          0.0130615234375
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.9970703125,
+          1.0
+        ],
+        [
+          0.98681640625,
+          0.9951171875
+        ],
+        [
+          0.96336669921875,
+          0.97998046875
+        ],
+        [
+          0.92431640625,
+          0.94775390625
+        ],
+        [
+          0.82275390625,
+          0.85791015625
+        ],
+        [
+          0.7392333984375,
+          0.77930908203125
+        ],
+        [
+          0.64306640625,
+          0.68896484375
+        ],
+        [
+          0.50633544921875,
+          0.55615234375
+        ],
+        [
+          0.38817138671875,
+          0.4375
+        ],
+        [
+          0.1435546875,
+          0.1865234375
+        ],
+        [
+          0.0126953125,
+          0.02833251953124999
+        ],
+        [
+          0.0078125,
+          0.01904296875
+        ]
+      ]
+    ],
+    "model_conditional_95": [
+      [
+        [
+          0.0069580078125,
+          0.010989379882812497
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.96875,
+          0.982421875
+        ],
+        [
+          0.92333984375,
+          0.94482421875
+        ],
+        [
+          0.86033935546875,
+          0.88916015625
+        ],
+        [
+          0.80516357421875,
+          0.8359375
+        ],
+        [
+          0.7431640625,
+          0.77978515625
+        ],
+        [
+          0.64013671875,
+          0.6787109375
+        ],
+        [
+          0.55517578125,
+          0.5966796875
+        ],
+        [
+          0.4697265625,
+          0.51075439453125
+        ],
+        [
+          0.32322998046875,
+          0.36474609375
+        ],
+        [
+          0.19970703125,
+          0.234375
+        ],
+        [
+          0.041015625,
+          0.05908203125
+        ],
+        [
+          0.0068359375,
+          0.01513671875
+        ],
+        [
+          0.0048828125,
+          0.012707519531249989
+        ]
+      ],
+      [
+        [
+          0.0072021484375,
+          0.011233520507812497
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.99755859375,
+          1.0
+        ],
+        [
+          0.9873046875,
+          0.99560546875
+        ],
+        [
+          0.962890625,
+          0.978515625
+        ],
+        [
+          0.92578125,
+          0.94677734375
+        ],
+        [
+          0.82470703125,
+          0.8564453125
+        ],
+        [
+          0.73924560546875,
+          0.77734375
+        ],
+        [
+          0.64501953125,
+          0.6845703125
+        ],
+        [
+          0.50927734375,
+          0.55030517578125
+        ],
+        [
+          0.38963623046875,
+          0.4326171875
+        ],
+        [
+          0.14842529296875,
+          0.18017578125
+        ],
+        [
+          0.01318359375,
+          0.025390625
+        ],
+        [
+          0.0087890625,
+          0.01806640625
+        ]
+      ]
+    ],
+    "delta_nested_95": [
+      [
+        -0.00390625,
+        0.004638671875
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01708984375,
+        0.0322265625
+      ],
+      [
+        0.052734375,
+        0.0751953125
+      ],
+      [
+        0.10009765625,
+        0.13038330078125
+      ],
+      [
+        0.13525390625,
+        0.1689453125
+      ],
+      [
+        0.15478515625,
+        0.19385986328125
+      ],
+      [
+        0.158203125,
+        0.1982421875
+      ],
+      [
+        0.1611328125,
+        0.2060546875
+      ],
+      [
+        0.15087890625,
+        0.1962890625
+      ],
+      [
+        0.16455078125,
+        0.21046142578125
+      ],
+      [
+        0.17041015625,
+        0.21680908203125
+      ],
+      [
+        0.09520263671875,
+        0.13575439453125
+      ],
+      [
+        0.0,
+        0.01759033203124999
+      ],
+      [
+        -0.001953125,
+        0.0107421875
+      ]
+    ],
+    "delta_conditional_95": [
+      [
+        -0.002685546875,
+        0.0029327392578124972
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.017578125,
+        0.03125
+      ],
+      [
+        0.0537109375,
+        0.07568359375
+      ],
+      [
+        0.1025390625,
+        0.13134765625
+      ],
+      [
+        0.13427734375,
+        0.166015625
+      ],
+      [
+        0.15770263671875,
+        0.19143066406249998
+      ],
+      [
+        0.16552734375,
+        0.19873046875
+      ],
+      [
+        0.16551513671875,
+        0.20068359375
+      ],
+      [
+        0.1552734375,
+        0.19091796875
+      ],
+      [
+        0.16845703125,
+        0.20460205078125
+      ],
+      [
+        0.17479248046875,
+        0.21046142578125
+      ],
+      [
+        0.09912109375,
+        0.13135986328125
+      ],
+      [
+        0.00146484375,
+        0.0146484375
+      ],
+      [
+        -0.00146484375,
+        0.01025390625
+      ]
+    ],
+    "thresholds": [
+      -4.17952823638916,
+      -5.650670051574707
+    ],
+    "threshold_nested_95": [
+      [
+        -4.286923885345459,
+        -4.065064430236816
+      ],
+      [
+        -5.790345191955566,
+        -5.498993873596191
+      ]
+    ]
+  }
+}

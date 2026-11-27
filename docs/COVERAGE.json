@@ -1,423 +1,194 @@
 {
-  "manuscript_commit": "179563403e3d85a3b14b4a5bf0fca3b42c346083",
-  "manuscript_dirty": false,
-  "tex_sources_sha256": {
-    "papers/cw_detection_ResNet/overleaf_sync/main.tex": "a65815a1379d0eec902b50f04b69e544fbfe04abbc6f8aebc939f56e60a732a1",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/search_comparison.tex": "6a5eabfb53c8ac5483a89560eecdfb59dbf1b4e32da76b1af0651adfbf8fca64",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/primary_results_table.tex": "f909c3765f7e2be4b6e9ee92f0cbab93d0e5af226dcf77522619acb625ec1be0",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex": "062c692f7063d9a958dc35bacdbba7fb51b27ef0322a0c293c1d393e54e7d628",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/coherent_reference_results.tex": "8d22564235aa500899bc940fcbe1e56ccf779683aee5db33b635b99ac0cb7c46",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/phase_diagnostic_results.tex": "f09e90a63236046019ac7359df00bae1c3d3f15b45ebb367c35e992ee7ccc170",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/primary_cost_table.tex": "b1d4c34271671253d47d8ac23cbde6e0496efadc46b17a4d1d66e2e83779fee2",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/frozen_transfer_table.tex": "0aa2045c8e1743693d180a31f5603fe66281147ea329543ee06a0f54af326a0e",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/spindown_transfer_results.tex": "5e69d2bd8e6713721fa7cf3d4e21f749b69ce24bb5099dd895ed5c6131f3ea8b",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/physical_selection_results.tex": "4d5fffdfae60027084998ea56fc5d5562e73fad5b48704a4bc0934d850e4ba3c",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/frozen_gap_results.tex": "8b430df9a3af7379f6b5e3a80f3d719b701249ff518105de3c386d5bdf3edf28",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/frozen_gap_table.tex": "b7fb5bf7104f4ac4c51943c7b1e1be23caac79cf5fc12b7c6d1cc89dac3a99d1",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/observed_gap_results.tex": "409305c48acbcd66a6e0f669898e87465ae1f07720bb08851c45d5f1bac75134",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/pilot_validation_results.tex": "58f6d9ae67e04c333871c714cbe9b9ac2c34c00fdcbc09a1de4c6de8a441e5b5",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/gap_encoding_results.tex": "fdadc02ae4f63fe56c6a71d68f16533c480bc65b9586a7ae32f96efaa89a5a96",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/simulation_validation_appendix.tex": "40cf186cd561df8ebaef59bb11c8c7927225c446242b3731168071abcb8fb54b",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/fstat_validation.tex": "0bfd92c25d0e17569b951faf770850b46238931a85ff1bb832606be4d7e37ca7",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/training_statistics_appendix.tex": "17874bb1765cf3433da66816fd9fe9bdffc4084c0dd8ac4b11e09132c1c3136d",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/selection_precision_appendix.tex": "bf75d6d6ded3fb7a8247ad6479bcc756f2a4b0d92942832caf4a995eab8c6566",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/frequency_support_appendix.tex": "0fbc93f0924d7599636037d88384bcea6d685cc81c351e84708b02dc0cf37d72",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/adaptation_window_appendix.tex": "420a533fa760814de8f187fe048379c55f187038862e7542cd9321034cd08ce0",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/gap_support_appendix.tex": "4bd83af85f851d5cb3e21771eb9f00c27b1f23a67573f62503bc5bae7920a1e8",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/observed_gap_fap_table.tex": "4dc0ce6a4c05ce7127a108e699a09e8ebb71cc76413e54edea14b6936ccb1bd5",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/window_transfer_results.tex": "d4a35359c81a69861d29316609132af22d04291dd9dd80d9e748e88ff775d20f",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/additional_architectures_appendix.tex": "db42cab97de310f291776d5ecd3d176fe4c031711d043078b279485b7a364e42",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/attribution_support_appendix.tex": "22d766cd10b4102b9fdc37651c74df43adcacbada301bf13ca5f0d05fbd5c39a",
-    "papers/cw_detection_ResNet/overleaf_sync/tex/attribution_results.tex": "59f26ff80b28e8b3ccae490992734716f8c613f7c42c97633bc39ad3390dbd9b"
+  "snapshot": {
+    "id": "author-supervisor-revision-20261127",
+    "git_commit": null,
+    "tex_sources_sha256": {
+      "main.tex": "6ffe472a1f2e3b0f2d7ae8a6e18bfd53193a479e47a0f49390efbdf19885edf1",
+      "tex/APPENDIX.tex": "c3a30d666dc22c15ed7d37cfff9317bc56d7be8c796793e6b47e4c786356d783"
+    },
+    "pdf_sha256": "702f5ea24e2491e353d5492546245e7f1982c214280414fd4903c0dc98a85ccd",
+    "bibliography_sha256": "3bdea11a3006d7e7377ad04c109895b2320511085408c360d8b4f64630bc3a27"
   },
   "displays": [
     {
       "label": "tab:benchmark",
       "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/main.tex:296",
-      "expanded_tex_sha256": "c8fea9aaaf169eaeb916645e5bee7bd37f22d641498d94cf0c36a579c6484db6",
+      "location": "main.tex:251",
       "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "tab:search_information",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/search_comparison.tex:23",
-      "expanded_tex_sha256": "7b24adaf88a3fd028a72af858c95b00f2fe0bf3e00c5bc18519c96e7d59a16d5",
-      "study": null,
-      "status": "pending",
-      "assets": []
+      "assets": [],
+      "status": "configuration_audit_pending"
     },
     {
       "label": "fig:budget",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/main.tex:700",
-      "expanded_tex_sha256": "d358eaf3069713a1beb28ac2f33ed0d6d33f7607121c7a15b47bfabc8b1a90d5",
-      "study": null,
-      "status": "pending",
+      "location": "main.tex:547",
+      "study": "extended_results",
       "assets": [
         {
           "filename": "budget.pdf",
           "sha256": "768e51cb75c4e26064b7cfe2d5488012273c8689248eb9d86fa18b978739b7d5"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "tab:results",
       "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/main.tex:733",
-      "expanded_tex_sha256": "34c15254f49ba3d6c2497bbdc4ef1202cd9f30797699b1048efadef9947c4129",
-      "study": "sensitivity",
-      "status": "recipe_packaged",
-      "assets": []
+      "location": "main.tex:572",
+      "study": "extended_results",
+      "assets": [],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:sensitivity",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/main.tex:748",
-      "expanded_tex_sha256": "2e60d1bb8bbd8cb94bfecae8899011bdbb694c8458f836e1807451ffbb01ab3b",
+      "location": "main.tex:603",
       "study": "sensitivity",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "sensitivity_primary_compact.pdf",
           "sha256": "3db920d6cd833c0790910dd87cab2065722e5c3907410c11479a5d862e3247f1"
         }
-      ]
-    },
-    {
-      "label": "tab:phase7",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:19",
-      "expanded_tex_sha256": "373c063485ac506fb4ed739c91a6242bf1a6ed2dc1e5b45018dd54f5b69fff36",
-      "study": null,
-      "status": "pending",
-      "assets": []
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:phase7",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:43",
-      "expanded_tex_sha256": "407aa26b510b67d5d7d30dd2995c92f1f7447a80aa6063997053b6a20d9277a1",
-      "study": null,
-      "status": "pending",
+      "location": "main.tex:625",
+      "study": "extended_results",
       "assets": [
         {
           "filename": "training_uncertainty_compact.pdf",
           "sha256": "4a368f7dc53187dab44d5d36a63328934fba577bd45969a79bf0fc3e53d1eaee"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:coherent_reference",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/coherent_reference_results.tex:26",
-      "expanded_tex_sha256": "24651534fb1057e26fb0a1caaf9d758725159d56b3f0297a5def48115c89ec1c",
+      "location": "main.tex:689",
       "study": "coherent_reference",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "blind_coherent_comparison.pdf",
           "sha256": "d70873831efa83f5cbe5c277339f0f21c0d28639225e1d0773ddd7255db35ddb"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:phase-diagnostic",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase_diagnostic_results.tex:14",
-      "expanded_tex_sha256": "3f623b13c6784915ef9e80f794c9bec9b01edad8c6d5215175ddf837a9dc2b4d",
+      "location": "main.tex:727",
       "study": "phase_spin",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "signal_phase_sensitivity.pdf",
           "sha256": "291989df0ba22dbdc5bd8151f6fadebf56a1565407653f54d0763defb76e81e9"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "tab:cost",
       "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:67",
-      "expanded_tex_sha256": "f532611844580eb44d6afbeb8b2b22288e4dde2d245c7b09f3a3ee677568e641",
-      "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "tab:inference-time",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:103",
-      "expanded_tex_sha256": "d05f9113254f2ff7b51a6edcd61079b1596c9660f740bd600d098d2dca7ef227",
-      "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "tab:frequency",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:152",
-      "expanded_tex_sha256": "869bc490adb2efc85e9f0fa5cdfe7b6730846c56f552c3554398b1fcdf6dcca4",
-      "study": null,
-      "status": "pending",
-      "assets": []
+      "location": "main.tex:776",
+      "study": "extended_results",
+      "assets": [],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:frequency",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/phase7_frequency_results.tex:170",
-      "expanded_tex_sha256": "1bd18b6ca928d640d9ec0a83394e756c978aa4d1d25dc8aa79b19b00abe18b71",
-      "study": null,
-      "status": "pending",
+      "location": "main.tex:812",
+      "study": "extended_results",
       "assets": [
         {
           "filename": "frequency_transfer_combined.pdf",
           "sha256": "a472b69a4335f9e70e6584545238f94e4d184fa21cbf3ca07401a57ac9b51d17"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:spindown-transfer",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/spindown_transfer_results.tex:20",
-      "expanded_tex_sha256": "c6ddab2c31666291fdb6413e238b958081eafa3693962a62b3dc705f943c1f50",
+      "location": "main.tex:853",
       "study": "phase_spin",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "d90_spindown.pdf",
           "sha256": "94a02a9bafa37a14a653d8c1f3f038700b7f2cbe81ec03d0df42bcd816399464"
         }
-      ]
-    },
-    {
-      "label": "fig:physical-selection",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/physical_selection_results.tex:3",
-      "expanded_tex_sha256": "0d6e731f9ea64902e0d4b743048138f6aa537cddb9e6f82ee50c2f7af69d7398",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "source_orientation_selection_column.pdf",
-          "sha256": "5a4be3934ce5c2beb929deeea490d902f4582499872e78eb0de04d79cec8b44e"
-        }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:fixed-snr-profiles",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/physical_selection_results.tex:64",
-      "expanded_tex_sha256": "ed4deb3964b41427db8cba4691e7ba6e4e5af3a4846f42309bd345f89417930f",
+      "location": "main.tex:901",
       "study": "fixed_snr",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "fixed_snr_profiles.pdf",
           "sha256": "d8699f4a633daa40d51f2a7e65e1abff97f0371e65ad3ec64828d29b06344326"
         }
-      ]
-    },
-    {
-      "label": "tab:gaps",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/frozen_gap_results.tex:28",
-      "expanded_tex_sha256": "429d48016520067e1ae7df799998850d5463dff4eb42db60bf35ddf5a18825b4",
-      "study": null,
-      "status": "pending",
-      "assets": []
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:gaps",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/frozen_gap_results.tex:46",
-      "expanded_tex_sha256": "8198db223d49aa9027abb53337b87dd2fd3f37282941255d4794278351994afe",
-      "study": null,
-      "status": "pending",
+      "location": "main.tex:913",
+      "study": "extended_results",
       "assets": [
         {
           "filename": "frozen_gap_depth_curves.pdf",
           "sha256": "e6b6ca2da125b06ae724acd53a0b8ecbd740feae615f07505c6d7953aed2694a"
         }
-      ]
-    },
-    {
-      "label": "fig:observed-gaps",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/observed_gap_results.tex:30",
-      "expanded_tex_sha256": "12b94cf82ee5ea923becab4ac35261cf8708e620fff3e3c581c556aa66f23e9c",
-      "study": "observed_gaps",
-      "status": "recipe_packaged",
-      "assets": [
-        {
-          "filename": "observed_gap_recovery_500.pdf",
-          "sha256": "e0720474ebe2e220c51ef0b6c9bdde744b063aca47900fb651433e65a453ee34"
-        }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:gap-adaptation",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/pilot_validation_results.tex:21",
-      "expanded_tex_sha256": "fc37d3d6e09faa91d538aefd2a06a1b8240416b0b6f066b021e6a8aedc28e76f",
-      "study": null,
-      "status": "pending",
+      "location": "main.tex:968",
+      "study": "extended_results",
       "assets": [
         {
           "filename": "retention_and_gap_recovery.pdf",
           "sha256": "3f595ed2a8b8be0733031d24effbb137a0a521c94edb386b79e337f81c879318"
         }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:gap-encoding",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/gap_encoding_results.tex:23",
-      "expanded_tex_sha256": "c7d7eda2f1700f1b58c2d4bfd6c0d1c91d7108d2b6714b34388b15d7af50274c",
+      "location": "main.tex:1045",
       "study": "gap_encoding",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "gap_encoding_confirmation.pdf",
           "sha256": "89f0a7826a871bc8232eaf5bf49497fb21a6aeae4a5cac02d68d8f7be8d92743"
         }
-      ]
-    },
-    {
-      "label": "fig:fstat_validation",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/fstat_validation.tex:49",
-      "expanded_tex_sha256": "1002ad13ce4a7cf644a38f79a10b89343c792ede95d8032b021145a4cec93302",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "fstat_validation.pdf",
-          "sha256": "ce80b63525fd0436edfda070899224cbe6be5bef5e5f3f3b4ea2f03616b0ddcb"
-        }
-      ]
+      ],
+      "status": "recipe_packaged"
     },
     {
       "label": "fig:selection-sky",
       "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/selection_precision_appendix.tex:4",
-      "expanded_tex_sha256": "b802032466bcb665b5138a72b0034764bed7149f38c5481b2b8a235d200619b3",
+      "location": "tex/APPENDIX.tex:23",
       "study": "fixed_snr",
-      "status": "recipe_packaged",
       "assets": [
         {
           "filename": "fixed_snr_sky.pdf",
           "sha256": "f8838e94b755c58dfc9908c8ffb95ced5d8cbfbc80b4fe4c032b018f8f55afd6"
         }
-      ]
-    },
-    {
-      "label": "tab:gap-adaptation",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/adaptation_window_appendix.tex:42",
-      "expanded_tex_sha256": "c797bc886f95fe7861c865567615b6bb039adc8fbe9fd10208f1a7e59a86df41",
-      "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "fig:retention-contrasts",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/adaptation_window_appendix.tex:63",
-      "expanded_tex_sha256": "7fac890af40525f6258624d53b53a0eefb1c56e5f90f85db7f76f8c5602c359b",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "retention_contrasts_column.pdf",
-          "sha256": "4ceb04af570b79394c196c63155e2f4028206e65406825de20c52265bd8db89f"
-        }
-      ]
-    },
-    {
-      "label": "fig:gap-scores",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/gap_support_appendix.tex:80",
-      "expanded_tex_sha256": "5f29404c184d4ea6cb5d9f71c4db4b066fd06a1a68ecc8b3e44197480a41188c",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "frozen_gap_score_distributions.pdf",
-          "sha256": "37f2a5ff8f123ee8c29225b0fec53eba8dfc6ec7f17fb5c6692c7574909ad890"
-        }
-      ]
-    },
-    {
-      "label": "tab:observed-gap-fap",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/gap_support_appendix.tex:93",
-      "expanded_tex_sha256": "7ee35edab45df6bda4702cb29e2f9a9cee02395182b7b903bccecf98c5172c9f",
-      "study": "observed_gaps",
-      "status": "recipe_packaged",
-      "assets": []
-    },
-    {
-      "label": "tab:window-transfer",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/window_transfer_results.tex:21",
-      "expanded_tex_sha256": "64bf2c306f578499f018f23d99af5ed403f0368c20cab185ccb98d60ff0fea78",
-      "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "fig:window-differences",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/adaptation_window_appendix.tex:102",
-      "expanded_tex_sha256": "2076d617f6e7d12c10312f9812846aaff48b56368fb7f9964adf2407938ac5aa",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "window_transfer_difference.pdf",
-          "sha256": "79fb54a2f6838ed17d67fa4bf9be4ac8891f200744b6b6733f422a4a7049dd17"
-        }
-      ]
-    },
-    {
-      "label": "tab:results-all",
-      "kind": "table",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/additional_architectures_appendix.tex:18",
-      "expanded_tex_sha256": "b3957137dedf8d7add65a1ac2bd2d7c9b3f518e69f5b0504f90ea78f72b24c43",
-      "study": null,
-      "status": "pending",
-      "assets": []
-    },
-    {
-      "label": "fig:ig_loud",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/attribution_results.tex:17",
-      "expanded_tex_sha256": "c62e5b00cc30a5c5ac123a0088d2150eb122903e141db6a0f83f55bdb3fc14e0",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "attribution_loud_compact.pdf",
-          "sha256": "46f50711e5a62e881ebb092cf045fa10167956fb032091a75977411bfa35e238"
-        }
-      ]
-    },
-    {
-      "label": "fig:ig_weak",
-      "kind": "figure",
-      "location": "papers/cw_detection_ResNet/overleaf_sync/tex/attribution_results.tex:31",
-      "expanded_tex_sha256": "2dd2b8ee92b59e58121f4dc87cf67be3b9d01a86c8010397abf901f16bd0a49d",
-      "study": null,
-      "status": "pending",
-      "assets": [
-        {
-          "filename": "attribution_weak_compact.pdf",
-          "sha256": "f168fe3108177159cf753808816320f5c27cafb3010dbc476d149958312ab3e4"
-        }
-      ]
+      ],
+      "status": "recipe_packaged"
     }
   ]
 }

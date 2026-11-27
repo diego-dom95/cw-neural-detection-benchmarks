@@ -1,0 +1,61 @@
+{
+  "description": "Raster previews of the first page of saved supplementary PDFs; no analysis rerun.",
+  "figures": [
+    {
+      "source": "studies/extended_results/archive/attribution_loud_compact.pdf",
+      "source_sha256": "46f50711e5a62e881ebb092cf045fa10167956fb032091a75977411bfa35e238",
+      "preview": "notebooks/assets/attribution_loud_compact.png",
+      "preview_sha256": "d84e7de3c33085c3163de50a10ec6ed45056d344808a1c3d550d10028ceefaeb",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/attribution_weak_compact.pdf",
+      "source_sha256": "f168fe3108177159cf753808816320f5c27cafb3010dbc476d149958312ab3e4",
+      "preview": "notebooks/assets/attribution_weak_compact.png",
+      "preview_sha256": "88104b89b803f6dfcfa6ba5b016b2f54eccc7f1ded26c2fb8ff2ac87e7184f13",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/frozen_gap_score_distributions.pdf",
+      "source_sha256": "37f2a5ff8f123ee8c29225b0fec53eba8dfc6ec7f17fb5c6692c7574909ad890",
+      "preview": "notebooks/assets/frozen_gap_score_distributions.png",
+      "preview_sha256": "94f488c2009799934b2fc79e918fc82310425cb00d7bbc11d10dce49bf902346",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/fstat_validation.pdf",
+      "source_sha256": "ce80b63525fd0436edfda070899224cbe6be5bef5e5f3f3b4ea2f03616b0ddcb",
+      "preview": "notebooks/assets/fstat_validation.png",
+      "preview_sha256": "40ff6ab2cdc2f4eb695b82faf81b6d8537077f2169d464191534d88374e260a7",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/retention_contrasts_column.pdf",
+      "source_sha256": "4ceb04af570b79394c196c63155e2f4028206e65406825de20c52265bd8db89f",
+      "preview": "notebooks/assets/retention_contrasts_column.png",
+      "preview_sha256": "13847d2f35177678c06afb40c1013989fde7a1fdbf167ceafe5e5b1c3a94c470",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/source_orientation_selection_column.pdf",
+      "source_sha256": "5a4be3934ce5c2beb929deeea490d902f4582499872e78eb0de04d79cec8b44e",
+      "preview": "notebooks/assets/source_orientation_selection_column.png",
+      "preview_sha256": "d5e71015d2e09fde11bd9b86d9c9b3041c4e507e02521e57581925bf4c40a30c",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    },
+    {
+      "source": "studies/extended_results/archive/window_transfer_difference.pdf",
+      "source_sha256": "79fb54a2f6838ed17d67fa4bf9be4ac8891f200744b6b6733f422a4a7049dd17",
+      "preview": "notebooks/assets/window_transfer_difference.png",
+      "preview_sha256": "ee2e84706eccd3eb9a94e0bb82236dda7bb4aa5b9fdddf112e6b417d36673271",
+      "page": 1,
+      "maximum_dimension_pixels": 1400
+    }
+  ]
+}

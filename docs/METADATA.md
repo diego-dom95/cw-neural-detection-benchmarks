@@ -5,6 +5,12 @@
 Each reproduction writes a `REPRODUCTION.json` recording its inputs, checks,
 outputs and software versions.
 
+The editable results notebook and its generated HTML are presentation files and
+are excluded from the root manifest. Saving new cell outputs therefore leaves
+the scientific file checks intact. Their data, reference images, helper code and
+supplementary previews remain covered; preview provenance is recorded separately
+in `notebooks/assets/previews.json`.
+
 The phase/spin recipe checks its recomputed numerical summary exactly. Its PNG
 comparison permits at most 0.005% of colour-channel values to differ, with a mean
 absolute difference of at most 0.00002 on the [0, 1] intensity scale. These bounds

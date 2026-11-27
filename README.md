@@ -16,6 +16,14 @@ results in Tables II and III. It includes supporting data and validation records
 The current commands analyze saved results; model inference and training
 interfaces are still being prepared.
 
+## Explore the findings
+
+Start with the [guided results notebook](notebooks/results_tour.ipynb): all twelve
+paper figures, selected supplementary plots, and explanations of the physical
+questions and conclusions. It includes saved outputs for reading without running
+code. An [HTML copy](notebooks/results_tour.html) can be downloaded and opened in a
+browser. See the [tour guide](notebooks/README.md) to run or regenerate it.
+
 ## Installation
 
 Use Python 3.10 or 3.11 in a virtual environment:

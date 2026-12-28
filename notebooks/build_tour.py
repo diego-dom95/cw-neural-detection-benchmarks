@@ -1,7 +1,6 @@
 """Execute the results tour and export a self-contained HTML copy."""
 
 import argparse
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -23,9 +22,7 @@ def previews():
                         '-png', str(source), str(output)], check=True)
         image = output.with_suffix('.png')
         records.append({'source': str(source.relative_to(ROOT)),
-                        'source_sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
                         'preview': str(image.relative_to(ROOT)),
-                        'preview_sha256': hashlib.sha256(image.read_bytes()).hexdigest(),
                         'page': 1, 'maximum_dimension_pixels': 1400})
     (destination / 'previews.json').write_text(json.dumps({
         'description': 'Raster previews of the first page of saved supplementary PDFs; no analysis rerun.',

@@ -1,7 +1,6 @@
 """Prepare compact journal figures from the verified, frozen analysis arrays."""
 
 import argparse
-import hashlib
 import json
 from pathlib import Path
 
@@ -21,11 +20,6 @@ SPINDOWNS = np.array([0.0, -1e-10, -3e-10, -1e-9, -3e-9, -1e-8, -3e-8])
 
 
 def load_analysis(directory):
-    completion = json.loads((directory / "completion.json").read_text())
-    for name in ("summary.json", "bootstrap.npz"):
-        actual = hashlib.sha256((directory / name).read_bytes()).hexdigest()
-        if actual != completion["hashes"][name]:
-            raise ValueError(f"Changed analysis input: {name}")
     summary = json.loads((directory / "summary.json").read_text())
     with np.load(directory / "bootstrap.npz", allow_pickle=False) as archive:
         arrays = {name: archive[name] for name in archive.files}

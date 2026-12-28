@@ -1,15 +1,13 @@
 # Data provenance
 
-`MANIFEST.json` records file sizes and SHA-256 checksums. Run
-`python reproduce.py verify` to check the installed files before analysis.
-Each reproduction writes a `REPRODUCTION.json` recording its inputs, checks,
-outputs and software versions.
+Run `python reproduce.py verify` to check the published numerical data against
+the file sizes and SHA-256 checksums in `MANIFEST.json`. These data include
+scores, bootstrap samples, numerical summaries and the observing masks in
+the two gap studies. The masks determine which SFTs enter each search.
 
-The editable results notebook and its generated HTML are presentation files and
-are excluded from the root manifest. Saving new cell outputs therefore leaves
-the scientific file checks intact. Their data, reference images, helper code and
-supplementary previews remain covered; preview provenance is recorded separately
-in `notebooks/assets/previews.json`.
+Git tracks the code, documentation, notebooks and figures. Editing them
+requires no change to the data manifest. Each analysis records its numerical
+checks and software versions in `REPRODUCTION.json`.
 
 The phase/spin recipe checks its recomputed numerical summary exactly. Its PNG
 comparison permits at most 0.005% of colour-channel values to differ, with a mean
@@ -26,10 +24,8 @@ paths containing private directory prefixes have been normalized. A path
 starting with `workspace:/` identifies an original research location and needs
 no corresponding directory on the reader's machine.
 
-Historical dependency hashes inside a summary refer to its original inputs.
-The export records distinguish those identities from any modified metadata.
-Selected plotting functions retain their original source hashes. The manuscript
-version associated with the figures is identified in `COVERAGE.json`.
-
-Checksums detect changes relative to the supplied manifest. Obtain the package
-and manifest together from a trusted repository or release.
+Some original data files contain identifiers for the software or settings
+used to generate them. These historical records do not enter the checks
+on the current software. See [COVERAGE.json](COVERAGE.json) for the
+manuscript version and [the preview index](../notebooks/assets/previews.json)
+for the source of each supplementary plot.

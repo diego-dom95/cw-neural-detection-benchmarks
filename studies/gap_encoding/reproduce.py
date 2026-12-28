@@ -1,8 +1,7 @@
-"""Replot the gap-encoding figure using only the files inside this bundle."""
+"""Replot the gap-encoding figure from the published summaries."""
 
 import argparse
 import csv
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -10,22 +9,12 @@ import runpy
 import sys
 
 
-def digest(path):
-    checksum = hashlib.sha256()
-    with path.open('rb') as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b''):
-            checksum.update(chunk)
-    return checksum.hexdigest()
-
-
 def verify_bundle(bundle):
+    root = Path(__file__).resolve().parents[2]
+    runpy.run_path(str(root / 'reproduce.py'))['verify_data'](root, bundle.name)
     manifest = json.loads((bundle / 'MANIFEST.json').read_text())
     if manifest['schema'] != 'cw-gap-figure-example-v1':
         raise ValueError('Unsupported bundle schema')
-    for name, entry in manifest['files'].items():
-        path = (bundle / name).resolve()
-        if not path.is_relative_to(bundle.resolve()) or not path.is_file() or digest(path) != entry['sha256']:
-            raise ValueError(f'Bundle verification failed: {name}')
     return manifest
 
 
@@ -50,7 +39,7 @@ def reproduce(bundle, output):
     function()
     expected = bundle / 'expected/gap_encoding_confirmation.csv'
     regenerated = output / expected.name
-    if digest(expected) != digest(regenerated):
+    if expected.read_bytes() != regenerated.read_bytes():
         raise ValueError('Regenerated numerical table differs from the archived table')
     with regenerated.open(newline='') as handle:
         rows = list(csv.DictReader(handle))
@@ -62,9 +51,7 @@ def reproduce(bundle, output):
     verify_bundle(bundle)
     report = {'status': 'summary_plot_reproduced', 'label': 'fig:gap-encoding',
               'csv_rows': len(rows), 'csv_byte_identical': True, 'png_pixels_identical': True,
-              'manifest_sha256': digest(bundle / 'MANIFEST.json'),
               'versions': {'python': sys.version, 'numpy': np.__version__, 'matplotlib': matplotlib.__version__},
-              'outputs_sha256': {path.name: digest(path) for path in sorted(output.iterdir()) if path.is_file()},
               'scope': 'Saved-summary plotting only. Original raw scores, bootstrap and waveform generation were not rerun. PDF metadata may differ.'}
     (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

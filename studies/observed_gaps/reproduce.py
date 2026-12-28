@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-import hashlib
 import json
 import math
 import os
@@ -11,25 +10,13 @@ import runpy
 import sys
 
 
-def digest(path):
-    checksum = hashlib.sha256()
-    with path.open('rb') as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b''):
-            checksum.update(chunk)
-    return checksum.hexdigest()
-
-
 def verify_bundle(bundle):
+    root = Path(__file__).resolve().parents[2]
+    runpy.run_path(str(root / 'reproduce.py'))['verify_data'](root, bundle.name)
     bundle = bundle.resolve()
     manifest = json.loads((bundle / 'MANIFEST.json').read_text())
     if manifest['schema'] != 'cw-observed-gap-example-v1':
         raise ValueError('Unsupported bundle schema')
-    for name, entry in manifest['files'].items():
-        path = (bundle / name).resolve()
-        if not path.is_relative_to(bundle) or not path.is_file():
-            raise ValueError(f'Bundle path is missing or outside bundle: {name}')
-        if digest(path) != entry['sha256'] or path.stat().st_size != entry['bytes']:
-            raise ValueError(f'Bundle verification failed: {name}')
     return manifest
 
 
@@ -115,14 +102,14 @@ def reproduce(bundle, output):
     function()
     table = output / 'observed_gap_fap_table.tex'
     for expected in ('observed_gap_fap_table.tex', 'manuscript_table.tex'):
-        if digest(table) != digest(bundle / 'expected' / expected):
+        if table.read_bytes() != (bundle / 'expected' / expected).read_bytes():
             raise ValueError('Reproduced native table differs from archive or manuscript')
     if len(table.read_text().splitlines()) != 4:
         raise ValueError('Unexpected false-alarm table size')
-    if digest(table) != digest(export / table.name):
+    if table.read_bytes() != (export / table.name).read_bytes():
         raise ValueError('Isolated table export differs from reproduced table')
     figure = output / 'observed_gap_recovery.pdf'
-    if digest(figure) != digest(export / 'figures' / figure.name):
+    if figure.read_bytes() != (export / 'figures' / figure.name).read_bytes():
         raise ValueError('Isolated figure export differs from reproduced figure')
     np.testing.assert_array_equal(
         matplotlib.image.imread(bundle / 'expected/observed_gap_recovery.png'),
@@ -138,19 +125,18 @@ def reproduce(bundle, output):
         'thresholds_and_false_alarm_rows_recomputed': 24,
         'recovery_points_recomputed': len(records), 'native_table_rows': 4,
         'table_byte_identical': True, 'png_pixels_identical': True,
-        'manifest_sha256': digest(bundle / 'MANIFEST.json'),
+
+
         'versions': {'python': sys.version, 'numpy': np.__version__,
                      'matplotlib': matplotlib.__version__, 'torch': torch.__version__},
-        'outputs_sha256': {str(path.relative_to(output)): digest(path)
-                           for path in sorted(output.rglob('*')) if path.is_file()},
         'scope': 'Saved aggregate score recomputation and archived-interval plotting. Gaussian noise with O3 schedules, not real strain. No bootstrap rerun, chunk reconstruction, waveform generation, training or inference. PDF metadata may differ.',
     }
     (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     if manifest.get('current_layout'):
         layout_source = 'code/frozen/observed/current_layout.py'
         required = {layout_source, *(f'expected/observed_gap_recovery_{carrier}.png' for carrier in (500, 534))}
-        if not required <= manifest['files'].keys():
-            raise ValueError('Current-layout files missing from manifest')
+        if not all((bundle / name).is_file() for name in required):
+            raise ValueError('Missing layout script or figure')
         saved = output / 'saved_scores'
         saved.mkdir()
         for name in ('REPRODUCTION.json', 'observed_gap_metrics.csv'):
@@ -166,9 +152,6 @@ def reproduce(bundle, output):
                                           matplotlib.image.imread(output / name))
         report['current_layout_png_pixels_identical'] = True
         report['technical_record_layout'] = 'observed_gap_recovery_534.png'
-        report['outputs_sha256'] = {str(path.relative_to(output)): digest(path)
-                                    for path in sorted(output.rglob('*'))
-                                    if path.is_file() and path != output / 'REPRODUCTION.json'}
         verify_bundle(bundle)
         (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

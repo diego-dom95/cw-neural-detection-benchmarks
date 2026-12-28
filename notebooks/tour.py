@@ -35,7 +35,7 @@ def module(path, name):
 
 def verify():
     studies = module(ROOT / 'reproduce.py', 'tour_runner').verify(ROOT)
-    print(f'Checked saved inputs and code for {len(studies)} studies.')
+    print(f'Checked numerical data for {len(studies)} studies.')
 
 
 def figure(key, caption, results=None, width=850):

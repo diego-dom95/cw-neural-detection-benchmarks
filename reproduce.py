@@ -27,22 +27,57 @@ def safe_path(root, name):
     return path
 
 
-def verify(root):
+def datasets(folder):
+    """Find measurements, observing masks and numerical reference tables."""
+    for path in (folder / 'inputs').rglob('*'):
+        if not path.is_file() or path.name in {'config.json', 'completion.json', 'verification.json'}:
+            continue
+        if path.suffix in {'.csv', '.npz', '.pt'}:
+            yield path
+        elif path.suffix == '.json' and (
+                folder.name == 'extended_results'
+                or path.match('model_*.json') or path.name == 'final.json'
+                or path.name == 'summary.json' or path.match('paired-*.json')
+                or path == folder / 'inputs/manifest.json'):
+            yield path
+    references = {'coherent_reference': 'provenance.json',
+                  'gap_encoding': 'gap_encoding_confirmation.csv',
+                  'phase_spin': 'reported_numbers.json'}
+    if folder.name in references:
+        yield folder / 'expected' / references[folder.name]
+
+
+def verify_data(root, study=None):
+    root = root.resolve()
     manifest = json.loads((root / 'MANIFEST.json').read_text())
-    if manifest.get('schema') != 'cw-paper-companion-v1' or not manifest.get('files'):
-        raise ValueError('Missing or unsupported release manifest')
-    required = {'reproduce.py', 'studies.json', 'docs/COVERAGE.json', 'docs/COVERAGE.md'}
-    if not required <= manifest['files'].keys():
-        raise ValueError('Incomplete release manifest')
-    for name, entry in manifest['files'].items():
+    if manifest.get('schema') != 'cw-numerical-data-v1' or not manifest.get('files'):
+        raise ValueError('Missing or unsupported numerical data manifest')
+    base = root / 'studies'
+    folders = [safe_path(base, study)] if study else base.iterdir()
+    required = {str(path.relative_to(root)) for folder in folders if folder.is_dir()
+                for path in datasets(folder)}
+    files = {name: entry for name, entry in manifest['files'].items()
+             if study is None or name.startswith(f'studies/{study}/')}
+    if not files:
+        raise ValueError('No numerical datasets listed for this study')
+    if required != files.keys():
+        changed = sorted(required ^ files.keys())
+        raise ValueError(f'Data manifest differs from the published files: {changed}')
+    for name, entry in files.items():
         path = safe_path(root, name)
         if not path.is_file() or path.stat().st_size != entry['bytes'] or digest(path) != entry['sha256']:
-            raise ValueError(f'File integrity check failed: {name}')
+            raise ValueError(f'Numerical data changed: {name}')
+
+
+def verify(root):
+    root = root.resolve()
+    verify_data(root)
     studies = json.loads((root / 'studies.json').read_text())
     for name, study in studies.items():
         script = safe_path(root, study['script'])
-        if str(script.relative_to(root)) not in manifest['files']:
-            raise ValueError(f'Unverified study entry point: {name}')
+        if (Path(name).name != name or name in ('', '..') or not script.is_file()
+                or script != root / 'studies' / name / 'reproduce.py'):
+            raise ValueError(f'Invalid study entry point: {name}')
     return studies
 
 
@@ -61,7 +96,7 @@ def run(root, selected, output):
                        OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1',
                        MPLCONFIGDIR=str(output / '.matplotlib'))
     report = {'schema': 'cw-paper-reproduction-v1', 'status': 'running', 'studies': {},
-              'bundle_manifest_sha256': digest(root / 'MANIFEST.json'), 'python': sys.version}
+              'python': sys.version}
     receipt = output / 'REPRODUCTION.json'
     receipt.write_text(json.dumps(report, indent=2) + '\n')
     for name in names:
@@ -87,8 +122,7 @@ def run(root, selected, output):
             report['studies'][name] = {'status': 'failed', 'reason': 'invalid_verification_receipt'}
             receipt.write_text(json.dumps(report, indent=2) + '\n')
             raise RuntimeError(f'{name} did not produce a valid verification receipt') from error
-        report['studies'][name] = {'status': 'passed', 'receipt_sha256': digest(result),
-                                  'coverage': studies[name]['coverage']}
+        report['studies'][name] = {'status': 'passed', 'coverage': studies[name]['coverage']}
         receipt.write_text(json.dumps(report, indent=2) + '\n')
         print(f'{name}: passed', flush=True)
     verify(root)
@@ -114,7 +148,7 @@ def main():
             for name, study in studies.items():
                 print(f'{name}: {study["description"]}')
         else:
-            print(f'Integrity checks passed for {len(studies)} studies.')
+            print(f'Numerical data verified for {len(studies)} studies.')
 
 
 if __name__ == '__main__':

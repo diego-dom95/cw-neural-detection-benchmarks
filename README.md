@@ -64,6 +64,7 @@ python reproduce.py run sensitivity --output /tmp/cw-sensitivity
 python reproduce.py run all --output /tmp/cw-paper-results
 ```
 
+`verify` checks the [published numerical data](docs/METADATA.md).
 Choose a new output directory outside the repository for each run.
 `reproduce.py run` writes plots, numerical outputs and a record of its checks. The
 [figure and table index](docs/COVERAGE.md) identifies the recipe for each result.

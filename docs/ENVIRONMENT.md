@@ -17,8 +17,8 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 python reproduce.py run all --output /tmp/cw-paper-results
 ```
 
-Each output directory must be new. Tests cover file integrity, numerical
-consistency and output-path safety. Reproduction commands also compare plots
+Each output directory must be new. Tests check the saved data, numerical
+results and output paths. Reproduction commands also compare plots
 with reference PNGs. Exact pixels depend on fonts and rendering libraries;
 if a comparison fails, retain the log and the package versions recorded in
 `REPRODUCTION.json`. PDF creation metadata can vary between runs.

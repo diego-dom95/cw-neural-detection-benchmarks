@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -24,26 +23,15 @@ REQUIRED = ('reproduce.py', 'code/frozen/sensitivity/make_figures.py',
             'expected/sensitivity_primary_compact.png')
 
 
-def digest(path):
-    checksum = hashlib.sha256()
-    with path.open('rb') as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b''):
-            checksum.update(chunk)
-    return checksum.hexdigest()
-
-
 def verify_bundle(bundle):
+    root = Path(__file__).resolve().parents[2]
+    runpy.run_path(str(root / 'reproduce.py'))['verify_data'](root, bundle.name)
     bundle = bundle.resolve()
     manifest = json.loads((bundle / 'MANIFEST.json').read_text())
     if manifest['schema'] != 'cw-sensitivity-example-v1':
         raise ValueError('Unsupported bundle schema')
-    if not set(REQUIRED) <= set(manifest['files']):
-        raise ValueError('Incomplete bundle manifest')
-    for name, entry in manifest['files'].items():
-        path = (bundle / name).resolve()
-        if (not path.is_relative_to(bundle) or not path.is_file()
-                or path.stat().st_size != entry['bytes'] or digest(path) != entry['sha256']):
-            raise ValueError(f'Bundle verification failed: {name}')
+    if not all((bundle / name).is_file() for name in REQUIRED):
+        raise ValueError('Missing study file')
     return manifest
 
 
@@ -87,11 +75,11 @@ def reproduce(bundle, output):
         plt.close(figure)
 
     function.__globals__.update(ROOT=bundle, PHASE6=bundle / 'inputs',
-                                HERE=output, FIGURES=output, SOURCES={}, save=compact_save)
+                                HERE=output, FIGURES=output, save=compact_save)
     plt.rcParams.update({'font.size': 8, 'axes.titlesize': 8, 'axes.labelsize': 8,
                          'xtick.labelsize': 7, 'ytick.labelsize': 7, 'pdf.fonttype': 42})
     function(PRIMARY, 'sensitivity_primary_compact', 'primary_results_table.tex')
-    if digest(output / 'primary_results_table.tex') != digest(bundle / 'expected/primary_results_table.tex'):
+    if (output / 'primary_results_table.tex').read_bytes() != (bundle / 'expected/primary_results_table.tex').read_bytes():
         raise ValueError('Regenerated manuscript table differs from archived rows')
     rows = export_rows(bundle / 'inputs/all_models_comparison/metrics.csv', output / 'sensitivity.csv')
     np.testing.assert_array_equal(
@@ -101,9 +89,7 @@ def reproduce(bundle, output):
     report = {'status': 'summary_plot_reproduced', 'labels': ['fig:sensitivity', 'tab:results'],
               'csv_rows': len(rows), 'archived_summary_rows_checked': 102,
               'table_rows': 4, 'table_byte_identical': True, 'png_pixels_identical': True,
-              'manifest_sha256': digest(bundle / 'MANIFEST.json'),
               'versions': {'python': sys.version, 'numpy': np.__version__, 'matplotlib': matplotlib.__version__},
-              'outputs_sha256': {path.name: digest(path) for path in sorted(output.iterdir()) if path.is_file()},
               'scope': 'Saved-summary counts, fractions and intervals checked against the archived CSV; four-method plot and table regenerated. Raw scores, thresholds, Wilson intervals, bootstrap, generation and inference were not recomputed. PDF metadata may differ.'}
     (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

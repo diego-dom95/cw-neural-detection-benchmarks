@@ -31,10 +31,8 @@ new temporary directory. This redoes the packaged analyses of saved results;
 training, injections, bootstrap generation and WEAVE searches are separate work.
 Supplementary PDF previews remain archived displays in either mode.
 
-The notebook and HTML are editable presentation outputs, excluded from the root
-file-integrity manifest so that saving a notebook does not invalidate the
-scientific data checks. Inputs, reference figures, helper code and supplementary
-previews are covered by that manifest.
+You can edit and save the notebook without updating the [numerical data
+manifest](../docs/METADATA.md).
 
 ## Refresh the HTML and saved outputs
 
@@ -45,8 +43,8 @@ python notebooks/build_tour.py --execute --kernel cw-benchmarks
 The HTML is exported from the notebook; edit the notebook to change its text.
 The build uses the specified Jupyter kernel, which must contain the notebook
 dependencies. For changed supplementary PDFs, add `--previews` and install the
-Poppler `pdftoppm` command. Ordinary readers do not need Poppler. Preview source
-hashes and rendering settings are in [assets/previews.json](assets/previews.json).
+Poppler `pdftoppm` command. The [preview index](assets/previews.json)
+lists the source PDFs and rendering settings.
 
 The build executes trusted repository code. Review edited cells before running
 them, as with any downloaded notebook.

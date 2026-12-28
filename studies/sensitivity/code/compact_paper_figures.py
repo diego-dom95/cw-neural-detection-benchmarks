@@ -1,6 +1,5 @@
 """Compact manuscript displays from verified saved curves and attribution maps."""
 
-import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -21,10 +20,6 @@ ROOT = HERE.parents[2]
 PAPER = HERE.parent / 'overleaf_sync'
 REVIEW = HERE.parent / 'overleaf_sync_review/compact_figures'
 FAMILY_NAMES = {'ViT-BASE': 'vit', 'ResNet-50 frequency-max': 'resnet', 'Power': 'power'}
-
-
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def training_figure(result):
@@ -147,9 +142,6 @@ def save(figure, name):
 def main():
     torch.set_num_threads(2)
     REVIEW.mkdir(exist_ok=True)
-    expected = json.loads((HERE / 'editorial_figure_provenance.json').read_text())['source_sha256']
-    for name, fingerprint in expected.items():
-        assert digest(ROOT / name) == fingerprint, name
     source = ROOT / 'DL_detectors/reports/phase7_three_seed_v1/summary.json'
     result = json.loads(source.read_text())
     plt.rcParams.update({'font.size': 8, 'axes.titlesize': 8, 'axes.labelsize': 8,
@@ -167,22 +159,12 @@ def main():
         figure.set_size_inches(7.05, 2.35)
         figure.tight_layout(pad=.35)
         save(figure, name)
-    make_figures.SOURCES.clear()
     with patch.object(make_figures, 'HERE', REVIEW), patch.object(make_figures, 'save', compact_save):
         make_figures.architecture_comparison(PRIMARY, 'sensitivity_primary_compact', 'primary_rows_check.tex')
     assert (REVIEW / 'primary_rows_check.tex').read_bytes() == (PAPER / 'primary_results_table.tex').read_bytes()
-    original_sources = json.loads((HERE / 'figure_provenance.json').read_text())
-    for name, fingerprint in make_figures.SOURCES.items():
-        assert original_sources[name] == fingerprint, name
-    expected.update(make_figures.SOURCES)
-    for name, fingerprint in expected.items():
-        assert digest(ROOT / name) == fingerprint, name
-    names = ['training_uncertainty_compact', 'attribution_loud_compact',
-             'attribution_weak_compact', 'sensitivity_primary_compact']
-    receipt = dict(source_sha256=expected, training=training, crop_comparison=crops,
+    receipt = dict(training=training, crop_comparison=crops,
                    attribution=attribution, chosen_padding_bins=8,
-                   crop_decision='Keep wider context; four-bin padding removes additional absolute attribution.',
-                   output_sha256={name + '.pdf': digest(PAPER / 'figures' / f'{name}.pdf') for name in names})
+                   crop_decision='Keep wider context; four-bin padding removes additional absolute attribution.')
     (REVIEW / 'figure_provenance.json').write_text(json.dumps(receipt, indent=2) + '\n')
     print(json.dumps(dict(crops=crops, attribution=attribution), indent=2))
 

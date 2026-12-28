@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import hashlib
-import json
 import math
 from dataclasses import asdict, dataclass
 
@@ -85,10 +83,9 @@ class Benchmark:
 
     def manifest(self) -> dict:
         config = asdict(self)
-        digest = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()
         first, stop = self.crop_bins
         return {
-            "config": config, "sha256": digest,
+            "config": config,
             "detectors": ["H1", "L1"],
             "channels_per_detector": ["real", "imaginary", "validity"],
             "duration_seconds": self.duration,

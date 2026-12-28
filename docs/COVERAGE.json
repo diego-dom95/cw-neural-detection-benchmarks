@@ -1,13 +1,7 @@
 {
   "snapshot": {
     "id": "author-supervisor-revision-20261127",
-    "git_commit": null,
-    "tex_sources_sha256": {
-      "main.tex": "6ffe472a1f2e3b0f2d7ae8a6e18bfd53193a479e47a0f49390efbdf19885edf1",
-      "tex/APPENDIX.tex": "c3a30d666dc22c15ed7d37cfff9317bc56d7be8c796793e6b47e4c786356d783"
-    },
-    "pdf_sha256": "702f5ea24e2491e353d5492546245e7f1982c214280414fd4903c0dc98a85ccd",
-    "bibliography_sha256": "3bdea11a3006d7e7377ad04c109895b2320511085408c360d8b4f64630bc3a27"
+    "git_commit": null
   },
   "displays": [
     {
@@ -25,8 +19,7 @@
       "study": "extended_results",
       "assets": [
         {
-          "filename": "budget.pdf",
-          "sha256": "768e51cb75c4e26064b7cfe2d5488012273c8689248eb9d86fa18b978739b7d5"
+          "filename": "budget.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -47,7 +40,7 @@
       "assets": [
         {
           "filename": "sensitivity_primary_compact.pdf",
-          "sha256": "3db920d6cd833c0790910dd87cab2065722e5c3907410c11479a5d862e3247f1"
+          "reference": "manuscript_figure.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -59,8 +52,7 @@
       "study": "extended_results",
       "assets": [
         {
-          "filename": "training_uncertainty_compact.pdf",
-          "sha256": "4a368f7dc53187dab44d5d36a63328934fba577bd45969a79bf0fc3e53d1eaee"
+          "filename": "training_uncertainty_compact.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -72,8 +64,7 @@
       "study": "coherent_reference",
       "assets": [
         {
-          "filename": "blind_coherent_comparison.pdf",
-          "sha256": "d70873831efa83f5cbe5c277339f0f21c0d28639225e1d0773ddd7255db35ddb"
+          "filename": "blind_coherent_comparison.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -85,8 +76,7 @@
       "study": "phase_spin",
       "assets": [
         {
-          "filename": "signal_phase_sensitivity.pdf",
-          "sha256": "291989df0ba22dbdc5bd8151f6fadebf56a1565407653f54d0763defb76e81e9"
+          "filename": "signal_phase_sensitivity.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -106,8 +96,7 @@
       "study": "extended_results",
       "assets": [
         {
-          "filename": "frequency_transfer_combined.pdf",
-          "sha256": "a472b69a4335f9e70e6584545238f94e4d184fa21cbf3ca07401a57ac9b51d17"
+          "filename": "frequency_transfer_combined.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -119,8 +108,7 @@
       "study": "phase_spin",
       "assets": [
         {
-          "filename": "d90_spindown.pdf",
-          "sha256": "94a02a9bafa37a14a653d8c1f3f038700b7f2cbe81ec03d0df42bcd816399464"
+          "filename": "d90_spindown.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -132,8 +120,7 @@
       "study": "fixed_snr",
       "assets": [
         {
-          "filename": "fixed_snr_profiles.pdf",
-          "sha256": "d8699f4a633daa40d51f2a7e65e1abff97f0371e65ad3ec64828d29b06344326"
+          "filename": "fixed_snr_profiles.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -145,8 +132,7 @@
       "study": "extended_results",
       "assets": [
         {
-          "filename": "frozen_gap_depth_curves.pdf",
-          "sha256": "e6b6ca2da125b06ae724acd53a0b8ecbd740feae615f07505c6d7953aed2694a"
+          "filename": "frozen_gap_depth_curves.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -158,8 +144,7 @@
       "study": "extended_results",
       "assets": [
         {
-          "filename": "retention_and_gap_recovery.pdf",
-          "sha256": "3f595ed2a8b8be0733031d24effbb137a0a521c94edb386b79e337f81c879318"
+          "filename": "retention_and_gap_recovery.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -172,7 +157,7 @@
       "assets": [
         {
           "filename": "gap_encoding_confirmation.pdf",
-          "sha256": "89f0a7826a871bc8232eaf5bf49497fb21a6aeae4a5cac02d68d8f7be8d92743"
+          "reference": "manuscript_figure.pdf"
         }
       ],
       "status": "recipe_packaged"
@@ -184,8 +169,7 @@
       "study": "fixed_snr",
       "assets": [
         {
-          "filename": "fixed_snr_sky.pdf",
-          "sha256": "f8838e94b755c58dfc9908c8ffb95ced5d8cbfbc80b4fe4c032b018f8f55afd6"
+          "filename": "fixed_snr_sky.pdf"
         }
       ],
       "status": "recipe_packaged"

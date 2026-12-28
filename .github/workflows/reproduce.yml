@@ -39,7 +39,7 @@ jobs:
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1
           python -m pip install -r requirements-cpu-python311.txt
-      - name: Integrity and unit tests
+      - name: Verify numerical data and run tests
         run: |
           python reproduce.py verify
           python -m unittest discover -s tests -p 'test_*.py' -v

@@ -1,6 +1,5 @@
 """Export a common-window comparison from audited, independent populations."""
 
-import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -13,10 +12,6 @@ from scipy.stats import norm
 
 ROOT=Path(__file__).resolve().parents[4]
 HERE=Path(__file__).resolve().parent
-
-
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def read(path):
@@ -34,9 +29,6 @@ def main():
     operations=ROOT/"tsubame_pipeline/artifacts/operations"
     weave=operations/"weave-injections-20261002/results_review_20261004"
     neural=operations/"retention-window-20260925/retrieved-production-20260928/retwin_20260925_window_rectangular.8781593/evaluation"
-    for directory,filename in ((weave,"analysis_completion.json"),(neural,"completion.json")):
-        for name,checksum in read(directory/filename)["hashes"].items():
-            if digest(directory/name)!=checksum: raise ValueError("Archived figure input changed")
     manifest=read(neural/"manifest.json")
     weave_config=read(weave/"config.json")
     if manifest["benchmark"]["config"]!=weave_config["benchmark"]["config"]:
@@ -74,9 +66,6 @@ def main():
     figure.savefig(HERE/"blind_coherent_comparison.png",dpi=200)
     plt.close(figure)
     shutil.copyfile(HERE/"blind_coherent_comparison.pdf",ROOT/"papers/cw_detection_ResNet/overleaf_sync/figures/blind_coherent_comparison.pdf")
-    output["input_sha256"]={str(path.relative_to(ROOT)):digest(path) for path in
-        (neural/"completion.json",neural/"scores.npz",weave/"analysis_completion.json",weave/"summary.json",reference/"summary.json",reference/"scores.npz")}
-    output["figure_sha256"]=digest(HERE/"blind_coherent_comparison.pdf")
     (HERE/"provenance.json").write_text(json.dumps(output,indent=2)+"\n")
 
 

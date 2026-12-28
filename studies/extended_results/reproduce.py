@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-import importlib.util
 import json
 from pathlib import Path
 import runpy
@@ -284,10 +283,8 @@ def reproduce(output):
     output = output.resolve()
     if output.exists() or output.is_relative_to(ROOT) or ROOT.is_relative_to(output):
         raise ValueError('Choose a new output directory outside the repository')
-    specification = importlib.util.spec_from_file_location('companion', ROOT / 'reproduce.py')
-    runner = importlib.util.module_from_spec(specification)
-    specification.loader.exec_module(runner)
-    runner.verify(ROOT)
+    verify_data = runpy.run_path(str(ROOT / 'reproduce.py'))['verify_data']
+    verify_data(ROOT, BUNDLE.name)
     output.mkdir(parents=True)
     for operation in (training, transfer, gaps, retention, cost, validation):
         operation(output)
@@ -296,13 +293,11 @@ def reproduce(output):
         np.testing.assert_array_equal(matplotlib.image.imread(expected),
                                       matplotlib.image.imread(output / expected.name), err_msg=expected.name)
         checked.append(expected.name)
-    runner.verify(ROOT)
+    verify_data(ROOT, BUNDLE.name)
     report = {'status': 'summary_plot_reproduced', 'png_pixels_identical': checked,
               'scope': 'Five figures replotted and numerical tables derived from saved summaries. Archived intervals are reused; no bootstrap, inference, simulation, LALSuite validation or timing rerun.',
               'versions': {'python': sys.version, 'numpy': np.__version__, 'matplotlib': matplotlib.__version__},
-              'bundle_manifest_sha256': runner.digest(ROOT / 'MANIFEST.json'),
-              'json_inputs_used': sorted(USED),
-              'outputs_sha256': {path.name: runner.digest(path) for path in output.iterdir() if path.is_file()}}
+              'json_inputs_used': sorted(USED)}
     (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
 

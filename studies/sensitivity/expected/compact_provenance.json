@@ -1,18 +1,18 @@
 {
-  "source_sha256": {
-    "DL_detectors/reports/phase7_three_seed_v1/summary.json": "28ad030dd4efab56721582e0e8fffcfba4e29a4f82ccce2d0e8ffd407cf43607",
-    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d5/maps.pt": "5ff19747e91a3efc575778703ecbc901104d55744d85ae250e81b40305f838f7",
-    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d5/stats.json": "ad09966280577d9a8627bcec78983ee8b8582586dc5d9699f5cd9baba642cf20",
-    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d9/maps.pt": "4972f4ac7aa8f9b8090fe5a87b7df8a7270b899628d8275a016c82ca09a0efce",
-    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d9/stats.json": "0ca3a0af21c122a6ce650119c106fdd3250eb136cf6ba6df152e1d16dc99bd06",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/all_models_comparison/metrics.csv": "32042a41b0359eabe9171571b250061250233674d382f558e0169089a13dbf72",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_1_resnet50.json": "682368b8635c1fa3503004b39072ea7e64bbea80181b801229e1f8826bd9dc45",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_2_resnet50.json": "a4ebe3a9f97826e4b9d5d2b0ff9bc9f22ab9ae1401fcd6b2183c0d4d2c0f21c9",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_2_resnext50_32x4d.json": "5a41d9efd35e79fe4ea285c1f49e9111d3f00cd9d3632df565d570ac04268bc5",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/convnext_comparison/model_1_convnext_tiny.json": "49e9f11ba0d119fe78b7ead0caca4d223d34c9ee65d35d28c55aca51038d77f5",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_1_vit_base.json": "5bc781087cdf7f1ed2b92e953480a32b0efe97887c472f39fd732791ed2ba447",
-    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/power/final.json": "ff623b8ea3f6ff8e8b15a9c7f6d9b5572aa21a03a40246e011d087e19925dedc"
-  },
+  "sources": [
+    "DL_detectors/reports/phase7_three_seed_v1/summary.json",
+    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d5/maps.pt",
+    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d5/stats.json",
+    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d9/maps.pt",
+    "papers/cw_detection_ResNet/revised/attribution_final/seed971301_d9/stats.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/all_models_comparison/metrics.csv",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_1_resnet50.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_2_resnet50.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/residual_comparison/model_2_resnext50_32x4d.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/convnext_comparison/model_1_convnext_tiny.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/comparison/model_1_vit_base.json",
+    "DL_detectors/runs/phase6_vit_1m_seed4701_retry20260916/power/final.json"
+  ],
   "training": {
     "depths": [
       3.0,
@@ -686,11 +686,5 @@
     }
   },
   "chosen_padding_bins": 8,
-  "crop_decision": "Keep wider context; four-bin padding removes additional absolute attribution.",
-  "output_sha256": {
-    "training_uncertainty_compact.pdf": "4a368f7dc53187dab44d5d36a63328934fba577bd45969a79bf0fc3e53d1eaee",
-    "attribution_loud_compact.pdf": "46f50711e5a62e881ebb092cf045fa10167956fb032091a75977411bfa35e238",
-    "attribution_weak_compact.pdf": "f168fe3108177159cf753808816320f5c27cafb3010dbc476d149958312ab3e4",
-    "sensitivity_primary_compact.pdf": "3db920d6cd833c0790910dd87cab2065722e5c3907410c11479a5d862e3247f1"
-  }
+  "crop_decision": "Keep wider context; four-bin padding removes additional absolute attribution."
 }

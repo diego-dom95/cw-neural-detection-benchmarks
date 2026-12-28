@@ -1,20 +1,11 @@
-"""Reproduce one extended study from an integrity-checked, read-only bundle."""
+"""Reproduce the study from the published numerical data."""
 
 import argparse
-import hashlib
 import json
 import os
 from pathlib import Path
 import runpy
 import sys
-
-
-def digest(path):
-    checksum = hashlib.sha256()
-    with path.open('rb') as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b''):
-            checksum.update(chunk)
-    return checksum.hexdigest()
 
 
 def contained(root, name):
@@ -28,6 +19,8 @@ def contained(root, name):
 
 
 def verify_bundle(bundle):
+    root = Path(__file__).resolve().parents[2]
+    runpy.run_path(str(root / 'reproduce.py'))['verify_data'](root, bundle.name)
     manifest = json.loads((bundle / 'MANIFEST.json').read_text())
     if manifest['schema'] != 'cw-extended-example-v1':
         raise ValueError('Unsupported bundle schema')
@@ -42,12 +35,8 @@ def verify_bundle(bundle):
         raise ValueError('Unexpected figure list')
     required = {'reproduce.py', 'code/frozen/study/export.py'}
     required.update(f'expected/{name}.{suffix}' for name in manifest['figures'] for suffix in ('png', 'pdf'))
-    if not required <= manifest['files'].keys():
-        raise ValueError('Incomplete manifest')
-    for name, entry in manifest['files'].items():
-        path = contained(bundle, name)
-        if not path.is_file() or path.stat().st_size != entry['bytes'] or digest(path) != entry['sha256']:
-            raise ValueError(f'Bundle verification failed: {name}')
+    if not all((bundle / name).is_file() for name in required):
+        raise ValueError('Missing study script or reference figure')
     for name in manifest['paths'].values():
         contained(bundle / 'inputs', name)
     return manifest
@@ -93,7 +82,7 @@ def reproduce(bundle, output):
         function()
         actual = json.loads((output / 'provenance.json').read_text())
         expected = json.loads((bundle / 'expected/provenance.json').read_text())
-        if actual['neural'] != expected['neural'] or actual['input_sha256'] != expected['input_sha256']:
+        if actual['neural'] != expected['neural']:
             raise ValueError('Coherent comparison differs from the archived numerical export')
         numerical = {'neural_thresholds_and_recovery_match': True,
                      'known_parameter_score_check': True, 'weave_bootstrap_rerun': False}
@@ -103,7 +92,7 @@ def reproduce(bundle, output):
         function = namespace['main']
         function.__globals__.update(ROOT=bundle / 'inputs', HERE=output, SOURCE=paths['sky'], PAPER=export)
         function()
-        numerical = {'archived_source_hash_checks': True, 'sky_cells': 72,
+        numerical = {'numerical_data_verified': True, 'sky_cells': 72,
                      'sources_per_cell': 200, 'new_score_recomputation': False}
     for name in manifest['figures']:
         np.testing.assert_array_equal(matplotlib.image.imread(bundle / 'expected' / f'{name}.png'),
@@ -112,8 +101,7 @@ def reproduce(bundle, output):
     report = {'status': 'reproduced', 'study': manifest['study'], 'labels': manifest['labels'],
               'png_pixels_identical': True, 'numerical_checks': numerical,
               'versions': {'python': sys.version, 'numpy': np.__version__, 'matplotlib': matplotlib.__version__},
-              'manifest_sha256': digest(bundle / 'MANIFEST.json'), 'scope': manifest['scope'],
-              'outputs_sha256': {path.name: digest(path) for path in sorted(output.iterdir()) if path.is_file()}}
+              'scope': manifest['scope']}
     (output / 'REPRODUCTION.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps({'study': manifest['study'], 'status': report['status']}))
 

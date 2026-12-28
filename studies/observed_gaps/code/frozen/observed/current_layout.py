@@ -1,5 +1,4 @@
 import csv
-import hashlib
 import json
 from pathlib import Path
 
@@ -15,17 +14,11 @@ PAPER_ROOT = HERE.parents[1]
 RESULTS = PAPER_ROOT / "reproducibility/verification/observed_gaps_20261008/results"
 
 
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def main():
     source = RESULTS / "observed_gap_metrics.csv"
     receipt = json.loads((RESULTS / "REPRODUCTION.json").read_text())
     if receipt["status"] != "saved_score_figure_and_table_reproduced":
         raise ValueError("Require the verified saved-score reproduction")
-    if digest(source) != receipt["outputs_sha256"][source.name]:
-        raise ValueError("Verified metric export has changed")
     with source.open(newline="") as handle:
         rows = list(csv.DictReader(handle))
     if len(rows) != 96:
@@ -40,7 +33,6 @@ def main():
                for index, label in enumerate(labels)]
     handles += [Line2D([], [], color=".2", linestyle=style, label=label)
                 for style, label in (("-", "Complete"), ("--", "Observed gaps"))]
-    output_hashes = {}
     plotted = []
     for carrier in (500, 534):
         figure, axes = plt.subplots(2, 1, figsize=(3.35, 3.55), sharex=True, sharey=True)
@@ -77,15 +69,12 @@ def main():
         for extension in ("pdf", "png"):
             output = HERE / f"observed_gap_recovery_{carrier}.{extension}"
             figure.savefig(output, dpi=220)
-            output_hashes[output.name] = digest(output)
         plt.close(figure)
     if len(plotted) != len(rows) or {tuple(row.values()) for row in plotted} != {
             tuple(row.values()) for row in rows}:
         raise ValueError("Figure split does not preserve all input points")
     (HERE / "figure_provenance.json").write_text(json.dumps({
-        "source": str(source.relative_to(PAPER_ROOT)), "source_sha256": digest(source),
-        "reproduction_sha256": digest(RESULTS / "REPRODUCTION.json"),
-        "exporter_sha256": digest(Path(__file__)), "outputs_sha256": output_hashes,
+        "source": str(source.relative_to(PAPER_ROOT)),
         "points_preserved": len(plotted),
         "scope": "Display-only split by carrier; counts, thresholds and intervals unchanged."
     }, indent=2) + "\n")

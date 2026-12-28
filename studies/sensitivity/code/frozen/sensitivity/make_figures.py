@@ -1,6 +1,5 @@
 from pathlib import Path
 import csv
-import hashlib
 import json
 
 import matplotlib
@@ -14,17 +13,11 @@ ROOT = HERE.parents[2]
 RUNS = ROOT / "DL_detectors/runs"
 PHASE6 = RUNS / "phase6_vit_1m_seed4701_retry20260916"
 FIGURES = HERE / "figures"
-SOURCES = {}
 COLORS = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#333333"]
 
 
-def record(path):
-    SOURCES[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
-    return path
-
-
 def read_json(path):
-    return json.loads(record(path).read_text())
+    return json.loads(path.read_text())
 
 
 def save(figure, name):
@@ -34,7 +27,7 @@ def save(figure, name):
 
 
 def architecture_comparison(included_labels=None, figure_name="sensitivity", table_name="results_table.tex"):
-    source = record(PHASE6 / "all_models_comparison/metrics.csv")
+    source = PHASE6 / "all_models_comparison/metrics.csv"
     with source.open(newline="") as handle:
         rows = list(csv.DictReader(handle))
     configurations = [
@@ -151,7 +144,6 @@ def cost_table():
     for label, parameters, run in configurations:
         data = read_json(RUNS / run / "status.json")
         assert data["status"] == "complete" and data["examples_seen"] == 1000000
-        record(RUNS / run / "manifest.json")
         rows.append(f"{label} & {parameters / 1e6:.2f} & {data['best_step'] * 32 / 1000:.0f} & {data['gpu_hours']:.2f} \\")
     (HERE / "cost_table.tex").write_text("\n".join(row + chr(92) for row in rows) + "\n")
 
@@ -164,7 +156,6 @@ def main():
     budget_comparison()
     amplitude_response()
     cost_table()
-    (HERE / "figure_provenance.json").write_text(json.dumps(SOURCES, indent=2) + "\n")
 
 
 if __name__ == "__main__":

@@ -26,14 +26,16 @@ class CompanionTests(unittest.TestCase):
     def manifest(self, script='raise SystemExit(2)\n'):
         files = {'reproduce.py': '', 'studies.json': json.dumps({
             'example': {'script': 'studies/example/reproduce.py', 'coverage': []}}),
-            'docs/COVERAGE.json': '{}', 'docs/COVERAGE.md': 'coverage',
+            'studies/example/inputs/scores.csv': 'score\n0.5\n',
+            'studies/example/inputs/summary.json': '{"count": 1}',
             'studies/example/reproduce.py': script}
-        manifest = {'schema': 'cw-paper-companion-v1', 'files': {}}
+        manifest = {'schema': 'cw-numerical-data-v1', 'files': {}}
         for name, content in files.items():
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content)
-            manifest['files'][name] = {'bytes': path.stat().st_size, 'sha256': RUNNER.digest(path)}
+            if '/inputs/' in name:
+                manifest['files'][name] = {'bytes': path.stat().st_size, 'sha256': RUNNER.digest(path)}
         self.write_manifest(manifest)
         return manifest
 
@@ -43,13 +45,29 @@ class CompanionTests(unittest.TestCase):
     def test_valid_and_tampered_bundle(self):
         self.manifest()
         self.assertEqual(list(RUNNER.verify(self.root)), ['example'])
-        (self.root / 'reproduce.py').write_text('altered')
-        with self.assertRaises(ValueError):
+        (self.root / 'studies/example/inputs/scores.csv').write_text('score\n0.6\n')
+        with self.assertRaisesRegex(ValueError, 'scores.csv'):
+            RUNNER.verify(self.root)
+        with self.assertRaisesRegex(ValueError, 'scores.csv'):
+            RUNNER.verify_data(self.root, 'example')
+
+    def test_edits_outside_datasets(self):
+        self.manifest()
+        for name in ('README.md', 'reproduce.py', 'studies/example/reproduce.py',
+                     'studies/example/inputs/plot.png', 'studies/example/inputs/config.json'):
+            (self.root / name).write_text('changed')
+        self.assertEqual(list(RUNNER.verify(self.root)), ['example'])
+
+    def test_study_script_must_stay_in_its_folder(self):
+        self.manifest()
+        catalog = {'example': {'script': 'reproduce.py', 'coverage': []}}
+        (self.root / 'studies.json').write_text(json.dumps(catalog))
+        with self.assertRaisesRegex(ValueError, 'Invalid study entry point'):
             RUNNER.verify(self.root)
 
     def test_missing_required_manifest_entry(self):
         manifest = self.manifest()
-        del manifest['files']['studies.json']
+        del manifest['files']['studies/example/inputs/scores.csv']
         self.write_manifest(manifest)
         with self.assertRaises(ValueError):
             RUNNER.verify(self.root)

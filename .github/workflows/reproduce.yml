@@ -1,4 +1,4 @@
-name: Saved-result reproduction
+name: Search tests and figure reproduction
 on:
   push:
   pull_request:
@@ -6,6 +6,20 @@ on:
 permissions:
   contents: read
 jobs:
+  library:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install model package on CPU
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchvision==0.20.1
+          python -m pip install . "numpy>=1.26,<2"
+      - name: Check the models, training and calibration
+        run: python -m unittest discover -s tests/library -v
   reproduce:
     runs-on: ubuntu-22.04
     timeout-minutes: 25

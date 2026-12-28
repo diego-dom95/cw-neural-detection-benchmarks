@@ -4,27 +4,44 @@ Code and results accompanying **A systematic comparison of neural-network
 methods for continuous gravitational-wave detection**, by Diego Dominguez,
 Seiya Sasaoka, Kentaro Somiya and Hirotaka Takahashi.
 
-We compare ResNet-50 and a vision transformer adapted from Joshi and Prix
-(ViT-BASE) on the same two-detector search problem: 4.67 days of simulated
-continuous gravitational waves in Gaussian noise. An accumulated-power statistic
-and coherent matched-filter searches provide reference sensitivities. The
-experiments examine training budget, frequency readout, signal modulation and
-missing observations, including gaps drawn from O3 observing schedules.
+The motion of the Earth shifts a continuous gravitational wave between
+Fourier bins. Over a few days, much of the signal power can still fall
+within a narrow frequency interval. How much sensitivity does a neural
+search gain over summing that power, and how much does it lose compared
+with a search that follows the phase?
 
-This repository reproduces the paper's twelve figures and exports the numerical
-results in Tables II and III. It includes supporting data and validation records.
-The current commands analyze saved results; model inference and training
-interfaces are still being prepared.
+We compare two classifiers on 112 hours of simulated Hanford and Livingston
+data near 500 Hz: a residual convolutional network (ResNet-50) and a vision
+transformer adapted from Joshi and Prix (ViT-BASE). Each search returns one
+score for the band. We set a separate threshold for each method, targeting
+a 1% false-alarm probability per band in Gaussian noise. In the gap studies
+we use observing times from O3 and keep the noise Gaussian.
 
-## Explore the findings
+## Run a search
 
-Start with the [guided results notebook](notebooks/results_tour.ipynb): all twelve
-paper figures, selected supplementary plots, and explanations of the physical
-questions and conclusions. It includes saved outputs for reading without running
-code. An [HTML copy](notebooks/results_tour.html) can be downloaded and opened in a
-browser. See the [tour guide](notebooks/README.md) to run or regenerate it.
+The [`cwbench` package](src/cwbench) provides both networks, a training loop
+for one CPU or GPU, and two ways to sum power. The examples generate new
+observations with [pytorch_cw](https://github.com/diego-dom95/pytorch_cw).
+You can train from scratch or load your own weights.
 
-## Installation
+| Goal | Guide |
+|---|---|
+| Train a classifier and measure its detection probability | [Installation and first run](docs/LIBRARY.md) |
+| Score short Fourier transforms (SFTs) or inspect the loudest frequency track | [Neural and power statistics](docs/MODELS.md) |
+| Compare coherent WEAVE with four 28-hour segments on the same observation | [LALSuite example](docs/WEAVE.md) |
+
+## Results from the paper
+
+The [notebook](notebooks/results_tour.ipynb) follows the comparison from
+training and frequency selection to the effects of spin-down and missing
+observations. You can read the saved plots in the notebook, download the
+[HTML version](notebooks/results_tour.html), or [run it locally](notebooks/README.md).
+
+The commands below regenerate twelve figures and Tables II and III from
+saved scores and summaries. Figure numbers follow the [27 November 2026
+manuscript](docs/COVERAGE.md). The original network weights are not included.
+
+### Installation for saved results
 
 Use Python 3.10 or 3.11 in a virtual environment:
 
@@ -47,8 +64,8 @@ python reproduce.py run sensitivity --output /tmp/cw-sensitivity
 python reproduce.py run all --output /tmp/cw-paper-results
 ```
 
-Choose a new output directory outside the repository. Each command writes plots,
-numerical outputs and a record of its checks. The
+Choose a new output directory outside the repository for each run.
+`reproduce.py run` writes plots, numerical outputs and a record of its checks. The
 [figure and table index](docs/COVERAGE.md) identifies the recipe for each result.
 
 | Study | Recipes |

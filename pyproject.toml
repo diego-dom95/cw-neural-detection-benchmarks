@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cw-neural-detection-benchmarks"
+version = "0.1.0.dev0"
+description = "Train and compare neural networks and power sums for continuous gravitational-wave searches"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5,<2.6", "torchvision>=0.20,<0.21"]
+
+[project.optional-dependencies]
+simulation = ["pytorch-cw==0.1.0"]
+weave = ["pytorch-cw==0.1.0", "astropy>=5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cwbench*"]
+namespaces = false

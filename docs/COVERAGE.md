@@ -1,8 +1,10 @@
 # Figure and table index
 
 Run a recipe with `python reproduce.py run NAME --output /tmp/new-results`.
-All twelve figures have saved-result recipes. Table exports contain numerical
-values in CSV format.
+The numbering below follows the 27 November 2026 manuscript. The seven
+recipes regenerate its twelve figures and export Tables II and III as CSV
+files. For a new comparison of track power and WEAVE with gaps, see the
+[WEAVE example](WEAVE.md).
 
 | Paper item | Content | Recipe |
 |---|---|---|

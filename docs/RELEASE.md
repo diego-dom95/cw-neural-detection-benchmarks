@@ -2,12 +2,13 @@
 
 | Task | Availability |
 |---|---|
-| Reproduce the twelve paper figures | Seven CPU recipes, accessible through `reproduce.py`. |
+| Reproduce the twelve figures in the 27 November 2026 manuscript | Seven CPU analyses run through `reproduce.py`. |
 | Export Tables II and III | Numerical CSVs from `extended_results`; the two Table II populations are exported separately. |
 | Reconstruct detection decisions | Supported where saved scores are included, as specified in the [figure index](COVERAGE.md). |
 | Inspect numerical validation and supplementary controls | Linked in the [evidence guide](EVIDENCE.md). |
-| Load trained networks and run fresh injections | Model code, checkpoints and inference interface are being prepared. |
-| Repeat training | Training configurations and a compatible simulator dependency remain to be packaged. |
+| Score new SFTs | [cwbench](LIBRARY.md) includes both ResNet-50 readouts, the complete ViT-BASE scan, fixed and track-following power. Paper weights are not distributed here. |
+| Run a blind matched-filter search | The [WEAVE example](WEAVE.md) uses LALSuite executables, with one or four segments and complete or gapped Gaussian data. |
+| Train and evaluate | The example trains on one CPU or GPU with fresh simulations from pytorch_cw. The paper used several GPUs. The example covers training from scratch and excludes fine-tuning for gaps. |
 | Rerun LALSuite validation | Saved comparisons are included; standalone rerun commands remain to be packaged. |
 
 The remaining supporting material comprises the observed-schedule generation
